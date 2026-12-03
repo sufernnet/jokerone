@@ -944,13 +944,15 @@ def main():
             "凤凰中文",
             '#EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/凤凰中文.png" group-title="HK",凤凰中文',
             #"http://101.68.56.165:8188/rtp/233.50.202.35:5140"
-            "http://z2m.eversouthhangzhou.com.cn:8188/rtp/233.50.202.35:5140"
+            #"http://z2m.eversouthhangzhou.com.cn:8188/rtp/233.50.202.35:5140"
+            "http://www.ct123.online:8188/rtp/239.69.2.20:11274"
         ),
         "凤凰资讯": (
             "凤凰资讯",
             '#EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/凤凰资讯.png" group-title="HK",凤凰资讯',
             #"http://101.68.56.165:8188/rtp/233.50.202.36:5140"
-            "http://z2m.eversouthhangzhou.com.cn:8188/rtp/233.50.202.36:5140"
+            #"http://z2m.eversouthhangzhou.com.cn:8188/rtp/233.50.202.36:5140"
+            "http://www.ct123.online:8188/rtp/239.69.2.19:11268"
         ),
         "凤凰香港": (
             "凤凰香港",
