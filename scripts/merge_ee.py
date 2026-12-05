@@ -253,6 +253,11 @@ def set_tvg_logo(extinf, logo_url):
         else:
             return extinf.replace("#EXTINF:-1", f'#EXTINF:-1 tvg-logo="{logo_url}"')
 
+# 规范化名称，用于 HK Relay 替换时做繁简/空格归一
+def hk_norm(name):
+    n = name.replace(" ", "").replace("新聞", "新闻").replace("臺", "台")
+    return n
+
 # ===================== 解析 =====================
 
 def parse_m3u(content):
@@ -289,7 +294,7 @@ def load_hk():
         # 明确跳过带有 cdn.qd.je/163189/now 链接的频道
         if "cdn.qd.je/163189/now" in u:
             continue
-            
+
         if any(k in n for k in remove_keywords):
             continue
         if any(k in n for k in longhua_keywords):
@@ -398,7 +403,7 @@ def load_mv(mv_parsed=None):
     if not all_data:
         print("❌ 所有源都无法获取数据")
         return []
-    
+
     temp = []
     for n, e, u in all_data:
         group = parse_group(e)
@@ -494,17 +499,7 @@ def load_discovery(data):
 
 def load_sports(data):
     sports_channels = []
-    other_url = "https://kan.waiguotai.top/other.m3u"
-    raw_other = download(other_url)
-    if raw_other:
-        other_data = parse_m3u(raw_other)
-        print(f"✓ 从other.m3u获取到 {len(other_data)} 个频道")
-        for n, e, u in other_data:
-            if "Apple TV 4K Dolby Vision F1" in n:
-                cleaned = clean_suffix(clean_name(n))
-                new_extinf = replace_name_in_extinf(e, cleaned)
-                sports_channels.append((cleaned, new_extinf, u))
-                break
+    # 已按要求去掉 F1 频道：不再从 other.m3u 提取 Apple TV 4K Dolby Vision F1
 
     specific_rules = [
         ("•香港「Relay」", ["Now Sports 精選", "Now Sports 英超 2台"]),
@@ -550,7 +545,7 @@ def main():
     print(f"MV raw 长度: {len(mv_raw)}")
     if len(mv_raw) > 0:
         print(f"MV raw 前100字符: {mv_raw[:100]}")
-    
+
     mv_parsed = parse_m3u(mv_raw) if mv_raw else []
     if mv_parsed:
         print(f"✓ MV 主源解析到 {len(mv_parsed)} 个频道")
@@ -653,10 +648,37 @@ def main():
     if viutvsix_channel:
         hk.append(viutvsix_channel)
         hk = dedup(hk)
+
+    # ===== 用 SOURCE_URL 的 •香港「Relay」 播放链接替换 HK_NEW_SOURCE 中同名频道 =====
     if hk_relay_channels:
-        hk.extend(hk_relay_channels)
+        relay_by_key = {}
+        for rn, re_, ru in hk_relay_channels:
+            relay_by_key[hk_norm(rn)] = (rn, re_, ru)
+
+        hk_replaced = []
+        used_relay_keys = set()
+        for n, e, u in hk:
+            key = hk_norm(n)
+            if key in relay_by_key:
+                rn, re_, ru = relay_by_key[key]
+                # 用 Relay 的 extinf + url 替换，名称保留新源写法
+                hk_replaced.append((n, re_, ru))
+                used_relay_keys.add(key)
+            else:
+                hk_replaced.append((n, e, u))
+        hk = hk_replaced
+
+        # Relay 里有、新源里没有的频道，追加进来
+        existing_keys = {hk_norm(n) for n, _, _ in hk}
+        for rn, re_, ru in hk_relay_channels:
+            key = hk_norm(rn)
+            if key not in existing_keys and key not in used_relay_keys:
+                hk.append((rn, re_, ru))
+                existing_keys.add(key)
+
         hk = dedup(hk)
-        
+        print(f"✓ 已用 Relay 源替换/补充 HK 频道，当前 {len(hk)} 个")
+
     temp_dict = {n: (n, e, u) for n, e, u in hk}
     hk_sorted = []
     used = set()
@@ -835,8 +857,8 @@ def main():
     if wxty:
         sports.append(wxty[0])
 
-    # 2、五星体育频道播放链接直接用 https://cdn.qd.je/163189/wxty
-    wxty_url = "https://cdn.qd.je/163189/wxty"
+    # 2、五星体育频道播放链接直接用 http://198.204.228.26/live/wxtyhd.m3u8?ysp
+    wxty_url = "http://198.204.228.26/live/wxtyhd.m3u8?ysp"
     wxty_extinf = (
         '#EXTINF:-1 tvg-id="五星体育" tvg-name="五星体育" '
         'tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/五星体育.png" '
@@ -906,7 +928,7 @@ def main():
     def sports_sort_key(item):
         name = item[0]
         order = [
-            "五星体育", "劲爆体育", "广东体育", "CCTV16", "Apple TV", "Now Sports", "愛爾達體育",
+            "五星体育", "劲爆体育", "广东体育", "CCTV16", "Now Sports", "愛爾達體育",
             "緯來體育", "Eurosport"
         ]
         for idx, keyword in enumerate(order):
