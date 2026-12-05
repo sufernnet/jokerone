@@ -256,6 +256,8 @@ def set_tvg_logo(extinf, logo_url):
 # 规范化名称，用于 HK Relay 替换时做繁简/空格归一
 def hk_norm(name):
     n = name.replace(" ", "").replace("新聞", "新闻").replace("臺", "台")
+    if "now" in n.lower() and "新闻" in n:
+        return "now新闻"
     return n
 
 # ===================== 解析 =====================
@@ -499,7 +501,7 @@ def load_discovery(data):
 
 def load_sports(data):
     sports_channels = []
-    # 已按要求去掉 F1 频道：不再从 other.m3u 提取 Apple TV 4K Dolby Vision F1
+    # 已去掉 F1：不再从 other.m3u 提取 Apple TV 4K Dolby Vision F1
 
     specific_rules = [
         ("•香港「Relay」", ["Now Sports 精選", "Now Sports 英超 2台"]),
