@@ -12,7 +12,12 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 ROOT_DIR = os.path.dirname(SCRIPT_DIR)
 
-SOURCE_URL = "https://yang.sufern001.workers.dev/"
+# 主源 + 备选源（主源失败时按顺序尝试）
+SOURCE_URLS = [
+    "https://yang.sufern001.workers.dev/",
+]
+SOURCE_URL = SOURCE_URLS[0]
+
 OUTPUT_FILE = os.path.join(ROOT_DIR, "EE.m3u")
 BB_FILE = os.path.join(ROOT_DIR, "BB.m3u")
 
@@ -192,9 +197,22 @@ def download(url, retry=3):
                     return text
                 else:
                     print(f"⚠️ 下载内容异常（非M3U格式）: {url}")
+                    print(f"   状态码={r.status_code}, 前200字符={text[:200]!r}")
+            else:
+                print(f"⚠️ 下载失败 HTTP {r.status_code}: {url}")
+                print(f"   前200字符={r.text[:200]!r}")
         except Exception as e:
+            print(f"⚠️ 下载异常({i+1}/{retry}): {url} -> {type(e).__name__}: {e}")
             if i < retry - 1:
                 time.sleep(2)
+    return ""
+
+def download_first(urls, retry=3):
+    for u in urls:
+        t = download(u, retry=retry)
+        if t:
+            return t
+        print(f"⚠️ 源不可用，尝试下一个: {u}")
     return ""
 
 # ===================== 工具 =====================
@@ -534,9 +552,9 @@ def main():
     print("开始生成EE.m3u...")
     print("=" * 50)
 
-    content = download(SOURCE_URL)
+    content = download_first(SOURCE_URLS)
     if not content:
-        print("❌ 无法下载源文件")
+        print("❌ 所有源都无法下载，本次不更新 EE.m3u（保留旧文件）")
         return
 
     all_data = parse_m3u(content)
