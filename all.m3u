@@ -63,10 +63,10 @@ http://42.237.223.254:8899/rtp/225.1.4.209:1262
 http://42.237.223.254:8899/rtp/225.1.4.208:1261
 #EXTINF:-1 tvg-id="CHC影迷电影" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/CHC影迷电影.png" group-title="MV",CHC影迷电影
 http://42.237.223.254:8899/rtp/225.1.4.207:1260
-#EXTINF:-1 tvg-id="stream-0823bdee-d1c2-4503-a1ea-eaeaaa4b106a" tvg-name="NOW星影粤" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch138_170_122" group-title="MV",NOW星影粤
-http://caonima.898757.xyz/l/eYd12orXlI00Vva17Ga5PZJDq592HzZRJTvlqMrfB1QLmi_uWdT2UBYwHyBJ3OrC/play
-#EXTINF:-1 tvg-id="stream-7840cb37-37c7-40c0-8c0d-835f380feabc" tvg-name="NOW爆谷粤" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch133_170_122" group-title="MV",NOW爆谷粤
-http://caonima.898757.xyz/l/C4tHr7L4qVooOjx8MZROnJccUVsghLFVukLsMpvq9vor6e15BPvYHKcpcnbrz-1J/play
+#EXTINF:-1 tvg-id="stream-0823bdee-d1c2-4503-a1ea-eaeaaa4b106a" tvg-name="NOW星影" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch138_170_122" group-title="MV",NOW星影粤
+https://hrtv.118138.xyz/hr/Tk9X5pif5b2x57Kk.m3u8
+#EXTINF:-1 tvg-id="stream-7840cb37-37c7-40c0-8c0d-835f380feabc" tvg-name="NOW爆谷" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch133_170_122" group-title="MV",NOW爆谷粤
+https://hrtv.118138.xyz/hr/Tk9X54iG6LC357Kk.m3u8
 #EXTINF:-1 tvg-id="stream-45913713-b47b-402e-a00d-17cd351dbfd2" tvg-name="PopC" tvg-logo="https://php.946985.filegear-sg.me/logo/PopC.png" group-title="MV",PopC
 http://caonima.898757.xyz/l/6A8hhtdS8OdEvUUu7N6ZTFfX44OULwLRA8TH5rwXvG-yOk0AbihBsqRnIYX11DRW/index.m3u8
 #EXTINF:-1 tvg-id="stream-946f545d-c918-4e47-8336-5ee6e5034c2e" tvg-name="天映頻道Celestial Movies" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/天映.png"  group-title="MV",天映頻道Celestial Movies
