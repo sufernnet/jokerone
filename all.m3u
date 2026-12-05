@@ -101,25 +101,25 @@ https://cdn.qd.je/163189/fct
 https://cdn.qd.je/163189/tvbp
 #EXTINF:-1 tvg-id="HOY TV" tvg-name="HOY TV" tvg-logo="https://iptv.yang-1989.xyz/logo/HOY TV.png" group-title="HK",HOY TV
 https://cdn.qd.je/163189/hoy
-#EXTINF:-1 tvg-id="HOY资讯台" tvg-name="HOY资讯台" tvg-logo="https://iptv.yang-1989.xyz/logo/HOY资讯台.png" group-title="HK",HOY资讯台
+#EXTINF:-1 tvg-id="HOY资讯台" tvg-name="HOY资讯台" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/HOY78.png" group-title="HK",HOY资讯台
 https://cdn.qd.je/163189/hoy78
-#EXTINF:-1 tvg-id="HOY国际财经台" tvg-name="HOY国际财经台" tvg-logo="https://iptv.yang-1989.xyz/logo/HOY国际财经台.png" group-title="HK",HOY国际财经台
+#EXTINF:-1 tvg-id="HOY国际财经台" tvg-name="HOY国际财经台" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/HOY76.png"" group-title="HK",HOY国际财经台
 https://cdn.qd.je/163189/hoy76
-#EXTINF:-1 tvg-id="ViuTV" tvg-name="ViuTV" tvg-logo="https://iptv.yang-1989.xyz/logo/ViuTV.png" group-title="HK",ViuTV
+#EXTINF:-1 tvg-id="ViuTV" tvg-name="ViuTV" tvg-logo="https://iptv.yang-1989.xyz/logo/https://raw.githubusercontent.com/xiasufern/AA/main/icon/VIUTV.png" group-title="HK",ViuTV
 https://cdn.qd.je/163189/viu
 #EXTINF:-1 tvg-id="ViuTVsix" tvg-name="ViuTVsix" tvg-logo="https://iptv.yang-1989.xyz/logo/ViuTVsix.png" group-title="HK",ViuTVsix
 https://cdn.qd.je/163189/viu6
-#EXTINF:-1 tvg-id="Now新闻台" tvg-name="Now新闻台" tvg-logo="https://iptv.yang-1989.xyz/logo/Now新闻台.png" group-title="HK",Now新闻台
+#EXTINF:-1 tvg-id="Now新闻台" tvg-name="Now新闻台" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/NOW新闻.png" group-title="HK",Now新闻台
 https://cdn.qd.je/163189/now
-#EXTINF:-1 tvg-id="RTHK31" tvg-name="RTHK31" tvg-logo="https://iptv.yang-1989.xyz/logo/RTHK31.png" group-title="HK",RTHK31
+#EXTINF:-1 tvg-id="RTHK31" tvg-name="RTHK31" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/RTHK31.png" group-title="HK",RTHK31
 https://cdn.qd.je/163189/rthk31
-#EXTINF:-1 tvg-id="RTHK32" tvg-name="RTHK32" tvg-logo="https://iptv.yang-1989.xyz/logo/RTHK32.png" group-title="HK",RTHK32
+#EXTINF:-1 tvg-id="RTHK32" tvg-name="RTHK32" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/RTHK32.png" group-title="HK",RTHK32
 https://cdn.qd.je/163189/rthk32
-#EXTINF:-1 tvg-id="TVB1" tvg-name="TVB1" tvg-logo="https://iptv.yang-1989.xyz/logo/TVB1.png" group-title="HK",TVB1
+#EXTINF:-1 tvg-id="TVB1" tvg-name="TVB1" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/TVB1.png" group-title="HK",TVB1
 https://cdn.qd.je/163189/tvb1
-#EXTINF:-1 tvg-id="TVBJ1" tvg-name="TVBJ1" tvg-logo="https://iptv.yang-1989.xyz/logo/TVBJ1.png" group-title="HK",TVBJ1
+#EXTINF:-1 tvg-id="TVBJ1" tvg-name="TVBJ1" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/TVBJ1.png" group-title="HK",TVBJ1
 https://cdn.qd.je/163189/j1
-#EXTINF:-1 tvg-id="翡翠剧集台" tvg-name="翡翠剧集台" tvg-logo="https://iptv.yang-1989.xyz/logo/翡翠剧集台.png" group-title="HK",翡翠剧集台
+#EXTINF:-1 tvg-id="翡翠剧集台" tvg-name="翡翠剧集台" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/TVB翡翠剧集台(TVBDRAMA).png" group-title="HK",翡翠剧集台
 https://cdn.qd.je/163189/tvbd
 #EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://iptv.yang-1989.xyz/logo/明珠台.webp" group-title="HK",明珠台
 https://cdn.qd.je/163189/mzt
