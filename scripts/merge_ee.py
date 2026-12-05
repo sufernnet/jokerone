@@ -178,23 +178,59 @@ HK_LOGO_OVERRIDE = {
 
 _download_cache = {}
 
-def download(url, retry=3):
+def download(url, retry=5):
+    """下载远程 M3U；失败时输出 HTTP 状态和异常，便于在 Actions 日志中定位。"""
     if url in _download_cache:
         return _download_cache[url]
-    headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
-    for i in range(retry):
+
+    headers = {
+        "User-Agent": (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) "
+            "Chrome/131.0.0.0 Safari/537.36"
+        ),
+        "Accept": "text/plain,application/vnd.apple.mpegurl,application/x-mpegURL,*/*",
+        "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
+        "Connection": "close",
+    }
+
+    for attempt in range(1, retry + 1):
         try:
-            r = requests.get(url, headers=headers, timeout=15)
-            if r.status_code == 200:
-                text = r.text
-                if text.strip().startswith("#EXTM3U") or "http" in text[:500]:
-                    _download_cache[url] = text
-                    return text
-                else:
-                    print(f"⚠️ 下载内容异常（非M3U格式）: {url}")
-        except Exception as e:
-            if i < retry - 1:
-                time.sleep(2)
+            response = requests.get(
+                url,
+                headers=headers,
+                timeout=(15, 45),
+                allow_redirects=True,
+            )
+            print(
+                f"下载请求 [{attempt}/{retry}]：{url} "
+                f"| HTTP {response.status_code} "
+                f"| {len(response.content)} bytes"
+            )
+            response.raise_for_status()
+
+            text = response.text.lstrip("\ufeff\r\n \t")
+            # 兼容部分没有 #EXTM3U 文件头、但包含标准频道条目的 M3U。
+            if "#EXTINF" in text and "http" in text:
+                _download_cache[url] = text
+                return text
+
+            preview = response.text[:300].replace("\n", " ")
+            print(f"⚠️ 下载内容不是有效 M3U：{url}")
+            print(f"响应内容预览：{preview}")
+
+        except requests.exceptions.RequestException as exc:
+            print(f"⚠️ 下载失败 [{attempt}/{retry}]：{url}；原因：{exc}")
+            if getattr(exc, "response", None) is not None:
+                print(f"HTTP 状态码：{exc.response.status_code}")
+                print(f"响应内容：{exc.response.text[:300]}")
+
+        if attempt < retry:
+            wait_seconds = min(2 * attempt, 10)
+            print(f"{wait_seconds} 秒后重试...")
+            time.sleep(wait_seconds)
+
+    print(f"❌ 下载最终失败：{url}")
     return ""
 
 # ===================== 工具 =====================
@@ -526,7 +562,7 @@ def main():
 
     content = download(SOURCE_URL)
     if not content:
-        raise RuntimeError("无法下载源文件，停止生成EE.m3u")
+        raise RuntimeError(f"无法下载主源文件：{SOURCE_URL}；已重试多次，停止生成EE.m3u")
 
     all_data = parse_m3u(content)
     if not all_data:
