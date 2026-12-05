@@ -99,9 +99,9 @@ http://www.ct123.online:8188/rtp/239.69.2.19:11268
 #EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/凤凰香港.png" group-title="HK",凤凰香港
 https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
 #https://cdn.qd.je/163189/fhhk
-#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://iptv.yang-1989.xyz/logo/翡翠台.png" group-title="HK",翡翠台
+#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/翡翠.png" group-title="HK",翡翠台
 https://cdn.qd.je/163189/fct
-#EXTINF:-1 tvg-id="TVB Plus" tvg-name="TVB Plus" tvg-logo="https://iptv.yang-1989.xyz/logo/TVB Plus.png" group-title="HK",TVB Plus(字幕)
+#EXTINF:-1 tvg-id="TVB Plus" tvg-name="TVB Plus" tvg-logo="https://iptv.yang-1989.xyz/logo/TVB Plus.png" group-title="HK",TVB Plus
 https://cdn.qd.je/163189/tvbp
 #EXTINF:-1 tvg-id="HOY TV" tvg-name="HOY TV" tvg-logo="https://iptv.yang-1989.xyz/logo/HOY TV.png" group-title="HK",HOY TV
 https://cdn.qd.je/163189/hoy
@@ -125,7 +125,7 @@ https://cdn.qd.je/163189/tvb1
 https://cdn.qd.je/163189/j1
 #EXTINF:-1 tvg-id="翡翠剧集台" tvg-name="翡翠剧集台" tvg-logo="https://iptv.yang-1989.xyz/logo/翡翠剧集台.png" group-title="HK",翡翠剧集台
 https://cdn.qd.je/163189/tvbd
-#EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://iptv.yang-1989.xyz/logo/明珠台.png" group-title="HK",明珠台(字幕)
+#EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://iptv.yang-1989.xyz/logo/明珠台.png" group-title="HK",明珠台
 https://cdn.qd.je/163189/mzt
 #EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻台" tvg-logo="https://iptv.yang-1989.xyz/logo/无线新闻台.png" group-title="HK",无线新闻台
 https://cdn.qd.je/163189/wxxw
