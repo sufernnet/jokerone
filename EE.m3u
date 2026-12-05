@@ -97,7 +97,7 @@ http://180.165.58.191:4022/rtp/233.18.204.175:5140
 #EXTINF:-1 tvg-id="g-29c405" tvg-name="靖天映畫" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/靖天映画.png" group-title="MV",靖天映画台
 https://cdn.qd.je/163189/jtyh
 #EXTINF:-1 tvg-id="g-67a67f" tvg-name="iQIYI" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/Astro_iQIYI.png" group-title="MV",爱奇艺
-https://cdn.qd.je/163189/iqiyi
+https://cdn3.indevs.in/stream/live/iqiyi/
 #EXTINF:-1 tvg-id="TVB-5" tvg-name="TVB星河" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/无线星河.png" group-title="MV",TVB星河
 https://cdn3.indevs.in/stream/live/tvbxh/
 #EXTINF:-1 tvg-id="PopC" tvg-name="PopC" tvg-logo="https://iptv.yang-1989.xyz/logo/PopC.webp" group-title="MV",PopC
@@ -118,6 +118,8 @@ http://cdn5.163189.xyz/163189/lhyp
 http://cdn5.163189.xyz/163189/lhdy
 #EXTINF:-1 tvg-name="龍華經典" tvg-logo="https://iptv.yang-1989.xyz/logo/龍華經典台.webp" group-title="MV",龙华经典
 http://cdn5.163189.xyz/163189/lhjd
+
+# HK
 #EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/凤凰中文.png" group-title="HK",凤凰中文
 http://www.ct123.online:8188/rtp/239.69.2.20:11274
 #EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/凤凰资讯.png" group-title="HK",凤凰资讯
