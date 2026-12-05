@@ -985,7 +985,7 @@ def main():
     # 修改Now新聞台链接，并去掉重复的NOW新闻台
     now_news_override = (
         "Now新聞台",
-        '#EXTINF:-1 tvg-name="Now新聞台" group-title="HK",NOW新闻台',
+        '#EXTINF:-1 tvg-name="Now新聞台" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/NOW新闻.png" group-title="HK",NOW新闻台',
         "http://cdn5.163189.xyz/163189/now"
     )
     hk = [item for item in hk if "Now新聞台" not in item[0] and "NOW新闻台" not in item[0]]
