@@ -494,15 +494,6 @@ def load_discovery(data):
 
 def load_sports(data):
     sports_channels = []
-    other_url = "https://kan.waiguotai.top/other.m3u"
-    raw_other = download(other_url)
-    if raw_other:
-        other_data = parse_m3u(raw_other)
-        print(f"✓ 从other.m3u获取到 {len(other_data)} 个频道")
-        for n, e, u in other_data:
-            if "Apple TV 4K Dolby Vision F1" in n:
-                continue
-
     specific_rules = [
         ("•香港「Relay」", ["Now Sports 精選", "Now Sports 英超 2台"]),
         ("•台灣「Relay」", ["緯來體育"])
@@ -535,10 +526,11 @@ def main():
 
     content = download(SOURCE_URL)
     if not content:
-        print("❌ 无法下载源文件")
-        return
+        raise RuntimeError("无法下载源文件，停止生成EE.m3u")
 
     all_data = parse_m3u(content)
+    if not all_data:
+        raise RuntimeError("源文件解析结果为空，停止生成EE.m3u")
     print(f"✓ 从源文件解析到 {len(all_data)} 个频道条目")
 
     mv_url = "https://raw.githubusercontent.com/CKL1211/eric/refs/heads/master/MyIPTV.m3u"
@@ -975,10 +967,12 @@ def main():
     def append_group(group_name, data):
         nonlocal out
         if data:
-            if out.rstrip().endswith("\n"):
-                out += f"# {group_name}\n"
-            else:
-                out += f"\n# {group_name}\n"
+            # HK分组不额外输出“# HK”注释行，只保留EXTINF中的group-title="HK"
+            if group_name != "HK":
+                if out.rstrip().endswith("\n"):
+                    out += f"# {group_name}\n"
+                else:
+                    out += f"\n# {group_name}\n"
             for n, e, u in data:
                 out += normalize_group(e, group_name) + "\n" + u + "\n"
             out = out.rstrip() + "\n"
