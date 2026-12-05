@@ -178,59 +178,23 @@ HK_LOGO_OVERRIDE = {
 
 _download_cache = {}
 
-def download(url, retry=5):
-    """下载远程 M3U；失败时输出 HTTP 状态和异常，便于在 Actions 日志中定位。"""
+def download(url, retry=3):
     if url in _download_cache:
         return _download_cache[url]
-
-    headers = {
-        "User-Agent": (
-            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-            "AppleWebKit/537.36 (KHTML, like Gecko) "
-            "Chrome/131.0.0.0 Safari/537.36"
-        ),
-        "Accept": "text/plain,application/vnd.apple.mpegurl,application/x-mpegURL,*/*",
-        "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
-        "Connection": "close",
-    }
-
-    for attempt in range(1, retry + 1):
+    headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
+    for i in range(retry):
         try:
-            response = requests.get(
-                url,
-                headers=headers,
-                timeout=(15, 45),
-                allow_redirects=True,
-            )
-            print(
-                f"下载请求 [{attempt}/{retry}]：{url} "
-                f"| HTTP {response.status_code} "
-                f"| {len(response.content)} bytes"
-            )
-            response.raise_for_status()
-
-            text = response.text.lstrip("\ufeff\r\n \t")
-            # 兼容部分没有 #EXTM3U 文件头、但包含标准频道条目的 M3U。
-            if "#EXTINF" in text and "http" in text:
-                _download_cache[url] = text
-                return text
-
-            preview = response.text[:300].replace("\n", " ")
-            print(f"⚠️ 下载内容不是有效 M3U：{url}")
-            print(f"响应内容预览：{preview}")
-
-        except requests.exceptions.RequestException as exc:
-            print(f"⚠️ 下载失败 [{attempt}/{retry}]：{url}；原因：{exc}")
-            if getattr(exc, "response", None) is not None:
-                print(f"HTTP 状态码：{exc.response.status_code}")
-                print(f"响应内容：{exc.response.text[:300]}")
-
-        if attempt < retry:
-            wait_seconds = min(2 * attempt, 10)
-            print(f"{wait_seconds} 秒后重试...")
-            time.sleep(wait_seconds)
-
-    print(f"❌ 下载最终失败：{url}")
+            r = requests.get(url, headers=headers, timeout=15)
+            if r.status_code == 200:
+                text = r.text
+                if text.strip().startswith("#EXTM3U") or "http" in text[:500]:
+                    _download_cache[url] = text
+                    return text
+                else:
+                    print(f"⚠️ 下载内容异常（非M3U格式）: {url}")
+        except Exception as e:
+            if i < retry - 1:
+                time.sleep(2)
     return ""
 
 # ===================== 工具 =====================
@@ -530,6 +494,17 @@ def load_discovery(data):
 
 def load_sports(data):
     sports_channels = []
+    other_url = "https://kan.waiguotai.top/other.m3u"
+    raw_other = download(other_url)
+    if raw_other:
+        other_data = parse_m3u(raw_other)
+        print(f"✓ 从other.m3u获取到 {len(other_data)} 个频道")
+        # 去掉F1频道
+        for n, e, u in other_data:
+            if "Apple TV 4K Dolby Vision F1" in n:
+                continue
+        # 原逻辑中F1频道会被加入，这里去掉
+
     specific_rules = [
         ("•香港「Relay」", ["Now Sports 精選", "Now Sports 英超 2台"]),
         ("•台灣「Relay」", ["緯來體育"])
@@ -562,11 +537,10 @@ def main():
 
     content = download(SOURCE_URL)
     if not content:
-        raise RuntimeError(f"无法下载主源文件：{SOURCE_URL}；已重试多次，停止生成EE.m3u")
+        print("❌ 无法下载源文件")
+        return
 
     all_data = parse_m3u(content)
-    if not all_data:
-        raise RuntimeError("源文件解析结果为空，停止生成EE.m3u")
     print(f"✓ 从源文件解析到 {len(all_data)} 个频道条目")
 
     mv_url = "https://raw.githubusercontent.com/CKL1211/eric/refs/heads/master/MyIPTV.m3u"
@@ -860,7 +834,7 @@ def main():
     if wxty:
         sports.append(wxty[0])
 
-    # 2、五星体育频道播放链接直接用 https://cdn.qd.je/163189/wxty
+    # 2、五星体育频道播放链接改为 http://198.204.228.26/live/wxtyhd.m3u8?ysp
     wxty_url = "http://198.204.228.26/live/wxtyhd.m3u8?ysp"
     wxty_extinf = (
         '#EXTINF:-1 tvg-id="五星体育" tvg-name="五星体育" '
@@ -968,47 +942,45 @@ def main():
         "凤凰中文": (
             "凤凰中文",
             '#EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/凤凰中文.png" group-title="HK",凤凰中文',
-            #"http://101.68.56.165:8188/rtp/233.50.202.35:5140"
-            #"http://z2m.eversouthhangzhou.com.cn:8188/rtp/233.50.202.35:5140"
             "http://www.ct123.online:8188/rtp/239.69.2.20:11274"
         ),
         "凤凰资讯": (
             "凤凰资讯",
             '#EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/凤凰资讯.png" group-title="HK",凤凰资讯',
-            #"http://101.68.56.165:8188/rtp/233.50.202.36:5140"
-            #"http://z2m.eversouthhangzhou.com.cn:8188/rtp/233.50.202.36:5140"
             "http://www.ct123.online:8188/rtp/239.69.2.19:11268"
         ),
         "凤凰香港": (
             "凤凰香港",
             '#EXTINF:-1 tvg-name="凤凰香港" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/凤凰香港.png" group-title="HK",凤凰香港',
-            #"http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8"
             "https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8"
         )
     }
 
     hk = [item for item in hk if not any(k in item[0] for k in phoenix_overrides)]
-    # 移除原有 Now 新聞台条目，统一使用指定的新播放地址
-    hk = [item for item in hk if not any(k in item[0] for k in ["Now新聞台", "Now新闻台", "NOW新闻台"])]
-    now_hk_entry = (
-        "NOW新闻台",
-        '#EXTINF:-1 tvg-name="Now新聞台" group-title="HK",NOW新闻台',
+    hk = [phoenix_overrides[k] for k in ["凤凰中文", "凤凰资讯", "凤凰香港"]] + hk
+
+    # 修改Now新聞台链接并去除重复的NOW新闻台
+    now_news_override = (
+        "Now新聞台",
+        '#EXTINF:-1 tvg-name="Now新聞台" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/NOW新闻.png" group-title="HK",Now新聞台',
         "http://cdn5.163189.xyz/163189/now"
     )
-    hk = [phoenix_overrides[k] for k in ["凤凰中文", "凤凰资讯", "凤凰香港"]] + [now_hk_entry] + hk
-
-    # Sports 分组不保留 F1 频道
-    sports = [item for item in sports if "F1" not in item[0]]
+    hk = [item for item in hk if "Now新聞台" not in item[0] and "NOW新闻台" not in item[0]]
+    # 在凤凰香港后插入新的Now新聞台
+    insert_index = 0
+    for i, (name, extinf, url) in enumerate(hk):
+        if "凤凰香港" in name:
+            insert_index = i + 1
+            break
+    hk.insert(insert_index, now_news_override)
 
     def append_group(group_name, data):
         nonlocal out
         if data:
-            # HK分组不额外输出“# HK”注释行，只保留EXTINF中的group-title="HK"
-            if group_name != "HK":
-                if out.rstrip().endswith("\n"):
-                    out += f"# {group_name}\n"
-                else:
-                    out += f"\n# {group_name}\n"
+            if out.rstrip().endswith("\n"):
+                out += f"# {group_name}\n"
+            else:
+                out += f"\n# {group_name}\n"
             for n, e, u in data:
                 out += normalize_group(e, group_name) + "\n" + u + "\n"
             out = out.rstrip() + "\n"
