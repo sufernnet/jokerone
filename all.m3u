@@ -90,13 +90,13 @@ https://cdn.qd.je/163189/iqiyi
 #EXTINF:-1 tvg-id="BesTV4K电影" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/BesTV4K.png" group-title="MV",BesTV4K电影
 http://171.213.221.41:4022/rtp/239.94.1.60:5140
 #======================================================================================================
-#EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="https://iptv.yang-1989.xyz/logo/凤凰中文.png" group-title="HK",凤凰中文
+#EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/凤凰中文.png" group-title="HK",凤凰中文
 #https://cdn.qd.je/163189/fhzw
 http://www.ct123.online:8188/rtp/239.69.2.20:11274
-#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://iptv.yang-1989.xyz/logo/凤凰资讯.png" group-title="HK",凤凰资讯
+#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/凤凰资讯.png" group-title="HK",凤凰资讯
 http://www.ct123.online:8188/rtp/239.69.2.19:11268
 #https://cdn.qd.je/163189/fhzx
-#EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" tvg-logo="https://iptv.yang-1989.xyz/logo/凤凰香港.png" group-title="HK",凤凰香港
+#EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/凤凰香港.png" group-title="HK",凤凰香港
 https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
 #https://cdn.qd.je/163189/fhhk
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://iptv.yang-1989.xyz/logo/翡翠台.png" group-title="HK",翡翠台
