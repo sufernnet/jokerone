@@ -15,6 +15,7 @@ ROOT_DIR = os.path.dirname(SCRIPT_DIR)
 # 主源 + 备选源（主源失败时按顺序尝试）
 SOURCE_URLS = [
     "https://yang.sufern001.workers.dev/",
+    "https://iptv.yang-1989.xyz/playlist.m3u",
 ]
 SOURCE_URL = SOURCE_URLS[0]
 
@@ -186,10 +187,15 @@ _download_cache = {}
 def download(url, retry=3):
     if url in _download_cache:
         return _download_cache[url]
-    headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
+    headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Accept": "*/*",
+        "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
+        "Referer": "https://iptv.yang-1989.xyz/",
+    }
     for i in range(retry):
         try:
-            r = requests.get(url, headers=headers, timeout=15)
+            r = requests.get(url, headers=headers, timeout=(10, 60))
             if r.status_code == 200:
                 text = r.text
                 if text.strip().startswith("#EXTM3U") or "http" in text[:500]:
