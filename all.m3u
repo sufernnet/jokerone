@@ -66,7 +66,7 @@ http://223.156.138.53:12315/rtp/239.76.245.243:1234
 http://223.156.138.53:12315/rtp/239.76.245.241:1234
 #EXTINF:-1 tvg-id="CHC影迷电影" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/CHC影迷电影.png" group-title="MV",CHC影迷电影
 http://223.156.138.53:12315/rtp/239.76.245.242:1234
-#EXTINF:-1 tvg-id="stream-0823bdee-d1c2-4503-a1ea-eaeaaa4b106a" tvg-name="Now 星影台" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch138_170_122" group-title="MV",Now星影
+#EXTINF:-1 tvg-id="452" tvg-name=" Now爆谷星影台" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch138_170_122" group-title="MV",Now星影
 https://hrtv.118138.xyz/hr/Tk9X5pif5b2x57Kk.m3u8
 #EXTINF:-1 tvg-id="stream-7840cb37-37c7-40c0-8c0d-835f380feabc" tvg-name="Now 爆谷台" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch133_170_122" group-title="MV",Now爆谷
 http://194.147.100.152/jsy/p3.php/?id=c0AegdiLgQGtv4fmvOXFng&uid=l1.x0ATx0ncXS2N-aFPjOkzXzlMSvfFg_cjZu2eWD-0C1DeCdD2uDw
@@ -136,7 +136,7 @@ https://cdn.qd.je/163189/mzt
 https://cdn.qd.je/163189/wxxw
 #EXTINF:-1 tvg-id="368366" tvg-name="TVB1" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/TVB1.png" group-title="HK",TVB1
 https://cdn.qd.je/163189/tvb1
-#EXTINF:-1 tvg-id="TVBJ1" tvg-name="TVBJ1" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/TVBJ1.png" group-title="HK",TVBJ1
+#EXTINF:-1 tvg-id="TVBJ1" tvg-name="TVBJ" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/TVBJ1.png" group-title="HK",TVBJ1
 https://cdn.qd.je/163189/j1
 #EXTINF:-1 tvg-id="翡翠剧集台" tvg-name="TVB DRAMA" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/TVB翡翠剧集台(TVBDRAMA).png" group-title="HK",翡翠剧集台
 https://cdn.qd.je/163189/tvbd
