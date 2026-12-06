@@ -340,14 +340,14 @@ http://113.95.145.18:8188/rtp/239.77.0.112:5146
 http://192.168.100.1:8767/cctv164k.m3u8
 #EXTINF:-1 tvg-id="Now Sports 精選" tvg-name="Now Sports 精選" tvg-logo="https://iptv.yang-1989.xyz/logo/Now%20Sports%20精選.webp" group-title="Sports",Now Sports 精選
 https://iptv.yang-1989.xyz/hk/rjy28m.m3u8
-#EXTINF:-1 tvg-id="愛爾達體育1台" tvg-name="愛爾達體育1台" tvg-logo="https://iptv.yang-1989.xyz/logo/愛爾達體育1台.webp" group-title="Sports",愛爾達體育 一
-https://iptv.yang-1989.xyz/tw/kr2w5h.m3u8
-#EXTINF:-1 tvg-id="愛爾達體育2台" tvg-name="愛爾達體育2台" tvg-logo="https://iptv.yang-1989.xyz/logo/愛爾達體育2台.webp" group-title="Sports",愛爾達體育 二
-https://iptv.yang-1989.xyz/tw/42rxfh.m3u8
-#EXTINF:-1 tvg-id="愛爾達體育3台" tvg-name="愛爾達體育3台" tvg-logo="https://iptv.yang-1989.xyz/logo/愛爾達體育3台.webp" group-title="Sports",愛爾達體育 三
-https://iptv.yang-1989.xyz/tw/v4fssh.m3u8
-#EXTINF:-1 tvg-id="愛爾達體育4台" tvg-name="愛爾達體育4台" tvg-logo="https://iptv.yang-1989.xyz/logo/愛爾達體育4台.webp" group-title="Sports",愛爾達體育 四
-https://iptv.yang-1989.xyz/tw/4ath9e.m3u8
+#EXTINF:-1 tvg-id="愛爾達體育1台" tvg-name="愛爾達體育1台" tvg-logo="https://iptv.yang-1989.xyz/logo/愛爾達體育1台.webp" group-title="Sports",愛爾達體育1
+https://iptv.yang-1989.xyz/tw/svw95z.m3u8
+#EXTINF:-1 tvg-id="愛爾達體育2台" tvg-name="愛爾達體育2台" tvg-logo="https://iptv.yang-1989.xyz/logo/愛爾達體育2台.webp" group-title="Sports",愛爾達體育2
+https://iptv.yang-1989.xyz/tw/etfxme.m3u8
+#EXTINF:-1 tvg-id="愛爾達體育3台" tvg-name="愛爾達體育3台" tvg-logo="https://iptv.yang-1989.xyz/logo/愛爾達體育3台.webp" group-title="Sports",愛爾達體育3
+https://iptv.yang-1989.xyz/tw/xtzq7c.m3u8
+#EXTINF:-1 tvg-id="愛爾達體育4台" tvg-name="愛爾達體育4台" tvg-logo="https://iptv.yang-1989.xyz/logo/愛爾達體育4台.webp" group-title="Sports",愛爾達體育4
+https://iptv.yang-1989.xyz/tw/vcasd3.m3u8
 #EXTINF:-1 tvg-id="緯來體育台" tvg-name="緯來體育台" tvg-logo="https://iptv.yang-1989.xyz/logo/緯來體育台.webp" group-title="Sports",緯來體育
 https://iptv.yang-1989.xyz/tw/4gstub.m3u8
 
