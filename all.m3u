@@ -71,8 +71,10 @@ https://hrtv.118138.xyz/hr/Tk9X54iG6LC357Kk.m3u8
 http://50.7.233.114:8278/meiyamovie_twn/playlist.m3u8
 #EXTINF:-1 tvg-id="stream-45913713-b47b-402e-a00d-17cd351dbfd2" tvg-name="PopC" tvg-logo="https://php.946985.filegear-sg.me/logo/PopC.png" group-title="MV",PopC
 http://caonima.898757.xyz/l/6A8hhtdS8OdEvUUu7N6ZTFfX44OULwLRA8TH5rwXvG-yOk0AbihBsqRnIYX11DRW/index.m3u8
-#EXTINF:-1 tvg-id="stream-946f545d-c918-4e47-8336-5ee6e5034c2e" tvg-name="天映頻道Celestial Movies" tvg-name="天映頻道" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/天映.png"  group-title="MV",天映頻道
+#EXTINF:-1 tvg-id="stream-946f545d-c918-4e47-8336-5ee6e5034c2e" tvg-name="天映頻道Celestial Movies" tvg-name="Celestial Movies" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/天映.png"  group-title="MV",天映頻道
 http://caonima.898757.xyz/l/8-AhpSdKTKMyMMaupDTFYB9c4EMx4Mcbp0sIIw8_KM4h8vBt30n-vsUYaZKGAlQ0/play
+#EXTINF:-1 tvg-name="天映新加坡" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/天映.png" group-title="MV",天映新加坡
+http://cdn5.163189.xyz/163189/typd
 #EXTINF:-1 tvg-id="TVB-5" tvg-name="TVB星河" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/无线星河.png" group-title="MV",TVB星河
 https://cdn6.cc.cd/163189/tvbxh
 #EXTINF:-1 tvg-id="g-67a67f" tvg-name="iQIYI" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/Astro_iQIYI.png" group-title="MV",爱奇艺
@@ -130,8 +132,6 @@ http://cdn5.163189.xyz/163189/ch5
 http://cdn5.163189.xyz/163189/ch8
 #EXTINF:-1 tvg-name="Channel U" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/Channel U.png" group-title="HK",CHU
 http://cdn5.163189.xyz/163189/chu
-#EXTINF:-1 tvg-name="天映新加坡" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/天映.png" group-title="HK",天映新加坡
-http://cdn5.163189.xyz/163189/typd
 #EXTINF:-1 tvg-name="HUA HEE DAI" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/HUA.webp" group-title="HK",Astro欢喜台
 http://cdn5.163189.xyz/163189/hxt
 #EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/明珠.png" group-title="HK",明珠台
