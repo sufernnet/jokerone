@@ -134,10 +134,10 @@ http://cdn5.163189.xyz/163189/hxt
 https://cdn.qd.je/163189/mzt
 #EXTINF:-1 tvg-id="无线新闻台" tvg-name="無綫新聞" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/无线新闻.png" group-title="HK",无线新闻台
 https://cdn.qd.je/163189/wxxw
-#EXTINF:-1 tvg-id="368366" tvg-name="TVB1" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/TVB1.png" group-title="HK",TVB1
-https://cdn.qd.je/163189/tvb1
 #EXTINF:-1 tvg-id="TVBJ1" tvg-name="TVBJ" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/TVBJ1.png" group-title="HK",TVBJ1
 https://cdn.qd.je/163189/j1
+#EXTINF:-1 tvg-id="368366" tvg-name="TVB1" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/TVB1.png" group-title="HK",TVB1
+https://cdn.qd.je/163189/tvb1
 #EXTINF:-1 tvg-id="翡翠剧集台" tvg-name="TVB DRAMA" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/TVB翡翠剧集台(TVBDRAMA).png" group-title="HK",翡翠剧集台
 https://cdn.qd.je/163189/tvbd
 #EXTINF:-1 tvg-id="华丽翡翠台" tvg-name="華麗翡翠台" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/翡翠.png" group-title="HK",华丽翡翠台
