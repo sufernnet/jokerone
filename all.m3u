@@ -98,8 +98,12 @@ https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
 #https://cdn.qd.je/163189/fhhk
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/翡翠.png" group-title="HK",翡翠台
 https://cdn.qd.je/163189/fct
+#EXTINF:-1 tvg-id="Now新闻台" tvg-name="Now新聞台" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/NOW新闻.png" group-title="HK",Now新闻台
+https://cdn.qd.je/163189/now
 #EXTINF:-1 tvg-id="TVB Plus" tvg-name="TVB Plus" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/TVBPLUS.png" group-title="HK",TVB Plus
 https://cdn.qd.je/163189/tvbpvtt
+#EXTINF:-1 tvg-id="无线新闻台" tvg-name="無綫新聞" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/无线新闻.png" group-title="HK",无线新闻台
+https://cdn.qd.je/163189/wxxw
 #EXTINF:-1 tvg-id="HOY TV" tvg-name="HOYTV" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/HOY77.png" group-title="HK",HOY TV
 https://cdn.qd.je/163189/hoy
 #EXTINF:-1 tvg-id="HOY资讯台" tvg-name="HOY78" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/HOY78.png" group-title="HK",HOY资讯台
@@ -110,8 +114,6 @@ https://cdn.qd.je/163189/hoy76
 https://cdn.qd.je/163189/viu
 #EXTINF:-1 tvg-id="ViuTVsix" tvg-name="ViuTVsix" tvg-logo="https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/viutv6.png" group-title="HK",ViuTVsix
 https://cdn.qd.je/163189/viu6
-#EXTINF:-1 tvg-id="Now新闻台" tvg-name="Now新聞台" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/NOW新闻.png" group-title="HK",Now新闻台
-https://cdn.qd.je/163189/now
 #EXTINF:-1 tvg-id="RTHK31" tvg-name="RTHK31" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/RTHK31.png" group-title="HK",RTHK31
 https://cdn.qd.je/163189/rthk31
 #EXTINF:-1 tvg-id="RTHK32" tvg-name="RTHK32" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/RTHK32.png" group-title="HK",RTHK32
@@ -130,8 +132,6 @@ http://cdn5.163189.xyz/163189/chu
 http://cdn5.163189.xyz/163189/hxt
 #EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/明珠.png" group-title="HK",明珠台
 https://cdn.qd.je/163189/mzt
-#EXTINF:-1 tvg-id="无线新闻台" tvg-name="無綫新聞" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/无线新闻.png" group-title="HK",无线新闻台
-https://cdn.qd.je/163189/wxxw
 #EXTINF:-1 tvg-id="TVBJ1" tvg-name="TVBJ" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/TVBJ1.png" group-title="HK",TVBJ1
 https://cdn.qd.je/163189/j1
 #EXTINF:-1 tvg-id="368366" tvg-name="TVB1" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/TVB1.png" group-title="HK",TVB1
