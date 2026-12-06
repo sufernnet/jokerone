@@ -74,7 +74,7 @@ http://194.147.100.152/jsy/p3.php/?id=c0AegdiLgQGtv4fmvOXFng&uid=l1.x0ATx0ncXS2N
 http://50.7.233.114:8278/meiyamovie_twn/playlist.m3u8
 #EXTINF:-1 tvg-id="stream-45913713-b47b-402e-a00d-17cd351dbfd2" tvg-name="PopC" tvg-logo="https://php.946985.filegear-sg.me/logo/PopC.png" group-title="MV",PopC
 http://caonima.898757.xyz/l/6A8hhtdS8OdEvUUu7N6ZTFfX44OULwLRA8TH5rwXvG-yOk0AbihBsqRnIYX11DRW/index.m3u8
-#EXTINF:-1 tvg-id="stream-946f545d-c918-4e47-8336-5ee6e5034c2e" tvg-name="天映頻道Celestial Movies" tvg-name="Celestial Movies" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/天映.png"  group-title="MV",天映頻道
+#EXTINF:-1 tvg-id="天映頻道"  tvg-name="Celestial Movies" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/天映.png"  group-title="MV",天映頻道
 http://caonima.898757.xyz/l/8-AhpSdKTKMyMMaupDTFYB9c4EMx4Mcbp0sIIw8_KM4h8vBt30n-vsUYaZKGAlQ0/play
 #EXTINF:-1 tvg-name="天映新加坡" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/天映.png" group-title="MV",天映新加坡
 http://cdn5.163189.xyz/163189/typd
@@ -84,12 +84,8 @@ https://cdn6.cc.cd/163189/tvbxh
 https://cdn.qd.je/163189/iqiyi
 #EXTINF:-1 tvg-id="548542" tvg-name="NewTV功夫" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/TVB功夫.png" group-title="MV",TVB亚洲武侠
 https://cdn6.cc.cd/163189/yzwx
-#EXTINF:-1 tvg-name="IPTV星影" tvg-logo="https://raw.githubusercontent.com/sufernnet/jokerone/main/icon/华数星影.png"  group-title="MV",IPTV星影
-http://111.196.129.180:8012/rtp/239.3.1.94:4120
-#EXTINF:-1 tvg-name="IPTV动作影院" tvg-logo="https://raw.githubusercontent.com/sufernnet/jokerone/main/icon/华数动作影院.png"  group-title="MV",IPTV动作影院
-http://111.196.129.180:8012/rtp/239.3.1.94:4120
 #EXTINF:-1 tvg-name="北京IPTV 淘电影" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/淘电影.png"  group-title="MV",淘电影
-http://111.196.129.180:8012/rtp/239.3.1.250:8001
+http://123.122.185.25:6688/rtp/239.3.1.250:8001
 #EXTINF:-1 tvg-id="BesTV4K电影" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/BesTV4K.png" group-title="MV",BesTV4K电影
 http://171.213.221.41:4022/rtp/239.94.1.60:5140
 #======================================================================================================
