@@ -115,11 +115,16 @@ https://cdn.qd.je/163189/now
 https://cdn.qd.je/163189/rthk31
 #EXTINF:-1 tvg-id="RTHK32" tvg-name="RTHK32" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/RTHK32.png" group-title="HK",RTHK32
 https://cdn.qd.je/163189/rthk32
+#EXTINF:-1 tvg-id="TVB 星河" tvg-name="TVB 星河" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/TVB星河.png" group-title="HK",TVB星河
+https://cdn.qd.je/163189/tvbxh
+https://cdn.qd.je/163189/xinghe
+#EXTINF:-1 tvg-id="千禧经典台" tvg-name="千禧經典台" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/千禧经典.png" group-title="HK",千禧经典台
+https://cdn.qd.je/163189/tvbc
 #EXTINF:-1 tvg-id="TVB1" tvg-name="TVB1" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/TVB1.png" group-title="HK",TVB1
 https://cdn.qd.je/163189/tvb1
 #EXTINF:-1 tvg-id="TVBJ1" tvg-name="TVBJ1" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/TVBJ1.png" group-title="HK",TVBJ1
 https://cdn.qd.je/163189/j1
-#EXTINF:-1 tvg-id="翡翠剧集台" tvg-name="翡翠剧集台" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/TVB翡翠剧集台(TVBDRAMA).png" group-title="HK",翡翠剧集台
+#EXTINF:-1 tvg-id="翡翠剧集台" tvg-name="翡翠剧集" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/TVB翡翠剧集台(TVBDRAMA).png" group-title="HK",翡翠剧集台
 https://cdn.qd.je/163189/tvbd
 #EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/明珠.png" group-title="HK",明珠台
 https://cdn.qd.je/163189/mzt
@@ -127,15 +132,11 @@ https://cdn.qd.je/163189/mzt
 https://cdn.qd.je/163189/wxxw
 #EXTINF:-1 tvg-id="华丽翡翠台" tvg-name="華麗翡翠台" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/翡翠.png" group-title="HK",华丽翡翠台
 https://cdn.qd.je/163189/hlt
-#EXTINF:-1 tvg-id="TVB 功夫台" tvg-name="TVB 功夫台" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/TVB功夫.png" group-title="HK",TVB 功夫台
+#EXTINF:-1 tvg-id="TVB 功夫台" tvg-name="功夫台" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/TVB功夫.png" group-title="HK",TVB 功夫台
 https://cdn.qd.je/163189/yzwx
-#EXTINF:-1 tvg-id="TVB娱乐新闻台" tvg-name="TVB娛樂新聞台" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/娱乐新闻.png" group-title="HK",TVB娱乐新闻台
+#EXTINF:-1 tvg-id="TVB娱乐新闻台" tvg-name="娛樂新聞" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/娱乐新闻.png" group-title="HK",TVB娱乐新闻台
 https://cdn.qd.je/163189/ylxw
-#EXTINF:-1 tvg-id="TVB 星河" tvg-name="TVB 星河" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/TVB星河.png" group-title="HK",TVB星河
-https://cdn.qd.je/163189/tvbxh
-https://cdn.qd.je/163189/xinghe
-#EXTINF:-1 tvg-id="千禧经典台" tvg-name="千禧經典台" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/千禧经典.png" group-title="HK",千禧经典台
-https://cdn.qd.je/163189/tvbc
+
 
 #======================================================================================================
 #EXTINF:-1 tvg-id="中天新聞台" tvg-name="中天新聞台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv009_mobile.png" group-title="TW",中天新聞台
