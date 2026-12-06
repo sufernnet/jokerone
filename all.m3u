@@ -74,7 +74,7 @@ http://194.147.100.152/jsy/p3.php/?id=c0AegdiLgQGtv4fmvOXFng&uid=l1.x0ATx0ncXS2N
 http://50.7.233.114:8278/meiyamovie_twn/playlist.m3u8
 #EXTINF:-1 tvg-id="stream-45913713-b47b-402e-a00d-17cd351dbfd2" tvg-name="PopC" tvg-logo="https://php.946985.filegear-sg.me/logo/PopC.png" group-title="MV",PopC
 http://caonima.898757.xyz/l/6A8hhtdS8OdEvUUu7N6ZTFfX44OULwLRA8TH5rwXvG-yOk0AbihBsqRnIYX11DRW/index.m3u8
-#EXTINF:-1 tvg-id="stream-904fc00c-1716-4dfb-a6de-c500b4ac5f81" tvg-name="天映頻道Celestial Movies" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/天映.png" group-title="MV",天映頻道Celestial Movies
+#EXTINF:-1 tvg-id="492" tvg-name="天映頻道Celestial Movies" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/天映.png" group-title="MV",天映頻道Celestial Movies
 http://caonima.898757.xyz/l/Jxaoqj_tMTJO7ZAiJ-e7W1gLJYLzGdUH2bI3WpykU9Z2RNicbC4XdFrlqx0aaaEV/play
 #EXTINF:-1 tvg-id="TVB-5" tvg-name="TVB星河" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/无线星河.png" group-title="MV",TVB星河
 https://cdn6.cc.cd/163189/tvbxh
