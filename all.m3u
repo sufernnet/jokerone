@@ -134,11 +134,20 @@ https://cdn.qd.je/163189/mzt
 https://cdn.qd.je/163189/wxxw
 #EXTINF:-1 tvg-id="华丽翡翠台" tvg-name="華麗翡翠台" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/翡翠.png" group-title="HK",华丽翡翠台
 https://cdn.qd.je/163189/hlt
-#EXTINF:-1 tvg-id="TVB 功夫台" tvg-name="功夫台" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/TVB功夫.png" group-title="HK",TVB 功夫台
-https://cdn.qd.je/163189/yzwx
-#EXTINF:-1 tvg-id="TVB娱乐新闻台" tvg-name="娛樂新聞" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/娱乐新闻.png" group-title="HK",TVB娱乐新闻台
+#EXTINF:-1 tvg-name="TVB 功夫台" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/TVB功夫.png" group-title="HK",TVB亚洲武侠
+http://cdn5.163189.xyz/163189/yzwx
+#EXTINF:-1 tvg-id="TVB娱乐新闻台" tvg-name="娛樂新聞台" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/娱乐新闻.png" group-title="HK",TVB娱乐新闻台
 https://cdn.qd.je/163189/ylxw
-
+#EXTINF:-1 tvg-name="Channel 5" tvg-logo="https://iptv.yang-1989.xyz/logo/Channel%205.webp" group-title="HK",CH5
+http://cdn5.163189.xyz/163189/ch5
+#EXTINF:-1 tvg-name="Channel 8" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/Channel 8.png" group-title="HK",CH8
+http://cdn5.163189.xyz/163189/ch8
+#EXTINF:-1 tvg-name="Channel U" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/Channel U.png" group-title="HK",CHU
+http://cdn5.163189.xyz/163189/chu
+#EXTINF:-1 tvg-name="天映新加坡" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/天映.png" group-title="HK",天映新加坡
+http://cdn5.163189.xyz/163189/typd
+#EXTINF:-1 tvg-name="HUA HEE DAI" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/HUA.webp" group-title="HK",Astro欢喜台
+http://cdn5.163189.xyz/163189/hxt
 
 #======================================================================================================
 #EXTINF:-1 tvg-id="中天新聞台" tvg-name="中天新聞台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv009_mobile.png" group-title="TW",中天新聞台
