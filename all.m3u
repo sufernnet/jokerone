@@ -67,9 +67,9 @@ http://223.156.138.53:12315/rtp/239.76.245.241:1234
 #EXTINF:-1 tvg-id="CHC影迷电影" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/CHC影迷电影.png" group-title="MV",CHC影迷电影
 http://223.156.138.53:12315/rtp/239.76.245.242:1234
 #EXTINF:-1 tvg-id="452" tvg-name=" Now爆谷星影台" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch138_170_122" group-title="MV",Now星影
-https://hrtv.118138.xyz/hr/Tk9X5pif5b2x57Kk.m3u8
+http://194.147.100.152/jsy/p3.php/?id=ZZ1VonUCqKMBGRIlJMO1Ug&uid=l1.gIfIN66k0Zbx0FTo9spcPLvtWQHNYbfC-ZBksl_kD8kcUpiN35U
 #EXTINF:-1 tvg-id="stream-7840cb37-37c7-40c0-8c0d-835f380feabc" tvg-name="Now 爆谷台" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch133_170_122" group-title="MV",Now爆谷
-http://194.147.100.152/jsy/p3.php/?id=c0AegdiLgQGtv4fmvOXFng&uid=l1.x0ATx0ncXS2N-aFPjOkzXzlMSvfFg_cjZu2eWD-0C1DeCdD2uDw
+http://194.147.100.152/jsy/p3.php/?id=c0AegdiLgQGtv4fmvOXFng&uid=l1.gIfIN66k0Zbx0FTo9spcPLvtWQHNYbfC-ZBksl_kD8kcUpiN35U
 #EXTINF:-1 tvg-name="美亚电影" tvg-name="美亚电影" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/美亚电影.png" group-title="MV",美亚电影台
 http://50.7.233.114:8278/meiyamovie_twn/playlist.m3u8
 #EXTINF:-1 tvg-id="stream-45913713-b47b-402e-a00d-17cd351dbfd2" tvg-name="PopC" tvg-logo="https://php.946985.filegear-sg.me/logo/PopC.png" group-title="MV",PopC
