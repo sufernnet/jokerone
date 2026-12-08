@@ -322,8 +322,7 @@ http://caonima.898757.xyz/l/z3FRz_-BhoLbvgSHGkZdsT2YPdxMzdfyeOlSWBa2QL3qileK29OI
 #EXTINF:-1 tvg-id="BesTV4K记录" tvg-name="BesTV4K记录" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/BesTV4K.png" group-title="Discovery",BesTV4K记录
 http://116.237.44.5:4022/rtp/233.18.204.170:5140
 #EXTINF:-1 tvg-id="求索记录" tvg-name="求索记录" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/求索记录.png" group-title="Discovery",求索记录
-#http://171.213.221.41:4022/rtp/239.94.0.21:5140
-http://123.122.163.57:23234/rtp/239.3.1.236:2000
+http://27.10.73.47:8009/rtp/225.0.4.232:7980
 #EXTINF:-1 tvg-id="美食星球" tvg-name="美食星球" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/美食星球.png" group-title="Discovery",美食星球
 
 #EXTINF:-1 tvg-name="Redbull TV" tvg-name="Redbull TV" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/redbull.png"  group-title="Discovery",Redbull TV
