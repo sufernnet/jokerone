@@ -22,12 +22,15 @@ OUTPUT_FILE = BASE_DIR / "all-1.m3u"
 SOURCES = {
     "yang": "https://yang.sufern001.workers.dev/",
     "eric": "https://github.chenc.dev/raw.githubusercontent.com/CKL1211/eric/refs/heads/master/MyIPTV.m3u",
-    "aptv": "https://caonima.898757.xyz/sub/Zz0uFf9Cz0kp/playlist.m3u?profile=aptv",
+    "huashijie": "http://gc.gt.tc/c/huashijie.txt",  # 新增加的 txt 源，用于提取星影和爆谷
 }
 
+# target display name -> (source key, source-side possible names)
 TARGETS = {
-    "Now星影": ("aptv", ["Now星影", "Now 星影", "Now星影台", "Now 爆谷星影台", "Now爆谷星影台", "NOW星影粤", "NOW星影"]),
-    "Now爆谷": ("aptv", ["Now爆谷", "Now 爆谷", "Now爆谷台", "Now 爆谷台", "NOW爆谷粤", "NOW爆谷"]),
+    # 将提取源改为 huashijie，并加上了常见的匹配别名
+    "Now星影": ("huashijie", ["Now星影", "Now 星影", "Now星影台", "Now 爆谷星影台", "Now爆谷星影台", "NOW星影粤", "NOW星影"]),
+    "Now爆谷": ("huashijie", ["Now爆谷", "Now 爆谷", "Now爆谷台", "Now 爆谷台", "NOW爆谷粤", "NOW爆谷"]),
+    # 以下频道的源保持不变
     "美亚电影台": ("aptv", ["美亚电影台", "美亚电影", "美亞電影台", "美亞電影"]),
     "CHC动作电影": ("eric", ["CHC动作电影", "CHC動作電影", "CHC动作", "CHC動作"]),
     "CHC家庭影院": ("eric", ["CHC家庭影院", "CHC家庭"]),
@@ -60,7 +63,7 @@ TARGET_GROUPS = {
 
 def fetch_text(url: str, label: str) -> str:
     req = Request(url, headers={
-        "User-Agent": "Mozilla/5.0 (compatible; JokerOne-IPTV-Updater/1.0)",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
         "Accept": "*/*",
     })
     last_error = None
@@ -125,21 +128,22 @@ def parse_extinf_playlist(content: str) -> dict[str, str]:
 
 
 def parse_text_playlist(content: str) -> dict[str, str]:
+    """强化对 txt / 纯文本格式的解析"""
     result: dict[str, str] = {}
     for raw_line in content.replace("\r\n", "\n").replace("\r", "\n").split("\n"):
         line = raw_line.strip()
         if not line or line.startswith("#"):
             continue
-        if "," in line:
-            name, candidate = line.split(",", 1)
-            candidate = candidate.strip()
-            if valid_url(candidate):
-                result.setdefault(normalize(name.strip()), candidate)
-                continue
-        for separator in ("$", "|", "\t"):
+        
+        # 支持多种分隔符: 逗号, 美元符, 竖线, 制表符
+        for separator in (",", "$", "|", "\t"):
             if separator in line:
                 name, candidate = line.split(separator, 1)
                 candidate = candidate.strip()
+                # 处理可能带有额外标签的情况，例如 "http://... $标签"
+                if separator in candidate:
+                    candidate = candidate.split(separator, 1)[0].strip()
+                    
                 if valid_url(candidate):
                     result.setdefault(normalize(name.strip()), candidate)
                     break
@@ -176,7 +180,7 @@ def parse_group(extinf: str) -> str | None:
     return match.group(1).strip() if match else None
 
 
-def replace_target_urls(original: str, source_indexes: dict[str, dict[str, str]], source_errors: dict[str, str]) -> tuple[str, dict, dict, dict]:
+def replace_target_urls(original: str, source_indexes: dict[str, dict[str, str]], source_errors: dict[str, str]) -> tuple[str, dict]:
     newline = "\r\n" if "\r\n" in original else "\n"
     lines = original.splitlines()
     updated: list[str] = []
@@ -260,10 +264,10 @@ def main() -> int:
         try:
             content = fetch_text(url, f"{key}直播源")
             source_indexes[key] = parse_source(content)
-            print(f"  - {key:5s} : 成功，共解析到 {len(source_indexes[key]):3d} 个频道")
+            print(f"  - {key:10s} : 成功，共解析到 {len(source_indexes[key]):3d} 个频道")
         except Exception as e:
             err_msg = str(e).split("：", 1)[-1]
-            print(f"  - {key:5s} : 失败！({err_msg})")
+            print(f"  - {key:10s} : 失败！({err_msg})")
             source_errors[key] = err_msg
             source_indexes[key] = {}
 
@@ -289,7 +293,6 @@ def main() -> int:
         print(f"✅ [地址已更新] 共 {len(stats['changed'])} 个：")
         for name, old_u, new_u in stats["changed"]:
             print(f"  - {name}")
-            # 隐藏部分链接内容以保持整洁，或打印完整链接
             print(f"    旧: {old_u[:45]}...")
             print(f"    新: {new_u[:45]}...")
     else:
