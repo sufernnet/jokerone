@@ -239,12 +239,15 @@ def main() -> int:
 
     result, changed, missing = replace_target_urls(all_content, source_indexes)
 
-    # all.m3u 可以没有 #EXTM3U 文件头；以频道记录和播放地址作为有效性校验。
-    # 兼容用户现有文件格式，不擅自补写文件头，确保未指定内容不被改动。
+    # 防止输入文件异常或解析失败时生成空文件。
+    # 当前 all.m3u 本身没有 #EXTM3U 头，因此检查频道记录和有效播放地址即可。
     has_channel = any(line.lstrip().startswith("#EXTINF") for line in result.splitlines())
     has_play_url = any(valid_url(line.strip()) for line in result.splitlines())
     if not result.strip() or not has_channel or not has_play_url:
         raise RuntimeError("生成结果校验失败：文件为空、没有频道记录或没有有效播放地址，取消写入。")
+
+    # 每次运行都用本次下载的 all.m3u 和最新直播源重新生成，直接覆盖旧的 all-1.m3u。
+    # 不追加时间戳或其他额外内容，保持输出与原始 M3U 格式一致。
 
     OUTPUT_FILE.write_text(result, encoding="utf-8", newline="")
     print("-" * 58)
