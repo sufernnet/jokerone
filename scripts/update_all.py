@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 从指定直播源提取播放地址，写入 all.m3u 对应频道，输出 all-1.m3u。
-运行完毕后会输出详细的统计信息（成功、保留、跳过）。
+运行完毕后输出表格形式的详细统计信息（成功、保留、跳过）。
 """
 
 from __future__ import annotations
@@ -23,7 +23,7 @@ SOURCES = {
     "yang": "https://yang.sufern001.workers.dev/",
     "eric": "https://github.chenc.dev/raw.githubusercontent.com/CKL1211/eric/refs/heads/master/MyIPTV.m3u",
     "huashijie": "http://gc.gt.tc/c/huashijie.txt",
-    "aptv": "https://caonima.898757.xyz/sub/Zz0uFf9Cz0kp/playlist.m3u?profile=aptv", # 加回aptv，如果403会自动跳过
+    "aptv": "https://caonima.898757.xyz/sub/Zz0uFf9Cz0kp/playlist.m3u?profile=aptv",
 }
 
 TARGETS = {
@@ -202,7 +202,6 @@ def replace_target_urls(original: str, source_indexes: dict[str, dict[str, str]]
                         missing_reason = f"源 {source_key} 下载失败 ({source_errors[source_key]})"
                         new_url = None
                     else:
-                        # 增加了安全取值 .get，防止字典里没有这个源时报错
                         idx = source_indexes.get(source_key, {})
                         new_url = find_source_url(idx, aliases)
                         if not new_url:
@@ -236,10 +235,47 @@ def replace_target_urls(original: str, source_indexes: dict[str, dict[str, str]]
     return result, stats
 
 
+def print_table(headers: list[str], rows: list[tuple], max_col_widths: dict[int, int] = None):
+    """打印整齐的终端表格"""
+    if not rows:
+        return
+    
+    # 计算每列最大宽度（处理中文宽度较难，简单按字符数计算，留出足够 padding）
+    col_widths = [len(h) for h in headers]
+    for row in rows:
+        for i, cell in enumerate(row):
+            text = str(cell)
+            # 粗略处理中文字符宽度
+            calc_len = sum(2 if '\u4e00' <= char <= '\u9fff' else 1 for char in text)
+            if max_col_widths and i in max_col_widths and calc_len > max_col_widths[i]:
+                calc_len = max_col_widths[i]
+            col_widths[i] = max(col_widths[i], calc_len)
+
+    # 表头
+    header_line = " | ".join(h.ljust(w) for h, w in zip(headers, col_widths))
+    print(f"  {header_line}")
+    print(f"  {'-' * len(header_line)}")
+    
+    # 数据行
+    for row in rows:
+        row_cells = []
+        for i, cell in enumerate(row):
+            text = str(cell)
+            # 截断过长 URL
+            if max_col_widths and i in max_col_widths and len(text) > max_col_widths[i]:
+                text = text[:max_col_widths[i]-3] + "..."
+            
+            # 填充空格（中文字符占2格）
+            calc_len = sum(2 if '\u4e00' <= char <= '\u9fff' else 1 for char in text)
+            padding = " " * (col_widths[i] - calc_len + 1)
+            row_cells.append(text + padding)
+        print(f"  {'|'.join(row_cells)}")
+
+
 def main() -> int:
-    print("=" * 58)
+    print("=" * 80)
     print("开始生成 all-1.m3u")
-    print("=" * 58)
+    print("=" * 80)
 
     all_content = fetch_text(INPUT_URL, "all.m3u")
 
@@ -254,10 +290,10 @@ def main() -> int:
         try:
             content = fetch_text(url, f"{key}直播源")
             source_indexes[key] = parse_source(content)
-            print(f"  - {key:10s} : 成功，共解析到 {len(source_indexes[key]):3d} 个频道")
+            print(f"  - {key:10s} : ✅ 成功，解析到 {len(source_indexes[key]):3d} 个频道")
         except Exception as e:
             err_msg = str(e).split("：", 1)[-1]
-            print(f"  - {key:10s} : 失败！({err_msg})")
+            print(f"  - {key:10s} : ❌ 失败！({err_msg})")
             source_errors[key] = err_msg
             source_indexes[key] = {}
 
@@ -275,36 +311,44 @@ def main() -> int:
 
     OUTPUT_FILE.write_text(result, encoding="utf-8", newline="")
 
-    print("\n" + "=" * 58)
-    print("【替换结果统计】")
-    print("=" * 58)
+    print("\n" + "=" * 80)
+    print("【替换结果详细统计】")
+    print("=" * 80)
     
+    # 1. 成功更新的频道
     if stats["changed"]:
-        print(f"✅ [地址已更新] 共 {len(stats['changed'])} 个：")
+        print(f"\n✅ [地址已更新] 共 {len(stats['changed'])} 个：")
+        rows = []
         for name, old_u, new_u in stats["changed"]:
-            print(f"  - {name}")
-            print(f"    旧: {old_u[:45]}...")
-            print(f"    新: {new_u[:45]}...")
+            rows.append((name, old_u, new_u))
+        print_table(["频道名称", "旧地址", "新地址"], rows, max_col_widths={1: 45, 2: 45})
     else:
-        print("✅ [地址已更新] : 无 (没有获取到不同于原文件的新地址)")
+        print("\n✅ [地址已更新] : 无 (没有获取到不同于原文件的新地址)")
 
+    # 2. 地址未变
     if stats["same"]:
         print(f"\n➖ [地址无变化] 共 {len(stats['same'])} 个 (源站地址与旧文件完全一致)：")
-        print(f"  {', '.join(stats['same'])}")
+        print("  " + ", ".join(stats["same"]))
 
+    # 3. 未获取到新地址
     if stats["missing"]:
         print(f"\n❌ [未获取到新地址，保留原地址] 共 {len(stats['missing'])} 个：")
+        rows = []
         for name, reason in stats["missing"]:
-            print(f"  - {name:12s} : {reason}")
-
+            rows.append((name, reason))
+        print_table(["频道名称", "原因"], rows)
+        
+    # 4. 分组不匹配
     if stats["skipped_group"]:
         print(f"\n⚠️ [分组不匹配，安全跳过] 共 {len(stats['skipped_group'])} 个：")
+        rows = []
         for name, act, exp in stats["skipped_group"]:
-            print(f"  - {name:12s} : 实际分组 '{act}' != 预期 '{exp}'")
+            rows.append((name, str(act), str(exp)))
+        print_table(["频道名称", "实际分组", "预期分组"], rows)
 
-    print("=" * 58)
+    print("\n" + "=" * 80)
     print(f"最终文件输出：{OUTPUT_FILE.name}")
-    print("=" * 58 + "\n")
+    print("=" * 80 + "\n")
     return 0
 
 
