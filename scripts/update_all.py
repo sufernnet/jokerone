@@ -22,15 +22,13 @@ OUTPUT_FILE = BASE_DIR / "all-1.m3u"
 SOURCES = {
     "yang": "https://yang.sufern001.workers.dev/",
     "eric": "https://github.chenc.dev/raw.githubusercontent.com/CKL1211/eric/refs/heads/master/MyIPTV.m3u",
-    "huashijie": "http://gc.gt.tc/c/huashijie.txt",  # 新增加的 txt 源，用于提取星影和爆谷
+    "huashijie": "http://gc.gt.tc/c/huashijie.txt",
+    "aptv": "https://caonima.898757.xyz/sub/Zz0uFf9Cz0kp/playlist.m3u?profile=aptv", # 加回aptv，如果403会自动跳过
 }
 
-# target display name -> (source key, source-side possible names)
 TARGETS = {
-    # 将提取源改为 huashijie，并加上了常见的匹配别名
     "Now星影": ("huashijie", ["Now星影", "Now 星影", "Now星影台", "Now 爆谷星影台", "Now爆谷星影台", "NOW星影粤", "NOW星影"]),
     "Now爆谷": ("huashijie", ["Now爆谷", "Now 爆谷", "Now爆谷台", "Now 爆谷台", "NOW爆谷粤", "NOW爆谷"]),
-    # 以下频道的源保持不变
     "美亚电影台": ("aptv", ["美亚电影台", "美亚电影", "美亞電影台", "美亞電影"]),
     "CHC动作电影": ("eric", ["CHC动作电影", "CHC動作電影", "CHC动作", "CHC動作"]),
     "CHC家庭影院": ("eric", ["CHC家庭影院", "CHC家庭"]),
@@ -86,7 +84,6 @@ def fetch_text(url: str, label: str) -> str:
 
 def normalize(value: str) -> str:
     value = value.strip().casefold()
-    # 忽略空格及常见标点差异，并去除常见的画质后缀
     value = re.sub(r"(hd|高清|标清|备用|超清|4k|8k|频道|台)", "", value, flags=re.I)
     return re.sub(r"[\s　_\-—·・:：,，.。()（）\[\]【】]+", "", value)
 
@@ -128,22 +125,17 @@ def parse_extinf_playlist(content: str) -> dict[str, str]:
 
 
 def parse_text_playlist(content: str) -> dict[str, str]:
-    """强化对 txt / 纯文本格式的解析"""
     result: dict[str, str] = {}
     for raw_line in content.replace("\r\n", "\n").replace("\r", "\n").split("\n"):
         line = raw_line.strip()
         if not line or line.startswith("#"):
             continue
-        
-        # 支持多种分隔符: 逗号, 美元符, 竖线, 制表符
         for separator in (",", "$", "|", "\t"):
             if separator in line:
                 name, candidate = line.split(separator, 1)
                 candidate = candidate.strip()
-                # 处理可能带有额外标签的情况，例如 "http://... $标签"
                 if separator in candidate:
                     candidate = candidate.split(separator, 1)[0].strip()
-                    
                 if valid_url(candidate):
                     result.setdefault(normalize(name.strip()), candidate)
                     break
@@ -158,20 +150,17 @@ def parse_source(content: str) -> dict[str, str]:
 
 
 def find_source_url(source_index: dict[str, str], aliases: list[str]) -> str | None:
-    # 1. 优先尝试精确匹配
     for alias in aliases:
         key = normalize(alias)
         value = source_index.get(key)
         if value and valid_url(value):
             return value
             
-    # 2. 如果精确匹配不到，尝试模糊匹配（包含关系）
     for alias in aliases:
         key = normalize(alias)
         for src_key, src_url in source_index.items():
             if key in src_key and valid_url(src_url):
                 return src_url
-                
     return None
 
 
@@ -186,10 +175,10 @@ def replace_target_urls(original: str, source_indexes: dict[str, dict[str, str]]
     updated: list[str] = []
     
     stats = {
-        "changed": [],    # 列表: (频道名, 旧URL, 新URL)
-        "same": [],       # 列表: 频道名 (源站URL和原来一样)
-        "missing": [],    # 列表: (频道名, 原因)
-        "skipped_group": [] # 列表: (频道名, 实际组, 预期组)
+        "changed": [],
+        "same": [],
+        "missing": [],
+        "skipped_group": []
     }
 
     i = 0
@@ -202,19 +191,20 @@ def replace_target_urls(original: str, source_indexes: dict[str, dict[str, str]]
             
             if display_name in TARGETS:
                 actual_group = parse_group(line)
-                expected_group = TARGET_GROUPS[display_name]
+                expected_group = TARGET_GROUPS.get(display_name, "")
                 
                 if actual_group != expected_group:
                     stats["skipped_group"].append((display_name, actual_group, expected_group))
                 else:
                     source_key, aliases = TARGETS[display_name]
                     
-                    # 检查该源是否下载失败
                     if source_key in source_errors:
                         missing_reason = f"源 {source_key} 下载失败 ({source_errors[source_key]})"
                         new_url = None
                     else:
-                        new_url = find_source_url(source_indexes[source_key], aliases)
+                        # 增加了安全取值 .get，防止字典里没有这个源时报错
+                        idx = source_indexes.get(source_key, {})
+                        new_url = find_source_url(idx, aliases)
                         if not new_url:
                             missing_reason = f"在源 {source_key} 中未找到匹配别名"
 
