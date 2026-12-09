@@ -2,8 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 从指定直播源提取播放地址，写入 all.m3u 对应频道，输出 all-1.m3u。
-只替换目标频道的 URL 行；不改动 EXTINF、分组、Logo、频道顺序及其他频道。
-每次运行必定覆盖生成新的 all-1.m3u。
+运行完毕后会输出详细的统计信息（成功、保留、跳过）。
 """
 
 from __future__ import annotations
@@ -26,10 +25,9 @@ SOURCES = {
     "aptv": "https://caonima.898757.xyz/sub/Zz0uFf9Cz0kp/playlist.m3u?profile=aptv",
 }
 
-# target display name -> (source key, source-side possible names)
 TARGETS = {
-    "Now星影": ("aptv", ["Now星影", "Now 星影", "Now星影台", "Now 爆谷星影台", "Now爆谷星影台"]),
-    "Now爆谷": ("aptv", ["Now爆谷", "Now 爆谷", "Now爆谷台", "Now 爆谷台"]),
+    "Now星影": ("aptv", ["Now星影", "Now 星影", "Now星影台", "Now 爆谷星影台", "Now爆谷星影台", "NOW星影粤", "NOW星影"]),
+    "Now爆谷": ("aptv", ["Now爆谷", "Now 爆谷", "Now爆谷台", "Now 爆谷台", "NOW爆谷粤", "NOW爆谷"]),
     "美亚电影台": ("aptv", ["美亚电影台", "美亚电影", "美亞電影台", "美亞電影"]),
     "CHC动作电影": ("eric", ["CHC动作电影", "CHC動作電影", "CHC动作", "CHC動作"]),
     "CHC家庭影院": ("eric", ["CHC家庭影院", "CHC家庭"]),
@@ -48,7 +46,6 @@ TARGETS = {
     "緯來體育": ("yang", ["緯來體育", "緯來體育台", "纬来体育", "纬来体育台", "VL Sports"]),
 }
 
-# 目标频道所在分组白名单，防止同名频道出现在其他分组时被误改。
 TARGET_GROUPS = {
     "Now星影": "MV", "Now爆谷": "MV", "美亚电影台": "MV",
     "CHC动作电影": "MV", "CHC家庭影院": "MV", "CHC影迷电影": "MV",
@@ -157,10 +154,20 @@ def parse_source(content: str) -> dict[str, str]:
 
 
 def find_source_url(source_index: dict[str, str], aliases: list[str]) -> str | None:
+    # 1. 优先尝试精确匹配
     for alias in aliases:
-        value = source_index.get(normalize(alias))
+        key = normalize(alias)
+        value = source_index.get(key)
         if value and valid_url(value):
             return value
+            
+    # 2. 如果精确匹配不到，尝试模糊匹配（包含关系）
+    for alias in aliases:
+        key = normalize(alias)
+        for src_key, src_url in source_index.items():
+            if key in src_key and valid_url(src_url):
+                return src_url
+                
     return None
 
 
@@ -169,12 +176,17 @@ def parse_group(extinf: str) -> str | None:
     return match.group(1).strip() if match else None
 
 
-def replace_target_urls(original: str, source_indexes: dict[str, dict[str, str]]) -> tuple[str, list[str], list[str]]:
+def replace_target_urls(original: str, source_indexes: dict[str, dict[str, str]], source_errors: dict[str, str]) -> tuple[str, dict, dict, dict]:
     newline = "\r\n" if "\r\n" in original else "\n"
     lines = original.splitlines()
     updated: list[str] = []
-    changed: list[str] = []
-    missing: list[str] = []
+    
+    stats = {
+        "changed": [],    # 列表: (频道名, 旧URL, 新URL)
+        "same": [],       # 列表: 频道名 (源站URL和原来一样)
+        "missing": [],    # 列表: (频道名, 原因)
+        "skipped_group": [] # 列表: (频道名, 实际组, 预期组)
+    }
 
     i = 0
     while i < len(lines):
@@ -183,34 +195,51 @@ def replace_target_urls(original: str, source_indexes: dict[str, dict[str, str]]
 
         if line.startswith("#EXTINF"):
             display_name = line.split(",", 1)[1].strip() if "," in line else ""
-            if display_name in TARGETS and parse_group(line) == TARGET_GROUPS[display_name]:
-                source_key, aliases = TARGETS[display_name]
-                new_url = find_source_url(source_indexes[source_key], aliases)
-
-                j = i + 1
-                while j < len(lines) and (not lines[j].strip() or lines[j].lstrip().startswith("#")):
-                    updated.append(lines[j])
-                    j += 1
-
-                if j < len(lines):
-                    old_url = lines[j].strip()
-                    if new_url:
-                        updated.append(new_url)
-                        if old_url != new_url:
-                            changed.append(display_name)
-                    else:
-                        updated.append(lines[j])
-                        missing.append(display_name)
-                    i = j + 1
-                    continue
+            
+            if display_name in TARGETS:
+                actual_group = parse_group(line)
+                expected_group = TARGET_GROUPS[display_name]
+                
+                if actual_group != expected_group:
+                    stats["skipped_group"].append((display_name, actual_group, expected_group))
                 else:
-                    missing.append(display_name)
+                    source_key, aliases = TARGETS[display_name]
+                    
+                    # 检查该源是否下载失败
+                    if source_key in source_errors:
+                        missing_reason = f"源 {source_key} 下载失败 ({source_errors[source_key]})"
+                        new_url = None
+                    else:
+                        new_url = find_source_url(source_indexes[source_key], aliases)
+                        if not new_url:
+                            missing_reason = f"在源 {source_key} 中未找到匹配别名"
+
+                    j = i + 1
+                    while j < len(lines) and (not lines[j].strip() or lines[j].lstrip().startswith("#")):
+                        updated.append(lines[j])
+                        j += 1
+
+                    if j < len(lines):
+                        old_url = lines[j].strip()
+                        if new_url:
+                            updated.append(new_url)
+                            if old_url != new_url:
+                                stats["changed"].append((display_name, old_url, new_url))
+                            else:
+                                stats["same"].append(display_name)
+                        else:
+                            updated.append(lines[j])
+                            stats["missing"].append((display_name, missing_reason))
+                        i = j + 1
+                        continue
+                    else:
+                        stats["missing"].append((display_name, "原文件中缺少播放地址"))
         i += 1
 
     result = newline.join(updated)
     if original.endswith(("\n", "\r")):
         result += newline
-    return result, changed, missing
+    return result, stats
 
 
 def main() -> int:
@@ -220,49 +249,69 @@ def main() -> int:
 
     all_content = fetch_text(INPUT_URL, "all.m3u")
 
-    # 如果原文件没有 #EXTM3U 头，则手动补上，提高播放器兼容性
     if not all_content.lstrip().startswith("#EXTM3U"):
         all_content = "#EXTM3U\n" + all_content
 
     source_indexes: dict[str, dict[str, str]] = {}
+    source_errors: dict[str, str] = {}
+    
+    print("【源站抓取状态】")
     for key, url in SOURCES.items():
         try:
             content = fetch_text(url, f"{key}直播源")
             source_indexes[key] = parse_source(content)
-            print(f"{key}：解析到 {len(source_indexes[key])} 个频道名称")
+            print(f"  - {key:5s} : 成功，共解析到 {len(source_indexes[key]):3d} 个频道")
         except Exception as e:
-            print(f"[警告] 获取源 {key} 失败：{e}")
+            err_msg = str(e).split("：", 1)[-1]
+            print(f"  - {key:5s} : 失败！({err_msg})")
+            source_errors[key] = err_msg
             source_indexes[key] = {}
 
-    result, changed, missing = replace_target_urls(all_content, source_indexes)
+    result, stats = replace_target_urls(all_content, source_indexes, source_errors)
 
     has_channel = any(line.lstrip().startswith("#EXTINF") for line in result.splitlines())
     has_play_url = any(valid_url(line.strip()) for line in result.splitlines())
     if not result.strip() or not has_channel or not has_play_url:
         raise RuntimeError("生成结果校验失败：文件为空、没有频道记录或没有有效播放地址，取消写入。")
 
-    # 每次运行写入不同的北京时间注释在文件末尾，确保内容一定发生变化，强制 GitHub 提交
     beijing_tz = timezone(timedelta(hours=8))
     generated_at = datetime.now(beijing_tz).strftime("%Y-%m-%d %H:%M:%S.%f")
     newline = "\r\n" if "\r\n" in result else "\n"
-    # 确保原内容末尾没有多余的换行，然后再追加时间戳
     result = result.rstrip("\r\n") + newline + f"# Generated at (Beijing): {generated_at}" + newline
 
-    # 写入文件（覆盖模式）
     OUTPUT_FILE.write_text(result, encoding="utf-8", newline="")
 
-    print("-" * 58)
-    print(f"输出文件：{OUTPUT_FILE.name}")
-    print(f"成功替换：{len(changed)} 个频道")
-    for name in changed:
-        print(f"  [地址已更新] {name}")
-    
-    if missing:
-        print(f"源中未找到新地址，保留 all.m3u 原地址：{len(missing)} 个")
-        for name in missing:
-            print(f"  [保留旧地址] {name}")
-            
+    print("\n" + "=" * 58)
+    print("【替换结果统计】")
     print("=" * 58)
+    
+    if stats["changed"]:
+        print(f"✅ [地址已更新] 共 {len(stats['changed'])} 个：")
+        for name, old_u, new_u in stats["changed"]:
+            print(f"  - {name}")
+            # 隐藏部分链接内容以保持整洁，或打印完整链接
+            print(f"    旧: {old_u[:45]}...")
+            print(f"    新: {new_u[:45]}...")
+    else:
+        print("✅ [地址已更新] : 无 (没有获取到不同于原文件的新地址)")
+
+    if stats["same"]:
+        print(f"\n➖ [地址无变化] 共 {len(stats['same'])} 个 (源站地址与旧文件完全一致)：")
+        print(f"  {', '.join(stats['same'])}")
+
+    if stats["missing"]:
+        print(f"\n❌ [未获取到新地址，保留原地址] 共 {len(stats['missing'])} 个：")
+        for name, reason in stats["missing"]:
+            print(f"  - {name:12s} : {reason}")
+
+    if stats["skipped_group"]:
+        print(f"\n⚠️ [分组不匹配，安全跳过] 共 {len(stats['skipped_group'])} 个：")
+        for name, act, exp in stats["skipped_group"]:
+            print(f"  - {name:12s} : 实际分组 '{act}' != 预期 '{exp}'")
+
+    print("=" * 58)
+    print(f"最终文件输出：{OUTPUT_FILE.name}")
+    print("=" * 58 + "\n")
     return 0
 
 
