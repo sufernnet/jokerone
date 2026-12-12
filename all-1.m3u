@@ -76,7 +76,7 @@ http://194.147.100.152/jsy/p3.php/?id=c0AegdiLgQGtv4fmvOXFng&uid=l1.U2xTfNJ5VNNc
 #EXTINF:-1 tvg-id="THRILL" tvg-name="THRILL" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/THRILL.png" group-title="MV",catchplay电影台
 
 #EXTINF:-1 tvg-name="美亚电影" tvg-name="美亚电影" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/美亚电影.png" group-title="MV",美亚电影台
-http://caonima.898757.xyz/l/T0c460B_fZZ49pZyLh5CAv79tpsnSMXZ-_jpXWatZxuCG8yoIr7HMnJbym1XMox9/index.m3u8
+http://167.88.62.43:64003/0.ts
 #EXTINF:-1 tvg-id="stream-45913713-b47b-402e-a00d-17cd351dbfd2" tvg-name="PopC" tvg-logo="https://php.946985.filegear-sg.me/logo/PopC.png" group-title="MV",PopC
 http://caonima.898757.xyz/l/6A8hhtdS8OdEvUUu7N6ZTFfX44OULwLRA8TH5rwXvG-yOk0AbihBsqRnIYX11DRW/index.m3u8
 #EXTINF:-1 tvg-id="492" tvg-name="天映新加坡" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/天映.png" group-title="MV",天映頻道
@@ -112,7 +112,7 @@ https://cdn.qd.je/163189/wxxw
 #EXTINF:-1 tvg-id="TVN" tvg-name="TVN" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/TVN.png" group-title="HK",TVN
 
 #EXTINF:-1 tvg-id="HOY TV" tvg-name="HOYTV" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/HOY77.png" group-title="HK",HOY TV
-https://cdn.qd.je/163189/hoy
+http://caonima.898757.xyz/l/k3dcGjJlvW4jijfPhZbB15_yUgA8uTJGknICq5yDYtRGhIH4U4fWvs9Md7KQ0DPP/index.m3u8
 #EXTINF:-1 tvg-id="HOY资讯台" tvg-name="HOY78" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/HOY78.png" group-title="HK",HOY资讯台
 https://cdn.qd.je/163189/hoy78
 #EXTINF:-1 tvg-id="HOY国际财经台" tvg-name="HOY76" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/HOY76.png"" group-title="HK",HOY国际财经台
@@ -357,10 +357,4 @@ https://iptv.yang-1989.xyz/tw/xtzq7c.m3u8
 https://iptv.yang-1989.xyz/tw/vcasd3.m3u8
 #EXTINF:-1 tvg-id="緯來體育台" tvg-name="緯來體育台" tvg-logo="https://iptv.yang-1989.xyz/logo/緯來體育台.webp" group-title="Sports",緯來體育
 https://iptv.yang-1989.xyz/tw/4gstub.m3u8
-#EXTINF:-1 group-title="MV",THRILL
-http://caonima.898757.xyz/l/OzzIFyDZvsMIPJWOBXa71BpuJ4jLAWlXEqzN-rJzGvXwjAKT0A9n4kCw-Ukpr6lX/index.m3u8
-#EXTINF:-1 group-title="MV",catchplay
-http://167.88.62.43:64003/0.ts
-#EXTINF:-1 group-title="HK",tvn
-http://caonima.898757.xyz/l/k3dcGjJlvW4jijfPhZbB15_yUgA8uTJGknICq5yDYtRGhIH4U4fWvs9Md7KQ0DPP/index.m3u8
-# Generated at (Beijing): 2026-12-12 14:26:12.185557
+# Generated at (Beijing): 2026-12-12 14:30:36.628769
