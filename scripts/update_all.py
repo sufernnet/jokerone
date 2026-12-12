@@ -19,7 +19,6 @@ INPUT_URL = "https://raw.githubusercontent.com/sufernnet/jokerone/refs/heads/mai
 OUTPUT_FILE = BASE_DIR / "all-1.m3u"
 
 SOURCES = {
-    # 修改了 yang 的链接
     "yang": "https://iptv.yang-1989.xyz/playlist.m3u",
     "eric": "https://github.chenc.dev/raw.githubusercontent.com/CKL1211/eric/refs/heads/master/MyIPTV.m3u",
     "huashijie": "https://gh-proxy.org/https://raw.githubusercontent.com/jinzhe333/huashijie-share/main/huashijie.m3u",
@@ -45,9 +44,11 @@ TARGETS = {
     "Catchplay": ("kulao", ["catchplay", "CatchPlay", "CATCHPLAY"]),
     "CATCHPLAY": ("kulao", ["catchplay", "CatchPlay", "CATCHPLAY"]),
 
-    # --- 新增的 yang 源频道 ---
-    "龍祥時代": ("yang", ["龍祥時代", "龙祥时代", "龍祥"]),
+    # --- 新增的 yang 源频道（兼容简体和繁体） ---
+    "龙祥时代": ("yang", ["龍祥時代", "龙祥时代", "龍祥", "龙祥"]),
+    "龍祥時代": ("yang", ["龍祥時代", "龙祥时代", "龍祥", "龙祥"]),
     "CINEMAX": ("yang", ["CINEMAX", "Cinemax", "cinemax"]),
+    "cinemax": ("yang", ["CINEMAX", "Cinemax", "cinemax"]),
 
     # --- 原有的源频道 ---
     "Now星影": ("huashijie", ["Now星影", "Now 星影", "Now星影台", "Now 爆谷星影台", "Now爆谷星影台", "NOW星影粤", "NOW星影"]),
@@ -78,7 +79,8 @@ TARGET_GROUPS = {
     "Catchplay电影台": "MV", "catchplay电影台": "MV", "CATCHPLAY電影台": "MV", 
     "catchplay": "MV", "Catchplay": "MV", "CATCHPLAY": "MV",
 
-    "龍祥時代": "MV", "CINEMAX": "MV",
+    "龙祥时代": "MV", "龍祥時代": "MV", 
+    "CINEMAX": "MV", "cinemax": "MV",
     
     "Now星影": "MV", "Now爆谷": "MV", "美亚电影台": "MV",
     "CHC动作电影": "MV", "CHC家庭影院": "MV", "CHC影迷电影": "MV",
