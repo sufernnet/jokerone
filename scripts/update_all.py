@@ -2,6 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 从指定直播源提取播放地址，写入 all.m3u 对应频道，输出 all-1.m3u。
+表格统计中新增“提取源”列。
 """
 
 from __future__ import annotations
@@ -21,7 +22,6 @@ OUTPUT_FILE = BASE_DIR / "all-1.m3u"
 SOURCES = {
     "yang": "https://yang.sufern001.workers.dev/",
     "eric": "https://github.chenc.dev/raw.githubusercontent.com/CKL1211/eric/refs/heads/master/MyIPTV.m3u",
-    # 修改了 huashijie 的链接
     "huashijie": "https://gh-proxy.org/https://raw.githubusercontent.com/jinzhe333/huashijie-share/main/huashijie.m3u",
     "aptv": "https://caonima.898757.xyz/sub/Zz0uFf9Cz0kp/playlist.m3u?profile=aptv",
     "kulao": "https://kulao.sufern001.workers.dev/",
@@ -33,10 +33,17 @@ TARGETS = {
 
     # --- kulao 源频道 ---
     "TVN": ("kulao", ["TVN", "tvN", "tvn", "TVn"]),
-    "catchplay电影台": ("kulao", ["catchplay", "CatchPlay", "catchplay电影", "catchplay电影台", "CATCHPLAY"]),
+    "tvn": ("kulao", ["tvn", "tvN", "TVN"]),
+    
     "THRILL": ("kulao", ["THRILL", "Thrill", "thrill"]),
+    "thrill": ("kulao", ["THRILL", "Thrill", "thrill"]),
+    
+    "Catchplay电影台": ("kulao", ["catchplay", "CatchPlay", "catchplay电影", "catchplay电影台", "CATCHPLAY", "CATCHPLAY電影台"]),
+    "catchplay电影台": ("kulao", ["catchplay", "CatchPlay", "catchplay电影", "catchplay电影台", "CATCHPLAY", "CATCHPLAY電影台"]),
+    "CATCHPLAY電影台": ("kulao", ["catchplay", "CatchPlay", "catchplay电影", "catchplay电影台", "CATCHPLAY", "CATCHPLAY電影台"]),
     "catchplay": ("kulao", ["catchplay", "CatchPlay", "CATCHPLAY"]), 
-    "tvn": ("kulao", ["tvn", "tvN", "TVN"]),           
+    "Catchplay": ("kulao", ["catchplay", "CatchPlay", "CATCHPLAY"]),
+    "CATCHPLAY": ("kulao", ["catchplay", "CatchPlay", "CATCHPLAY"]),
 
     # --- 原有的源频道 ---
     "Now星影": ("huashijie", ["Now星影", "Now 星影", "Now星影台", "Now 爆谷星影台", "Now爆谷星影台", "NOW星影粤", "NOW星影"]),
@@ -60,11 +67,12 @@ TARGETS = {
 }
 
 TARGET_GROUPS = {
-    # KIX 属于 MV 分组
     "KIX": "MV",
-
-    "TVN": "HK", "catchplay电影台": "MV", "THRILL": "MV",
-    "catchplay": "MV", "tvn": "HK",
+    "TVN": "HK", "tvn": "HK",
+    "THRILL": "MV", "thrill": "MV",
+    
+    "Catchplay电影台": "MV", "catchplay电影台": "MV", "CATCHPLAY電影台": "MV", 
+    "catchplay": "MV", "Catchplay": "MV", "CATCHPLAY": "MV",
     
     "Now星影": "MV", "Now爆谷": "MV", "美亚电影台": "MV",
     "CHC动作电影": "MV", "CHC家庭影院": "MV", "CHC影迷电影": "MV",
@@ -239,7 +247,6 @@ def replace_target_urls(original: str, source_indexes: dict[str, dict[str, str]]
                         if not new_url:
                             missing_reason = f"在源 {source_key} 中未找到匹配别名"
 
-                    # 寻找 URL 时，遇到下一个 #EXTINF 必须立刻停止，防止篡改其他频道
                     j = i + 1
                     while j < len(lines) and (not lines[j].strip() or lines[j].lstrip().startswith("#")):
                         if lines[j].lstrip().startswith("#EXTINF"):
@@ -254,7 +261,8 @@ def replace_target_urls(original: str, source_indexes: dict[str, dict[str, str]]
                         if new_url:
                             updated.append(new_url)
                             if old_url != new_url:
-                                stats["changed"].append((display_name, old_url, new_url))
+                                # 记录提取源
+                                stats["changed"].append((display_name, old_url, new_url, source_key))
                             else:
                                 stats["same"].append(display_name)
                         else:
@@ -265,7 +273,7 @@ def replace_target_urls(original: str, source_indexes: dict[str, dict[str, str]]
                     else:
                         if new_url:
                             updated.append(new_url)
-                            stats["changed"].append((display_name, "(无)", new_url))
+                            stats["changed"].append((display_name, "(无)", new_url, source_key))
                         else:
                             stats["missing"].append((display_name, "原文件中缺少播放地址，且源中未找到"))
                         i = j
@@ -352,8 +360,9 @@ def main() -> int:
     
     if stats["changed"]:
         print(f"\n✅ [地址已更新] 共 {len(stats['changed'])} 个：")
-        rows = [(n, o, nw) for n, o, nw in stats["changed"]]
-        print_table(["频道名称", "旧地址", "新地址"], rows, max_col_widths={1: 45, 2: 45})
+        # 将提取源作为第四列加入
+        rows = [(n, o, nw, src) for n, o, nw, src in stats["changed"]]
+        print_table(["频道名称", "旧地址", "新地址", "提取源"], rows, max_col_widths={1: 45, 2: 45})
     else:
         print("\n✅ [地址已更新] : 无")
 
