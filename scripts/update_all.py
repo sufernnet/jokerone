@@ -2,7 +2,6 @@
 # -*- coding: utf-8 -*-
 """
 从指定直播源提取播放地址，写入 all.m3u 对应频道，输出 all-1.m3u。
-表格统计中新增“提取源”列。
 """
 
 from __future__ import annotations
@@ -20,6 +19,7 @@ INPUT_URL = "https://raw.githubusercontent.com/sufernnet/jokerone/refs/heads/mai
 OUTPUT_FILE = BASE_DIR / "all-1.m3u"
 
 SOURCES = {
+    # 修改了 yang 的链接
     "yang": "https://iptv.yang-1989.xyz/playlist.m3u",
     "eric": "https://github.chenc.dev/raw.githubusercontent.com/CKL1211/eric/refs/heads/master/MyIPTV.m3u",
     "huashijie": "https://gh-proxy.org/https://raw.githubusercontent.com/jinzhe333/huashijie-share/main/huashijie.m3u",
@@ -44,6 +44,10 @@ TARGETS = {
     "catchplay": ("kulao", ["catchplay", "CatchPlay", "CATCHPLAY"]), 
     "Catchplay": ("kulao", ["catchplay", "CatchPlay", "CATCHPLAY"]),
     "CATCHPLAY": ("kulao", ["catchplay", "CatchPlay", "CATCHPLAY"]),
+
+    # --- 新增的 yang 源频道 ---
+    "龍祥時代": ("yang", ["龍祥時代", "龙祥时代", "龍祥"]),
+    "CINEMAX": ("yang", ["CINEMAX", "Cinemax", "cinemax"]),
 
     # --- 原有的源频道 ---
     "Now星影": ("huashijie", ["Now星影", "Now 星影", "Now星影台", "Now 爆谷星影台", "Now爆谷星影台", "NOW星影粤", "NOW星影"]),
@@ -73,6 +77,8 @@ TARGET_GROUPS = {
     
     "Catchplay电影台": "MV", "catchplay电影台": "MV", "CATCHPLAY電影台": "MV", 
     "catchplay": "MV", "Catchplay": "MV", "CATCHPLAY": "MV",
+
+    "龍祥時代": "MV", "CINEMAX": "MV",
     
     "Now星影": "MV", "Now爆谷": "MV", "美亚电影台": "MV",
     "CHC动作电影": "MV", "CHC家庭影院": "MV", "CHC影迷电影": "MV",
@@ -261,7 +267,6 @@ def replace_target_urls(original: str, source_indexes: dict[str, dict[str, str]]
                         if new_url:
                             updated.append(new_url)
                             if old_url != new_url:
-                                # 记录提取源
                                 stats["changed"].append((display_name, old_url, new_url, source_key))
                             else:
                                 stats["same"].append(display_name)
@@ -360,7 +365,6 @@ def main() -> int:
     
     if stats["changed"]:
         print(f"\n✅ [地址已更新] 共 {len(stats['changed'])} 个：")
-        # 将提取源作为第四列加入
         rows = [(n, o, nw, src) for n, o, nw, src in stats["changed"]]
         print_table(["频道名称", "旧地址", "新地址", "提取源"], rows, max_col_widths={1: 45, 2: 45})
     else:
