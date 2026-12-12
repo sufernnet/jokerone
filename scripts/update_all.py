@@ -29,13 +29,13 @@ SOURCES = {
 
 # 目标频道 -> (源键, 匹配别名列表)
 TARGETS = {
-    # --- 新增的 kulao 源频道 ---
-    "TVN": ("kulao", ["TVN", "tvN", "tvn", "TVn"]),
-    "catchplay电影台": ("kulao", ["catchplay", "CatchPlay", "catchplay电影", "catchplay电影台"]),
+    # --- kulao 源频道 ---
+    "TVN": ("kulao", ["TVN", "tvN", "tvn", "TVn", "TVN高清"]),
+    "catchplay电影台": ("kulao", ["catchplay", "CatchPlay", "catchplay电影", "catchplay电影台", "CATCHPLAY"]),
     "THRILL": ("kulao", ["THRILL", "Thrill", "thrill"]),
-    "catchplay": ("kulao", ["catchplay", "CatchPlay"]), # 兼容如果原文件叫catchplay
-    "tvn": ("kulao", ["tvn", "tvN", "TVN"]),            # 兼容如果原文件叫tvn
-    # ----------------------------
+    # 兼容别名
+    "catchplay": ("kulao", ["catchplay", "CatchPlay", "CATCHPLAY"]), 
+    "tvn": ("kulao", ["tvn", "tvN", "TVN"]),           
 
     # --- 原有的源频道 ---
     "Now星影": ("huashijie", ["Now星影", "Now 星影", "Now星影台", "Now 爆谷星影台", "Now爆谷星影台", "NOW星影粤", "NOW星影"]),
@@ -58,7 +58,7 @@ TARGETS = {
     "緯來體育": ("yang", ["緯來體育", "緯來體育台", "纬来体育", "纬来体育台", "VL Sports"]),
 }
 
-# 目标频道所在分组白名单，防止同名频道出现在其他分组时被误改。
+# 目标频道所在分组
 TARGET_GROUPS = {
     "TVN": "HK", "catchplay电影台": "MV", "THRILL": "MV",
     "catchplay": "MV", "tvn": "HK",
@@ -145,6 +145,9 @@ def parse_text_playlist(content: str) -> dict[str, str]:
         line = raw_line.strip()
         if not line or line.startswith("#"):
             continue
+        
+        # 兼容逗号、美元符、竖线、制表符
+        found = False
         for separator in (",", "$", "|", "\t"):
             if separator in line:
                 name, candidate = line.split(separator, 1)
@@ -153,7 +156,17 @@ def parse_text_playlist(content: str) -> dict[str, str]:
                     candidate = candidate.split(separator, 1)[0].strip()
                 if valid_url(candidate):
                     result.setdefault(normalize(name.strip()), candidate)
+                    found = True
                     break
+        if found:
+            continue
+
+        # 兼容空格分隔：比如 "TVN http://xxx"
+        parts = line.split()
+        if len(parts) >= 2 and valid_url(parts[-1]):
+            name = " ".join(parts[:-1])
+            result.setdefault(normalize(name.strip()), parts[-1])
+            
     return result
 
 
@@ -195,8 +208,11 @@ def replace_target_urls(original: str, source_indexes: dict[str, dict[str, str]]
         "changed": [],
         "same": [],
         "missing": [],
-        "skipped_group": []
+        "skipped_group": [],
+        "appended": []
     }
+
+    handled_names = set()
 
     i = 0
     while i < len(lines):
@@ -207,10 +223,15 @@ def replace_target_urls(original: str, source_indexes: dict[str, dict[str, str]]
             display_name = line.split(",", 1)[1].strip() if "," in line else ""
             
             if display_name in TARGETS:
+                handled_names.add(display_name)
                 actual_group = parse_group(line)
                 expected_group = TARGET_GROUPS.get(display_name, "")
                 
-                if actual_group != expected_group:
+                # 【修复】忽略大小写和空格比较分组
+                actual_g = actual_group.strip().casefold() if actual_group else ""
+                expected_g = expected_group.strip().casefold()
+                
+                if actual_g != expected_g:
                     stats["skipped_group"].append((display_name, actual_group, expected_group))
                 else:
                     source_key, aliases = TARGETS[display_name]
@@ -249,6 +270,32 @@ def replace_target_urls(original: str, source_indexes: dict[str, dict[str, str]]
     result = newline.join(updated)
     if original.endswith(("\n", "\r")):
         result += newline
+
+    # 【兜底】如果某些配置在 TARGETS 里的频道，原文件根本没有，则追加到末尾
+    for name, cfg in TARGETS.items():
+        if name in handled_names:
+            continue
+        source_key, aliases = cfg
+        group = TARGET_GROUPS.get(name, "未分组")
+        
+        # 过滤掉为了兼容而加的别名
+        if name in ["catchplay", "tvn"]: 
+            continue 
+
+        if source_key in source_errors:
+            stats["missing"].append((f"[新增]{name}", f"源 {source_key} 下载失败"))
+            continue
+
+        idx = source_indexes.get(source_key, {})
+        new_url = find_source_url(idx, aliases)
+        if not new_url:
+            stats["missing"].append((f"[新增]{name}", f"在源 {source_key} 中未找到匹配别名"))
+            continue
+
+        extinf = f'#EXTINF:-1 group-title="{group}",{name}'
+        result = result.rstrip("\r\n") + newline + extinf + newline + new_url + newline
+        stats["appended"].append((name, group, new_url))
+
     return result, stats
 
 
@@ -306,6 +353,14 @@ def main() -> int:
             source_errors[key] = err_msg
             source_indexes[key] = {}
 
+    # 【诊断】打印 kulao 源的部分频道名
+    if "kulao" in source_indexes and source_indexes["kulao"]:
+        sample = list(source_indexes["kulao"].keys())[:20]
+        print("\n【kulao 源部分解析结果预览】")
+        print(f"  {', '.join(sample)}")
+        if len(source_indexes["kulao"]) > 20:
+            print(f"  ...等共 {len(source_indexes['kulao'])} 个频道")
+
     result, stats = replace_target_urls(all_content, source_indexes, source_errors)
 
     has_channel = any(line.lstrip().startswith("#EXTINF") for line in result.splitlines())
@@ -324,36 +379,31 @@ def main() -> int:
     print("【替换结果详细统计】")
     print("=" * 80)
     
-    # 1. 成功更新的频道
     if stats["changed"]:
         print(f"\n✅ [地址已更新] 共 {len(stats['changed'])} 个：")
-        rows = []
-        for name, old_u, new_u in stats["changed"]:
-            rows.append((name, old_u, new_u))
+        rows = [(n, o, nw) for n, o, nw in stats["changed"]]
         print_table(["频道名称", "旧地址", "新地址"], rows, max_col_widths={1: 45, 2: 45})
     else:
-        print("\n✅ [地址已更新] : 无 (没有获取到不同于原文件的新地址)")
+        print("\n✅ [地址已更新] : 无")
 
-    # 2. 地址未变
     if stats["same"]:
-        print(f"\n➖ [地址无变化] 共 {len(stats['same'])} 个 (源站地址与旧文件完全一致)：")
+        print(f"\n➖ [地址无变化] 共 {len(stats['same'])} 个：")
         print("  " + ", ".join(stats["same"]))
 
-    # 3. 未获取到新地址
     if stats["missing"]:
-        print(f"\n❌ [未获取到新地址，保留原地址] 共 {len(stats['missing'])} 个：")
-        rows = []
-        for name, reason in stats["missing"]:
-            rows.append((name, reason))
+        print(f"\n❌ [未获取到新地址] 共 {len(stats['missing'])} 个：")
+        rows = [(n, r) for n, r in stats["missing"]]
         print_table(["频道名称", "原因"], rows)
         
-    # 4. 分组不匹配
     if stats["skipped_group"]:
         print(f"\n⚠️ [分组不匹配，安全跳过] 共 {len(stats['skipped_group'])} 个：")
-        rows = []
-        for name, act, exp in stats["skipped_group"]:
-            rows.append((name, str(act), str(exp)))
+        rows = [(n, str(a), str(e)) for n, a, e in stats["skipped_group"]]
         print_table(["频道名称", "实际分组", "预期分组"], rows)
+
+    if stats["appended"]:
+        print(f"\n🆕 [自动追加频道] 共 {len(stats['appended'])} 个：")
+        rows = [(n, g, u) for n, g, u in stats["appended"]]
+        print_table(["频道名称", "所属分组", "地址"], rows, max_col_widths={2: 45})
 
     print("\n" + "=" * 80)
     print(f"最终文件输出：{OUTPUT_FILE.name}")
