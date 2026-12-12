@@ -44,11 +44,13 @@ TARGETS = {
     "Catchplay": ("kulao", ["catchplay", "CatchPlay", "CATCHPLAY"]),
     "CATCHPLAY": ("kulao", ["catchplay", "CatchPlay", "CATCHPLAY"]),
 
-    # --- 新增的 yang 源频道（兼容简体和繁体） ---
+    # --- yang 源频道 ---
     "龙祥时代": ("yang", ["龍祥時代", "龙祥时代", "龍祥", "龙祥"]),
     "龍祥時代": ("yang", ["龍祥時代", "龙祥时代", "龍祥", "龙祥"]),
     "CINEMAX": ("yang", ["CINEMAX", "Cinemax", "cinemax"]),
     "cinemax": ("yang", ["CINEMAX", "Cinemax", "cinemax"]),
+    # 新增东森电影
+    "东森电影": ("yang", ["东森电影", "東森電影", "东森电影台", "東森電影台"]),
 
     # --- 原有的源频道 ---
     "Now星影": ("huashijie", ["Now星影", "Now 星影", "Now星影台", "Now 爆谷星影台", "Now爆谷星影台", "NOW星影粤", "NOW星影"]),
@@ -81,6 +83,7 @@ TARGET_GROUPS = {
 
     "龙祥时代": "MV", "龍祥時代": "MV", 
     "CINEMAX": "MV", "cinemax": "MV",
+    "东森电影": "MV", # 新增东森电影
     
     "Now星影": "MV", "Now爆谷": "MV", "美亚电影台": "MV",
     "CHC动作电影": "MV", "CHC家庭影院": "MV", "CHC影迷电影": "MV",
