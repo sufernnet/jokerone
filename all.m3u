@@ -78,6 +78,11 @@ http://194.147.100.152/jsy/p3.php/?id=c0AegdiLgQGtv4fmvOXFng&uid=l1.gIfIN66k0Zbx
 
 #EXTINF:-1 tvg-name="美亚电影" tvg-name="美亚电影" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/美亚电影.png" group-title="MV",美亚电影台
 http://50.7.233.114:8278/meiyamovie_twn/playlist.m3u8
+
+#EXTINF:-1 tvg-id="龍祥時代" tvg-name="龍祥時代" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/龙祥电影.png" group-title="MV",龙祥时代
+
+#EXTINF:-1 tvg-id="CINEMAX" tvg-name="CINEMAX" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/龙祥电影.png" group-title="MV",CINEMAX
+
 #EXTINF:-1 tvg-id="stream-45913713-b47b-402e-a00d-17cd351dbfd2" tvg-name="PopC" tvg-logo="https://php.946985.filegear-sg.me/logo/PopC.png" group-title="MV",PopC
 http://caonima.898757.xyz/l/6A8hhtdS8OdEvUUu7N6ZTFfX44OULwLRA8TH5rwXvG-yOk0AbihBsqRnIYX11DRW/index.m3u8
 #EXTINF:-1 tvg-id="492" tvg-name="天映新加坡" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/天映.png" group-title="MV",天映頻道
