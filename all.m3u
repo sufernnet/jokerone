@@ -72,6 +72,8 @@ http://194.147.100.152/jsy/p3.php/?id=ZZ1VonUCqKMBGRIlJMO1Ug&uid=l1.gIfIN66k0Zbx
 http://194.147.100.152/jsy/p3.php/?id=c0AegdiLgQGtv4fmvOXFng&uid=l1.gIfIN66k0Zbx0FTo9spcPLvtWQHNYbfC-ZBksl_kD8kcUpiN35U
 #EXTINF:-1 tvg-id="catchplay电影台" tvg-name="catchplay电影台" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/catchplay电影.png" group-title="MV",catchplay电影台
 
+#EXTINF:-1 tvg-id="THRILL" tvg-name="THRILL" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/THRILL.png" group-title="MV",catchplay电影台
+
 #EXTINF:-1 tvg-name="美亚电影" tvg-name="美亚电影" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/美亚电影.png" group-title="MV",美亚电影台
 http://50.7.233.114:8278/meiyamovie_twn/playlist.m3u8
 #EXTINF:-1 tvg-id="stream-45913713-b47b-402e-a00d-17cd351dbfd2" tvg-name="PopC" tvg-logo="https://php.946985.filegear-sg.me/logo/PopC.png" group-title="MV",PopC
