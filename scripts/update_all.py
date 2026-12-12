@@ -2,7 +2,6 @@
 # -*- coding: utf-8 -*-
 """
 从指定直播源提取播放地址，写入 all.m3u 对应频道，输出 all-1.m3u。
-修复了频道缺失URL时导致链接错位覆盖其他频道的BUG。
 """
 
 from __future__ import annotations
@@ -22,12 +21,16 @@ OUTPUT_FILE = BASE_DIR / "all-1.m3u"
 SOURCES = {
     "yang": "https://yang.sufern001.workers.dev/",
     "eric": "https://github.chenc.dev/raw.githubusercontent.com/CKL1211/eric/refs/heads/master/MyIPTV.m3u",
+    # 修改了 huashijie 的链接
     "huashijie": "https://gh-proxy.org/https://raw.githubusercontent.com/jinzhe333/huashijie-share/main/huashijie.m3u",
     "aptv": "https://caonima.898757.xyz/sub/Zz0uFf9Cz0kp/playlist.m3u?profile=aptv",
     "kulao": "https://kulao.sufern001.workers.dev/",
 }
 
 TARGETS = {
+    # --- 新增的 KIX 频道 ---
+    "KIX": ("aptv", ["KIX", "kix", "Kix"]),
+
     # --- kulao 源频道 ---
     "TVN": ("kulao", ["TVN", "tvN", "tvn", "TVn"]),
     "catchplay电影台": ("kulao", ["catchplay", "CatchPlay", "catchplay电影", "catchplay电影台", "CATCHPLAY"]),
@@ -57,6 +60,9 @@ TARGETS = {
 }
 
 TARGET_GROUPS = {
+    # KIX 属于 MV 分组
+    "KIX": "MV",
+
     "TVN": "HK", "catchplay电影台": "MV", "THRILL": "MV",
     "catchplay": "MV", "tvn": "HK",
     
@@ -233,11 +239,11 @@ def replace_target_urls(original: str, source_indexes: dict[str, dict[str, str]]
                         if not new_url:
                             missing_reason = f"在源 {source_key} 中未找到匹配别名"
 
-                    # 【核心修复】寻找 URL 时，遇到 #EXTINF 必须立刻停止，防止篡改下一个频道的链接！
+                    # 寻找 URL 时，遇到下一个 #EXTINF 必须立刻停止，防止篡改其他频道
                     j = i + 1
                     while j < len(lines) and (not lines[j].strip() or lines[j].lstrip().startswith("#")):
                         if lines[j].lstrip().startswith("#EXTINF"):
-                            break  # 绝不吃掉下一个频道的头
+                            break
                         updated.append(lines[j])
                         j += 1
                         
@@ -257,7 +263,6 @@ def replace_target_urls(original: str, source_indexes: dict[str, dict[str, str]]
                         i = j + 1
                         continue
                     else:
-                        # 如果原文件缺链接（直接跟了下一个 #EXTINF）
                         if new_url:
                             updated.append(new_url)
                             stats["changed"].append((display_name, "(无)", new_url))
