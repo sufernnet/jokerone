@@ -20,7 +20,7 @@ INPUT_URL = "https://raw.githubusercontent.com/sufernnet/jokerone/refs/heads/mai
 OUTPUT_FILE = BASE_DIR / "all-1.m3u"
 
 SOURCES = {
-    "yang": "https://yang.sufern001.workers.dev/",
+    "yang": "https://iptv.yang-1989.xyz/playlist.m3u",
     "eric": "https://github.chenc.dev/raw.githubusercontent.com/CKL1211/eric/refs/heads/master/MyIPTV.m3u",
     "huashijie": "https://gh-proxy.org/https://raw.githubusercontent.com/jinzhe333/huashijie-share/main/huashijie.m3u",
     "aptv": "https://caonima.898757.xyz/sub/Zz0uFf9Cz0kp/playlist.m3u?profile=aptv",
