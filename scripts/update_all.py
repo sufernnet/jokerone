@@ -22,7 +22,7 @@ OUTPUT_FILE = BASE_DIR / "all-1.m3u"
 SOURCES = {
     "yang": "https://yang.sufern001.workers.dev/",
     "eric": "https://github.chenc.dev/raw.githubusercontent.com/CKL1211/eric/refs/heads/master/MyIPTV.m3u",
-    "huashijie": "http://gc.gt.tc/c/huashijie.txt",
+    "huashijie": "https://gh-proxy.org/https://raw.githubusercontent.com/jinzhe333/huashijie-share/main/huashijie.m3u",
     "aptv": "https://caonima.898757.xyz/sub/Zz0uFf9Cz0kp/playlist.m3u?profile=aptv",
     "kulao": "https://kulao.sufern001.workers.dev/",
 }
