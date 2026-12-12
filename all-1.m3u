@@ -71,9 +71,8 @@ http://180.165.58.191:4022/rtp/233.18.204.175:5140
 http://194.147.100.152/jsy/p3.php/?id=ZZ1VonUCqKMBGRIlJMO1Ug&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
 #EXTINF:-1 tvg-id="stream-7840cb37-37c7-40c0-8c0d-835f380feabc" tvg-name="Now 爆谷台" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch133_170_122" group-title="MV",Now爆谷
 http://194.147.100.152/jsy/p3.php/?id=c0AegdiLgQGtv4fmvOXFng&uid=l1._rVhAexDrPu6j8-sXvaNqeXANeHgszpsYfoF-ZL1ce-AjBE9g1s
-#EXTINF:-1 tvg-id="catchplay电影台" tvg-name="CATCHPLAY電影台" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/catchplay电影.png" group-title="MV",catchplay电影台
+#EXTINF:-1 tvg-id="catchplay电影台" tvg-name="CATCHPLAY電影台" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/catchplay电影.png" group-title="MV",Catchplay电影台
 
-http://167.88.62.43:64003/0.ts
 #EXTINF:-1 tvg-id="THRILL" tvg-name="THRILL" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/THRILL.png" group-title="MV",THRILL
 
 http://caonima.898757.xyz/l/OzzIFyDZvsMIPJWOBXa71BpuJ4jLAWlXEqzN-rJzGvXwjAKT0A9n4kCw-Ukpr6lX/index.m3u8
@@ -363,4 +362,4 @@ https://iptv.yang-1989.xyz/tw/xtzq7c.m3u8
 https://iptv.yang-1989.xyz/tw/vcasd3.m3u8
 #EXTINF:-1 tvg-id="緯來體育台" tvg-name="緯來體育台" tvg-logo="https://iptv.yang-1989.xyz/logo/緯來體育台.webp" group-title="Sports",緯來體育
 https://iptv.yang-1989.xyz/tw/4gstub.m3u8
-# Generated at (Beijing): 2026-12-12 15:19:04.136231
+# Generated at (Beijing): 2026-12-12 19:19:20.216812
