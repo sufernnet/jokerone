@@ -27,6 +27,10 @@ SOURCES = {
 }
 
 TARGETS = {
+    # --- 新增频道 ---
+    "天映頻道": ("kulao", ["天映頻道", "天映频道", "天映", "天映电影", "天映電影", "Celestial Movies"]),
+    "探索頻道": ("huashijie", ["探索頻道", "探索频道", "Discovery Channel", "Discovery"]),
+
     # --- 新增的 KIX 频道 ---
     "KIX": ("aptv", ["KIX", "kix", "Kix"]),
 
@@ -49,7 +53,6 @@ TARGETS = {
     "龍祥時代": ("yang", ["龍祥時代", "龙祥时代", "龍祥", "龙祥"]),
     "CINEMAX": ("yang", ["CINEMAX", "Cinemax", "cinemax"]),
     "cinemax": ("yang", ["CINEMAX", "Cinemax", "cinemax"]),
-    # 新增东森电影
     "东森电影": ("yang", ["东森电影", "東森電影", "东森电影台", "東森電影台"]),
 
     # --- 原有的源频道 ---
@@ -74,6 +77,10 @@ TARGETS = {
 }
 
 TARGET_GROUPS = {
+    # 新增分组配置
+    "天映頻道": "MV",
+    "探索頻道": "Discovery",
+
     "KIX": "MV",
     "TVN": "HK", "tvn": "HK",
     "THRILL": "MV", "thrill": "MV",
@@ -83,7 +90,7 @@ TARGET_GROUPS = {
 
     "龙祥时代": "MV", "龍祥時代": "MV", 
     "CINEMAX": "MV", "cinemax": "MV",
-    "东森电影": "MV", # 新增东森电影
+    "东森电影": "MV",
     
     "Now星影": "MV", "Now爆谷": "MV", "美亚电影台": "MV",
     "CHC动作电影": "MV", "CHC家庭影院": "MV", "CHC影迷电影": "MV",
