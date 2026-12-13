@@ -96,11 +96,11 @@ https://iptv.yang-1989.xyz/tw/4b4myz.m3u8
 http://caonima.898757.xyz/l/6A8hhtdS8OdEvUUu7N6ZTFfX44OULwLRA8TH5rwXvG-yOk0AbihBsqRnIYX11DRW/index.m3u8
 #EXTINF:-1 tvg-id="492" tvg-name="天映新加坡" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/天映.png" group-title="MV",天映頻道
 https://hrtv.118138.xyz/hr/5aSp5pig55S15b2x.m3u8
-#EXTINF:-1 tvg-id="TVB-5" tvg-name="TVB星河" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/无线星河.png" group-title="MV",TVB星河
+#EXTINF:-1 tvg-id="TVB星河" tvg-name="TVB星河" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/无线星河.png" group-title="MV",TVB星河
 https://cdn6.cc.cd/163189/tvbxh
 #EXTINF:-1 tvg-id="g-67a67f" tvg-name="iQIYI" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/Astro_iQIYI.png" group-title="MV",爱奇艺
 https://cdn.qd.je/163189/iqiyi
-#EXTINF:-1 tvg-id="548542" tvg-name="NewTV功夫" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/TVB功夫.png" group-title="MV",TVB亚洲武侠
+#EXTINF:-1 tvg-id="NewTV功夫" tvg-name="NewTV功夫" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/TVB功夫.png" group-title="MV",TVB亚洲武侠
 https://cdn6.cc.cd/163189/yzwx
 #EXTINF:-1 tvg-name="北京IPTV 淘电影" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/淘电影.png"  group-title="MV",淘电影
 http://123.120.132.55:4022/rtp/239.3.1.250:8001
