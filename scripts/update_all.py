@@ -28,10 +28,11 @@ SOURCES = {
 
 TARGETS = {
     # --- 新增频道 ---
+    "BBC EARTH": ("huashijie", ["BBC EARTH", "BBC EARTH HD", "BBCEarth", "BBC Earth", "BBC地球"]),
     "天映頻道": ("kulao", ["天映頻道", "天映频道", "天映", "天映电影", "天映電影", "Celestial Movies"]),
     "探索頻道": ("huashijie", ["探索頻道", "探索频道", "Discovery Channel", "Discovery"]),
 
-    # --- 新增的 KIX 频道 ---
+    # --- KIX 频道 ---
     "KIX": ("aptv", ["KIX", "kix", "Kix"]),
 
     # --- kulao 源频道 ---
@@ -77,7 +78,8 @@ TARGETS = {
 }
 
 TARGET_GROUPS = {
-    # 新增分组配置
+    # 新增频道分组配置
+    "BBC EARTH": "Discovery",
     "天映頻道": "MV",
     "探索頻道": "Discovery",
 
@@ -396,7 +398,7 @@ def main() -> int:
         rows = [(n, str(a), str(e)) for n, a, e in stats["skipped_group"]]
         print_table(["频道名称", "实际分组", "预期分组"], rows)
 
-    # === 新增：提取源汇总统计 ===
+    # 提取源汇总统计
     if stats["changed"]:
         print(f"\n📊 [提取源汇总]：")
         source_summary = {}
