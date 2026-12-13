@@ -85,13 +85,10 @@ http://caonima.898757.xyz/l/T0c460B_fZZ49pZyLh5CAv79tpsnSMXZ-_jpXWatZxuCG8yoIr7H
 
 #EXTINF:-1 tvg-id="龍祥時代" tvg-name="龍祥時代" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/龙祥电影.png" group-title="MV",龙祥时代
 
-https://iptv.yang-1989.xyz/tw/s639bg.m3u8
 #EXTINF:-1 tvg-id="CINEMAX" tvg-name="CINEMAX" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/CINEMAX.png" group-title="MV",CINEMAX
 
-https://iptv.yang-1989.xyz/tw/tysvqc.m3u8
 #EXTINF:-1 tvg-id="東森電影台" tvg-name="東森電影台" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/东森电影.png" group-title="MV",东森电影
 
-https://iptv.yang-1989.xyz/tw/4b4myz.m3u8
 #EXTINF:-1 tvg-id="stream-45913713-b47b-402e-a00d-17cd351dbfd2" tvg-name="PopC" tvg-logo="https://php.946985.filegear-sg.me/logo/PopC.png" group-title="MV",PopC
 http://caonima.898757.xyz/l/6A8hhtdS8OdEvUUu7N6ZTFfX44OULwLRA8TH5rwXvG-yOk0AbihBsqRnIYX11DRW/index.m3u8
 #EXTINF:-1 tvg-id="492" tvg-name="天映新加坡" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/天映.png" group-title="MV",天映頻道
@@ -341,9 +338,9 @@ http://192.168.100.1:10801/4gtv-4gtv035/index.m3u8?token=PlKNJAB1AJsfyfhFFKLiDve
 http://192.168.100.1:10801/litv-xinchuang13/index.m3u8?token=PlKNJAB1AJsfyfhFFKLiDveZQ3j1reWP8prUnE0vS5ZRWa8uhKjGJfTazqNraW0O
 #======================================================================================================
 #EXTINF:-1 tvg-id="動物星球" tvg-name="動物星球" tvg-logo="https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/animalplanet.png" group-title="Discovery",動物星球
-https://iptv.yang-1989.xyz/tw/bqvfum.m3u8
+https://iptv.yang-1989.xyz/tw/5tagja.m3u8
 #EXTINF:-1 tvg-id="Love Nature 4K" tvg-name="Love Nature 4K" tvg-logo="https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/LoveNarure4K.png" group-title="Discovery",Love Nature 4K
-https://iptv.yang-1989.xyz/hk/as383c.m3u8
+http://caonima.898757.xyz/l/z3FRz_-BhoLbvgSHGkZdsT2YPdxMzdfyeOlSWBa2QL3qileK29OIlC_xbzQKKmdi/index.m3u8
 #EXTINF:-1 tvg-id="BesTV4K记录" tvg-name="BesTV4K记录" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/BesTV4K.png" group-title="Discovery",BesTV4K记录
 http://180.165.58.191:4022/rtp/233.18.204.170:5140
 #EXTINF:-1 tvg-id="求索记录" tvg-name="求索记录" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/求索记录.png" group-title="Discovery",求索记录
@@ -361,18 +358,18 @@ http://221.7.49.226:50085/tsfile/live/0017_3.m3u8?key=txiptv&playlive=1&authid=0
 http://113.95.145.18:8188/rtp/239.77.0.112:5146
 #EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/CCTV16.png" group-title="Sports",CCTV16
 http://192.168.100.1:8767/cctv164k.m3u8
-#EXTINF:-1 tvg-id="stream-ae72c7e4-24af-448c-a3de-051354b6ca15" tvg-name="Redbull TV" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/redbull.png"  group-title="Sports",Redbull TV
+#EXTINF:-1 tvg-id="stream-ae72c7e4-24af-448c-a3de-051354b6ca15" tvg-name="Red Bull TV (1080p)" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/redbull.png"  group-title="Sports",Redbull TV
 http://caonima.898757.xyz/l/NciYrpaNk5jllG7dR07IPhibAC3THZTZtLgU7DQd3JNWQ9KE0IyhcyOYg79p_jVS/play
 #EXTINF:-1 tvg-id="Now Sports 精選" tvg-name="Now Sports 精選" tvg-logo="https://iptv.yang-1989.xyz/logo/Now%20Sports%20精選.webp" group-title="Sports",Now Sports 精選
-https://iptv.yang-1989.xyz/hk/f763fy.m3u8
+https://iptv.yang-1989.xyz/hk/rjy28m.m3u8
 #EXTINF:-1 tvg-id="愛爾達體育1台" tvg-name="愛爾達體育1台" tvg-logo="https://iptv.yang-1989.xyz/logo/愛爾達體育1台.webp" group-title="Sports",愛爾達體育1
-https://iptv.yang-1989.xyz/tw/grjbjs.m3u8
+https://iptv.yang-1989.xyz/tw/svw95z.m3u8
 #EXTINF:-1 tvg-id="愛爾達體育2台" tvg-name="愛爾達體育2台" tvg-logo="https://iptv.yang-1989.xyz/logo/愛爾達體育2台.webp" group-title="Sports",愛爾達體育2
-https://iptv.yang-1989.xyz/tw/k76f46.m3u8
+https://iptv.yang-1989.xyz/tw/etfxme.m3u8
 #EXTINF:-1 tvg-id="愛爾達體育3台" tvg-name="愛爾達體育3台" tvg-logo="https://iptv.yang-1989.xyz/logo/愛爾達體育3台.webp" group-title="Sports",愛爾達體育3
-https://iptv.yang-1989.xyz/tw/j9wpan.m3u8
+https://iptv.yang-1989.xyz/tw/xtzq7c.m3u8
 #EXTINF:-1 tvg-id="愛爾達體育4台" tvg-name="愛爾達體育4台" tvg-logo="https://iptv.yang-1989.xyz/logo/愛爾達體育4台.webp" group-title="Sports",愛爾達體育4
-https://iptv.yang-1989.xyz/tw/3p7p98.m3u8
+https://iptv.yang-1989.xyz/tw/vcasd3.m3u8
 #EXTINF:-1 tvg-id="緯來體育台" tvg-name="緯來體育台" tvg-logo="https://iptv.yang-1989.xyz/logo/緯來體育台.webp" group-title="Sports",緯來體育
-https://iptv.yang-1989.xyz/tw/yn47ah.m3u8
-# Generated at (Beijing): 2026-12-13 11:19:51.164980
+https://iptv.yang-1989.xyz/tw/4gstub.m3u8
+# Generated at (Beijing): 2026-12-13 15:51:11.285590
