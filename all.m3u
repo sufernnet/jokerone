@@ -336,7 +336,7 @@ http://192.168.100.1:10801/litv-xinchuang13/index.m3u8?token=PlKNJAB1AJsfyfhFFKL
 https://iptv.yang-1989.xyz/tw/5tagja.m3u8
 #EXTINF:-1 tvg-id="Love Nature 4K" tvg-name="Love Nature 4K" tvg-logo="https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/LoveNarure4K.png" group-title="Discovery",Love Nature 4K
 http://caonima.898757.xyz/l/z3FRz_-BhoLbvgSHGkZdsT2YPdxMzdfyeOlSWBa2QL3qileK29OIlC_xbzQKKmdi/index.m3u8
-#EXTINF:-1 tvg-id="探索頻道" tvg-name="探索頻道" group-title="Discovery" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/探索频道.png",探索頻道
+#EXTINF:-1 tvg-id="Discovery Channel" tvg-name="探索頻道" group-title="Discovery" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/探索频道.png",探索頻道
 
 #EXTINF:-1 tvg-id="BBC EARTH" tvg-name="探索頻道" group-title="Discovery" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/BBCEARTH.png",BBC EARTH
 
