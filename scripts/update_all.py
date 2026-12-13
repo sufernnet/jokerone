@@ -396,6 +396,17 @@ def main() -> int:
         rows = [(n, str(a), str(e)) for n, a, e in stats["skipped_group"]]
         print_table(["频道名称", "实际分组", "预期分组"], rows)
 
+    # === 新增：提取源汇总统计 ===
+    if stats["changed"]:
+        print(f"\n📊 [提取源汇总]：")
+        source_summary = {}
+        for name, _, _, src in stats["changed"]:
+            source_summary.setdefault(src, []).append(name)
+            
+        for src, names in source_summary.items():
+            print(f"  📡 源 [{src}] 提取了 {len(names)} 个频道：")
+            print(f"     {', '.join(names)}")
+
     print("\n" + "=" * 80)
     print(f"最终文件输出：{OUTPUT_FILE.name}")
     print("=" * 80 + "\n")
