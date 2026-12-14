@@ -340,7 +340,7 @@ http://caonima.898757.xyz/l/z3FRz_-BhoLbvgSHGkZdsT2YPdxMzdfyeOlSWBa2QL3qileK29OI
 
 #EXTINF:-1 tvg-id="BBC EARTH HD" tvg-name="BBC EARTH HD" group-title="Discovery" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/BBCEARTH.png",BBC EARTH
 
-#EXTINF:-1 tvg-id="BesTV4K记录" tvg-name="BesTV4K记录" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/BesTV4K.png" group-title="Discovery",BesTV4K记录
+#EXTINF:-1 tvg-id="BesTV 4K" tvg-name="BesTV4K记录" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/BesTV4K.png" group-title="Discovery",BesTV4K记录
 http://180.165.58.191:4022/rtp/233.18.204.170:5140
 #EXTINF:-1 tvg-id="求索记录 HD" tvg-name="求索记录" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/求索记录.png" group-title="Discovery",求索记录
 http://27.10.73.47:8009/rtp/225.0.4.232:7980
@@ -357,7 +357,7 @@ http://221.7.49.226:50085/tsfile/live/0017_3.m3u8?key=txiptv&playlive=1&authid=0
 http://113.95.145.18:8188/rtp/239.77.0.112:5146
 #EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/CCTV16.png" group-title="Sports",CCTV16
 http://192.168.100.1:8767/cctv164k.m3u8
-#EXTINF:-1 tvg-id="stream-ae72c7e4-24af-448c-a3de-051354b6ca15" tvg-name="Red Bull TV (1080p)" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/redbull.png"  group-title="Sports",Redbull TV
+#EXTINF:-1 tvg-id="Red Bull TV" tvg-name="Red Bull TV (1080p)" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/redbull.png"  group-title="Sports",Redbull TV
 http://caonima.898757.xyz/l/NciYrpaNk5jllG7dR07IPhibAC3THZTZtLgU7DQd3JNWQ9KE0IyhcyOYg79p_jVS/play
 #EXTINF:-1 tvg-id="Now Sports 精選" tvg-name="Now Sports 精選" tvg-logo="https://iptv.yang-1989.xyz/logo/Now%20Sports%20精選.webp" group-title="Sports",Now Sports 精選
 https://iptv.yang-1989.xyz/hk/rjy28m.m3u8
