@@ -28,6 +28,7 @@ SOURCES = {
 
 TARGETS = {
     # --- 新增频道 ---
+    "Now新闻台": ("aptv", ["Now新闻台", "Now 新闻台", "Now新聞台", "Now 新聞台", "NOW新闻台", "NOW新聞台"]),
     "BBC EARTH": ("huashijie", ["BBC EARTH", "BBC EARTH HD", "BBCEarth", "BBC Earth", "BBC地球"]),
     "天映頻道": ("kulao", ["天映頻道", "天映频道", "天映", "天映电影", "天映電影", "Celestial Movies"]),
     "探索頻道": ("huashijie", ["探索頻道", "探索频道", "Discovery Channel", "Discovery"]),
@@ -79,6 +80,7 @@ TARGETS = {
 
 TARGET_GROUPS = {
     # 新增频道分组配置
+    "Now新闻台": "HK",
     "BBC EARTH": "Discovery",
     "天映頻道": "MV",
     "探索頻道": "Discovery",
