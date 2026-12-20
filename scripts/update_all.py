@@ -22,7 +22,7 @@ SOURCES = {
     "yang": "https://iptv.yang-1989.xyz/playlist.m3u",
     "eric": "https://github.chenc.dev/raw.githubusercontent.com/CKL1211/eric/refs/heads/master/MyIPTV.m3u",
     "huashijie": "https://gh-proxy.org/https://raw.githubusercontent.com/jinzhe333/huashijie-share/main/huashijie.m3u",
-    "aptv": "https://caonima.898757.xyz/sub/Zz0uFf9Cz0kp/playlist.m3u?profile=aptv",
+    "aptv": "https://caonima.898757.xyz/sub/tQBENyz6nyAt/playlist.m3u?profile=aptv",
     "kulao": "https://kulao.sufern001.workers.dev/",
 }
 
