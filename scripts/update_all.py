@@ -22,15 +22,16 @@ SOURCES = {
     "yang": "https://iptv.yang-1989.xyz/playlist.m3u",
     "eric": "https://github.chenc.dev/raw.githubusercontent.com/CKL1211/eric/refs/heads/master/MyIPTV.m3u",
     "huashijie": "https://gh-proxy.org/https://raw.githubusercontent.com/jinzhe333/huashijie-share/main/huashijie.m3u",
-    "aptv": "https://caonima.898757.xyz/sub/tQBENyz6nyAt/playlist.m3u?profile=aptv",
+    "aptv": "https://caonima.898757.xyz/sub/Zz0uFf9Cz0kp/playlist.m3u?profile=aptv",
     "kulao": "https://kulao.sufern001.workers.dev/",
 }
 
 TARGETS = {
     # --- 新增频道 ---
     "Now新闻台": ("aptv", ["Now新闻台", "Now 新闻台", "Now新聞台", "Now 新聞台", "NOW新闻台", "NOW新聞台"]),
+    "PopC": ("aptv", ["PopC", "POPC", "popc", "Pop C"]),
 
-    # --- 本次改为 aptv 提取的 4 个频道 ---
+    # --- 从 aptv 提取的频道 ---
     "Now星影": ("aptv", ["Now星影", "Now 星影", "Now星影台", "Now 爆谷星影台", "Now爆谷星影台", "NOW星影粤", "NOW星影"]),
     "Now爆谷": ("aptv", ["Now爆谷", "Now 爆谷", "Now爆谷台", "Now 爆谷台", "NOW爆谷粤", "NOW爆谷"]),
     "BBC EARTH": ("aptv", ["BBC EARTH", "BBC EARTH HD", "BBCEarth", "BBC Earth", "BBC地球"]),
@@ -83,6 +84,7 @@ TARGETS = {
 
 TARGET_GROUPS = {
     "Now新闻台": "HK",
+    "PopC": "MV",
     "BBC EARTH": "Discovery",
     "天映頻道": "MV",
     "探索頻道": "Discovery",
