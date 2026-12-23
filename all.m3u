@@ -96,7 +96,7 @@ https://cdn.qd.je/163189/iqiyi
 #EXTINF:-1 tvg-id="477" tvg-name="NewTV功夫" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/TVB功夫.png" group-title="MV",TVB亚洲武侠
 https://cdn6.cc.cd/163189/yzwx
 #EXTINF:-1 tvg-name="北京IPTV 淘电影" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/淘电影.png"  group-title="MV",淘电影
-http://123.120.132.55:4022/rtp/239.3.1.250:8001
+http://bit.famcloud.top:9878/rtp/239.3.1.250:8001
 #EXTINF:-1 tvg-id="BesTV4K电影" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/BesTV4K.png" group-title="MV",BesTV4K电影
 http://116.237.44.5:4022/rtp/233.18.204.169:5140
 #======================================================================================================
