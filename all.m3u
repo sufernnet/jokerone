@@ -85,7 +85,7 @@ http://50.7.233.114:8278/meiyamovie_twn/playlist.m3u8
 
 #EXTINF:-1 tvg-id="東森電影台" tvg-name="東森電影台" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/东森电影.png" group-title="MV",东森电影
 
-#EXTINF:-1 tvg-id="stream-45913713-b47b-402e-a00d-17cd351dbfd2" tvg-name="PopC" tvg-logo="https://php.946985.filegear-sg.me/logo/PopC.png" group-title="MV",PopC
+#EXTINF:-1 tvg-id="stream-45913713-b47b-402e-a00d-17cd351dbfd2" tvg-name="PopC" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/POPC.png" group-title="MV",PopC
 
 #EXTINF:-1 tvg-id="492" tvg-name="天映新加坡" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/天映.png" group-title="MV",天映頻道
 
