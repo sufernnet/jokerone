@@ -26,30 +26,23 @@ SOURCES = {
     "kulao": "https://kulao.sufern001.workers.dev/",
 }
 
-# TARGETS: 频道名 -> (源键, 别名列表) ；第四个可选元素 vtt_only=True 表示只提取 VTT 字幕链接
 TARGETS = {
-    # --- 新增/指定频道 ---
     "Now新闻台": ("aptv", ["Now新闻台", "Now 新闻台", "Now新聞台", "Now 新聞台", "NOW新闻台", "NOW新聞台"]),
     "PopC": ("aptv", ["PopC", "POPC", "popc", "Pop C"]),
 
-    # 翡翠台：从 passwd 提取，且只取 WebVTT 字幕直播链接
+    # 翡翠台：从 passwd 提取，只取 WebVTT 字幕链接
     "翡翠台": ("passwd", ["翡翠台", "翡翠臺", "TVB翡翠台", "TVB 翡翠台", "TVB Jade", "Jade"], True),
 
-    # --- 从 aptv 提取的频道 ---
     "Now星影": ("aptv", ["Now星影", "Now 星影", "Now星影台", "Now 爆谷星影台", "Now爆谷星影台", "NOW星影粤", "NOW星影"]),
     "Now爆谷": ("aptv", ["Now爆谷", "Now 爆谷", "Now爆谷台", "Now 爆谷台", "NOW爆谷粤", "NOW爆谷"]),
     "BBC EARTH": ("aptv", ["BBC EARTH", "BBC EARTH HD", "BBCEarth", "BBC Earth", "BBC地球"]),
     "探索頻道": ("aptv", ["Discovery Channel", "探索頻道", "探索频道", "Discovery"]),
 
     "天映頻道": ("kulao", ["天映頻道", "天映频道", "天映", "天映电影", "天映電影", "Celestial Movies"]),
-
-    # --- KIX 频道 ---
     "KIX": ("aptv", ["KIX", "kix", "Kix"]),
 
-    # --- kulao 源频道 ---
     "TVN": ("kulao", ["TVN", "tvN", "tvn", "TVn"]),
     "tvn": ("kulao", ["tvn", "tvN", "TVN"]),
-    
     "THRILL": ("kulao", ["THRILL", "Thrill", "thrill"]),
     "thrill": ("kulao", ["THRILL", "Thrill", "thrill"]),
     
@@ -60,14 +53,12 @@ TARGETS = {
     "Catchplay": ("kulao", ["catchplay", "CatchPlay", "CATCHPLAY"]),
     "CATCHPLAY": ("kulao", ["catchplay", "CatchPlay", "CATCHPLAY"]),
 
-    # --- yang 源频道 ---
     "龙祥时代": ("yang", ["龍祥時代", "龙祥时代", "龍祥", "龙祥"]),
     "龍祥時代": ("yang", ["龍祥時代", "龙祥时代", "龍祥", "龙祥"]),
     "CINEMAX": ("yang", ["CINEMAX", "Cinemax", "cinemax"]),
     "cinemax": ("yang", ["CINEMAX", "Cinemax", "cinemax"]),
     "东森电影": ("yang", ["东森电影", "東森電影", "东森电影台", "東森電影台"]),
 
-    # --- 原有的源频道 ---
     "美亚电影台": ("aptv", ["美亚电影台", "美亚电影", "美亞電影台", "美亞電影"]),
     "CHC动作电影": ("eric", ["CHC动作电影", "CHC動作電影", "CHC动作", "CHC動作"]),
     "CHC家庭影院": ("eric", ["CHC家庭影院", "CHC家庭"]),
@@ -142,7 +133,7 @@ def fetch_text(url: str, label: str) -> str:
 def normalize(value: str) -> str:
     value = value.strip().casefold()
     value = re.sub(r"(hd|高清|标清|备用|超清|4k|8k|频道|台)", "", value, flags=re.I)
-    return re.sub(r"[\s　_\-—·・:：,，.。()（）\[\]【】]+", "", value)
+    return re.sub(r"[\s　_\-—·・:：,，.。()（）\[\]【】「」『』]+", "", value)
 
 
 def valid_url(value: str) -> bool:
@@ -151,18 +142,19 @@ def valid_url(value: str) -> bool:
 
 
 def is_vtt_url(value: str) -> bool:
-    """判断是否为 WebVTT 字幕链接"""
+    """判断是否为 WebVTT 字幕链接：
+    1) 排除明确视频流后缀；
+    2) URL 路径/参数中出现 vtt、webvtt、subtitle 等关键字即算（包括无 .vtt 后缀的 /fctvtt）。
+    """
     v = value.strip().lower()
     if not valid_url(v):
         return False
-    # 明确排除常见直播流后缀，防止误提取
     if re.search(r"\.(m3u8|m3u|ts|flv|mp4|mkv|rtp)(\?|$)", v):
         return False
-    return (".vtt" in v) or ("webvtt" in v) or ("subtitle" in v and ".vtt" in v)
+    return ("vtt" in v) or ("webvtt" in v) or ("subtitle" in v)
 
 
 def parse_extinf_playlist(content: str) -> dict[str, list[str]]:
-    """解析标准 M3U，返回 频道名key -> 该频道所有候选URL列表"""
     result: dict[str, list[str]] = {}
     lines = content.replace("\r\n", "\n").replace("\r", "\n").split("\n")
     pending_names: list[str] = []
