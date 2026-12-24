@@ -27,7 +27,8 @@ SOURCES = {
 }
 
 TARGETS = {
-    "Now新闻台": ("aptv", ["Now新闻台", "Now 新闻台", "Now新聞台", "Now 新聞台", "NOW新闻台", "NOW新聞台"]),
+    # Now新闻台改为从 yang 提取
+    "Now新闻台": ("yang", ["Now新闻台", "Now 新闻台", "Now新聞台", "Now 新聞台", "NOW新闻台", "NOW新聞台"]),
     "PopC": ("aptv", ["PopC", "POPC", "popc", "Pop C"]),
 
     # 翡翠台：从 passwd 提取，只取 WebVTT 字幕链接
@@ -142,10 +143,6 @@ def valid_url(value: str) -> bool:
 
 
 def is_vtt_url(value: str) -> bool:
-    """判断是否为 WebVTT 字幕链接：
-    1) 排除明确视频流后缀；
-    2) URL 路径/参数中出现 vtt、webvtt、subtitle 等关键字即算（包括无 .vtt 后缀的 /fctvtt）。
-    """
     v = value.strip().lower()
     if not valid_url(v):
         return False
@@ -227,7 +224,6 @@ def find_source_url(source_index: dict[str, list[str]], aliases: list[str], vtt_
             return [u for u in urls if is_vtt_url(u)]
         return [u for u in urls if valid_url(u)]
 
-    # 1. 精确匹配
     for alias in aliases:
         key = normalize(alias)
         urls = source_index.get(key)
@@ -236,7 +232,6 @@ def find_source_url(source_index: dict[str, list[str]], aliases: list[str], vtt_
             if matched:
                 return matched[0]
             
-    # 2. 模糊包含匹配
     for alias in aliases:
         key = normalize(alias)
         for src_key, urls in source_index.items():
