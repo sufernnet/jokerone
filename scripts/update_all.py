@@ -21,15 +21,19 @@ OUTPUT_FILE = BASE_DIR / "all-1.m3u"
 SOURCES = {
     "yang": "https://iptv.yang-1989.xyz/playlist.m3u",
     "eric": "https://github.chenc.dev/raw.githubusercontent.com/CKL1211/eric/refs/heads/master/MyIPTV.m3u",
-    "huashijie": "https://gh-proxy.org/https://raw.githubusercontent.com/jinzhe333/huashijie-share/main/huashijie.m3u",
+    "passwd": "https://www.mpd.cc.cd/passwd.m3u",
     "aptv": "https://caonima.898757.xyz/sub/tQBENyz6nyAt/playlist.m3u?profile=aptv",
     "kulao": "https://kulao.sufern001.workers.dev/",
 }
 
+# TARGETS: 频道名 -> (源键, 别名列表) ；第四个可选元素 vtt_only=True 表示只提取 VTT 字幕链接
 TARGETS = {
-    # --- 新增频道 ---
+    # --- 新增/指定频道 ---
     "Now新闻台": ("aptv", ["Now新闻台", "Now 新闻台", "Now新聞台", "Now 新聞台", "NOW新闻台", "NOW新聞台"]),
     "PopC": ("aptv", ["PopC", "POPC", "popc", "Pop C"]),
+
+    # 翡翠台：从 passwd 提取，且只取 WebVTT 字幕直播链接
+    "翡翠台": ("passwd", ["翡翠台", "翡翠臺", "TVB翡翠台", "TVB 翡翠台", "TVB Jade", "Jade"], True),
 
     # --- 从 aptv 提取的频道 ---
     "Now星影": ("aptv", ["Now星影", "Now 星影", "Now星影台", "Now 爆谷星影台", "Now爆谷星影台", "NOW星影粤", "NOW星影"]),
@@ -88,6 +92,7 @@ TARGET_GROUPS = {
     "BBC EARTH": "Discovery",
     "天映頻道": "MV",
     "探索頻道": "Discovery",
+    "翡翠台": "HK",
 
     "KIX": "MV",
     "TVN": "HK", "tvn": "HK",
@@ -145,8 +150,20 @@ def valid_url(value: str) -> bool:
     return value.startswith(("http://", "https://", "rtmp://", "rtsp://"))
 
 
-def parse_extinf_playlist(content: str) -> dict[str, str]:
-    result: dict[str, str] = {}
+def is_vtt_url(value: str) -> bool:
+    """判断是否为 WebVTT 字幕链接"""
+    v = value.strip().lower()
+    if not valid_url(v):
+        return False
+    # 明确排除常见直播流后缀，防止误提取
+    if re.search(r"\.(m3u8|m3u|ts|flv|mp4|mkv|rtp)(\?|$)", v):
+        return False
+    return (".vtt" in v) or ("webvtt" in v) or ("subtitle" in v and ".vtt" in v)
+
+
+def parse_extinf_playlist(content: str) -> dict[str, list[str]]:
+    """解析标准 M3U，返回 频道名key -> 该频道所有候选URL列表"""
+    result: dict[str, list[str]] = {}
     lines = content.replace("\r\n", "\n").replace("\r", "\n").split("\n")
     pending_names: list[str] = []
 
@@ -168,16 +185,16 @@ def parse_extinf_playlist(content: str) -> dict[str, str]:
         if valid_url(s) and pending_names:
             for name in pending_names:
                 key = normalize(name)
-                if key and key not in result:
-                    result[key] = s
+                if key:
+                    result.setdefault(key, []).append(s)
             pending_names = []
         elif not s.startswith("#"):
             pending_names = []
     return result
 
 
-def parse_text_playlist(content: str) -> dict[str, str]:
-    result: dict[str, str] = {}
+def parse_text_playlist(content: str) -> dict[str, list[str]]:
+    result: dict[str, list[str]] = {}
     for raw_line in content.replace("\r\n", "\n").replace("\r", "\n").split("\n"):
         line = raw_line.strip()
         if not line or line.startswith("#"):
@@ -191,7 +208,7 @@ def parse_text_playlist(content: str) -> dict[str, str]:
                 if separator in candidate:
                     candidate = candidate.split(separator, 1)[0].strip()
                 if valid_url(candidate):
-                    result.setdefault(normalize(name.strip()), candidate)
+                    result.setdefault(normalize(name.strip()), []).append(candidate)
                     found = True
                     break
         if found:
@@ -200,30 +217,41 @@ def parse_text_playlist(content: str) -> dict[str, str]:
         parts = line.split()
         if len(parts) >= 2 and valid_url(parts[-1]):
             name = " ".join(parts[:-1])
-            result.setdefault(normalize(name.strip()), parts[-1])
+            result.setdefault(normalize(name.strip()), []).append(parts[-1])
             
     return result
 
 
-def parse_source(content: str) -> dict[str, str]:
+def parse_source(content: str) -> dict[str, list[str]]:
     result = parse_extinf_playlist(content)
-    for key, value in parse_text_playlist(content).items():
-        result.setdefault(key, value)
+    for key, values in parse_text_playlist(content).items():
+        result.setdefault(key, []).extend(values)
     return result
 
 
-def find_source_url(source_index: dict[str, str], aliases: list[str]) -> str | None:
+def find_source_url(source_index: dict[str, list[str]], aliases: list[str], vtt_only: bool = False) -> str | None:
+    def filter_urls(urls: list[str]) -> list[str]:
+        if vtt_only:
+            return [u for u in urls if is_vtt_url(u)]
+        return [u for u in urls if valid_url(u)]
+
+    # 1. 精确匹配
     for alias in aliases:
         key = normalize(alias)
-        value = source_index.get(key)
-        if value and valid_url(value):
-            return value
+        urls = source_index.get(key)
+        if urls:
+            matched = filter_urls(urls)
+            if matched:
+                return matched[0]
             
+    # 2. 模糊包含匹配
     for alias in aliases:
         key = normalize(alias)
-        for src_key, src_url in source_index.items():
-            if key in src_key and valid_url(src_url):
-                return src_url
+        for src_key, urls in source_index.items():
+            if key in src_key:
+                matched = filter_urls(urls)
+                if matched:
+                    return matched[0]
     return None
 
 
@@ -232,7 +260,7 @@ def parse_group(extinf: str) -> str | None:
     return match.group(1).strip() if match else None
 
 
-def replace_target_urls(original: str, source_indexes: dict[str, dict[str, str]], source_errors: dict[str, str]) -> tuple[str, dict]:
+def replace_target_urls(original: str, source_indexes: dict[str, dict[str, list[str]]], source_errors: dict[str, str]) -> tuple[str, dict]:
     newline = "\r\n" if "\r\n" in original else "\n"
     lines = original.splitlines()
     updated: list[str] = []
@@ -253,6 +281,11 @@ def replace_target_urls(original: str, source_indexes: dict[str, dict[str, str]]
             display_name = line.split(",", 1)[1].strip() if "," in line else ""
             
             if display_name in TARGETS:
+                target_cfg = TARGETS[display_name]
+                source_key = target_cfg[0]
+                aliases = target_cfg[1]
+                vtt_only = bool(target_cfg[2]) if len(target_cfg) > 2 else False
+
                 actual_group = parse_group(line)
                 expected_group = TARGET_GROUPS.get(display_name, "")
                 
@@ -262,16 +295,17 @@ def replace_target_urls(original: str, source_indexes: dict[str, dict[str, str]]
                 if actual_g != expected_g:
                     stats["skipped_group"].append((display_name, actual_group, expected_group))
                 else:
-                    source_key, aliases = TARGETS[display_name]
-                    
                     if source_key in source_errors:
                         missing_reason = f"源 {source_key} 下载失败 ({source_errors[source_key]})"
                         new_url = None
                     else:
                         idx = source_indexes.get(source_key, {})
-                        new_url = find_source_url(idx, aliases)
+                        new_url = find_source_url(idx, aliases, vtt_only=vtt_only)
                         if not new_url:
-                            missing_reason = f"在源 {source_key} 中未找到匹配别名"
+                            if vtt_only:
+                                missing_reason = f"在源 {source_key} 中未找到匹配别名的 WebVTT 字幕链接"
+                            else:
+                                missing_reason = f"在源 {source_key} 中未找到匹配别名"
 
                     j = i + 1
                     while j < len(lines) and (not lines[j].strip() or lines[j].lstrip().startswith("#")):
@@ -350,7 +384,7 @@ def main() -> int:
     if not all_content.lstrip().startswith("#EXTM3U"):
         all_content = "#EXTM3U\n" + all_content
 
-    source_indexes: dict[str, dict[str, str]] = {}
+    source_indexes: dict[str, dict[str, list[str]]] = {}
     source_errors: dict[str, str] = {}
     
     print("【源站抓取状态】")
@@ -358,7 +392,8 @@ def main() -> int:
         try:
             content = fetch_text(url, f"{key}直播源")
             source_indexes[key] = parse_source(content)
-            print(f"  - {key:10s} : ✅ 成功，解析到 {len(source_indexes[key]):3d} 个频道")
+            total_unique = len(source_indexes[key])
+            print(f"  - {key:10s} : ✅ 成功，解析到 {total_unique:3d} 个频道名称")
         except Exception as e:
             err_msg = str(e).split("：", 1)[-1]
             print(f"  - {key:10s} : ❌ 失败！({err_msg})")
