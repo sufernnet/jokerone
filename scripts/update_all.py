@@ -22,7 +22,7 @@ SOURCES = {
     "yang": "https://iptv.yang-1989.xyz/playlist.m3u",
     "eric": "https://github.chenc.dev/raw.githubusercontent.com/CKL1211/eric/refs/heads/master/MyIPTV.m3u",
     "passwd": "https://www.mpd.cc.cd/passwd.m3u",
-    "aptv": "https://caonima.898757.xyz/sub/tQBENyz6nyAt/playlist.m3u?profile=aptv",
+    "aptv": "https://caonima.898757.xyz/sub/BDe6Mmqkwotc/playlist.m3u?profile=aptv",
     "kulao": "https://kulao.sufern001.workers.dev/",
 }
 
