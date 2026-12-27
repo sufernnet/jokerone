@@ -30,6 +30,8 @@ SOURCES = {
 TARGETS = {
     # --- 从 aptv 提取 ---
     "PopC": ("aptv", ["PopC", "POPC", "popc", "Pop C"]),
+    "THRILL": ("aptv", ["THRILL", "Thrill", "thrill"]),
+    "thrill": ("aptv", ["THRILL", "Thrill", "thrill"]),
 
     # --- 从 yang 提取 ---
     "Now新闻台": ("yang", ["Now新闻台", "Now 新闻台", "Now新聞台", "Now 新聞台", "NOW新闻台", "NOW新聞台"]),
@@ -49,10 +51,6 @@ TARGETS = {
 
     # --- 从 passwd 提取（仅 WebVTT 字幕链接） ---
     "翡翠台": ("passwd", ["翡翠台", "翡翠臺", "TVB翡翠台", "TVB 翡翠台", "TVB Jade", "Jade"], True),
-
-    # --- 从 Hrtv 提取 ---
-    "THRILL": ("Hrtv", ["THRILL", "Thrill", "thrill"]),
-    "thrill": ("Hrtv", ["THRILL", "Thrill", "thrill"]),
 
     # --- 从 kulao 提取 ---
     "天映頻道": ("kulao", ["天映頻道", "天映频道", "天映", "天映电影", "天映電影", "Celestial Movies"]),
