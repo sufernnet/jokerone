@@ -24,58 +24,63 @@ SOURCES = {
     "passwd": "https://www.mpd.cc.cd/passwd.m3u",
     "aptv": "https://caonima.898757.xyz/sub/BDe6Mmqkwotc/playlist.m3u?profile=aptv",
     "kulao": "https://kulao.sufern001.workers.dev/",
+    "Hrtv": "https://hrtv.118138.xyz/tv_proxy.m3u",
 }
 
 TARGETS = {
-    # Now新闻台改为从 yang 提取
-    "Now新闻台": ("yang", ["Now新闻台", "Now 新闻台", "Now新聞台", "Now 新聞台", "NOW新闻台", "NOW新聞台"]),
+    # --- 从 aptv 提取 ---
     "PopC": ("aptv", ["PopC", "POPC", "popc", "Pop C"]),
 
-    # 翡翠台：从 passwd 提取，只取 WebVTT 字幕链接
-    "翡翠台": ("passwd", ["翡翠台", "翡翠臺", "TVB翡翠台", "TVB 翡翠台", "TVB Jade", "Jade"], True),
-
-    "Now星影": ("aptv", ["Now星影", "Now 星影", "Now星影台", "Now 爆谷星影台", "Now爆谷星影台", "NOW星影粤", "NOW星影"]),
-    "Now爆谷": ("aptv", ["Now爆谷", "Now 爆谷", "Now爆谷台", "Now 爆谷台", "NOW爆谷粤", "NOW爆谷"]),
-    "BBC EARTH": ("aptv", ["BBC EARTH", "BBC EARTH HD", "BBCEarth", "BBC Earth", "BBC地球"]),
-    "探索頻道": ("aptv", ["Discovery Channel", "探索頻道", "探索频道", "Discovery"]),
-
-    "天映頻道": ("kulao", ["天映頻道", "天映频道", "天映", "天映电影", "天映電影", "Celestial Movies"]),
-    "KIX": ("aptv", ["KIX", "kix", "Kix"]),
-
-    "TVN": ("kulao", ["TVN", "tvN", "tvn", "TVn"]),
-    "tvn": ("kulao", ["tvn", "tvN", "TVN"]),
-    "THRILL": ("kulao", ["THRILL", "Thrill", "thrill"]),
-    "thrill": ("kulao", ["THRILL", "Thrill", "thrill"]),
-    
-    "Catchplay电影台": ("kulao", ["catchplay", "CatchPlay", "catchplay电影", "catchplay电影台", "CATCHPLAY", "CATCHPLAY電影台"]),
-    "catchplay电影台": ("kulao", ["catchplay", "CatchPlay", "catchplay电影", "catchplay电影台", "CATCHPLAY", "CATCHPLAY電影台"]),
-    "CATCHPLAY電影台": ("kulao", ["catchplay", "CatchPlay", "catchplay电影", "catchplay电影台", "CATCHPLAY", "CATCHPLAY電影台"]),
-    "catchplay": ("kulao", ["catchplay", "CatchPlay", "CATCHPLAY"]), 
-    "Catchplay": ("kulao", ["catchplay", "CatchPlay", "CATCHPLAY"]),
-    "CATCHPLAY": ("kulao", ["catchplay", "CatchPlay", "CATCHPLAY"]),
-
+    # --- 从 yang 提取 ---
+    "Now新闻台": ("yang", ["Now新闻台", "Now 新闻台", "Now新聞台", "Now 新聞台", "NOW新闻台", "NOW新聞台"]),
     "龙祥时代": ("yang", ["龍祥時代", "龙祥时代", "龍祥", "龙祥"]),
     "龍祥時代": ("yang", ["龍祥時代", "龙祥时代", "龍祥", "龙祥"]),
     "CINEMAX": ("yang", ["CINEMAX", "Cinemax", "cinemax"]),
     "cinemax": ("yang", ["CINEMAX", "Cinemax", "cinemax"]),
     "东森电影": ("yang", ["东森电影", "東森電影", "东森电影台", "東森電影台"]),
-
-    "美亚电影台": ("aptv", ["美亚电影台", "美亚电影", "美亞電影台", "美亞電影"]),
-    "CHC动作电影": ("eric", ["CHC动作电影", "CHC動作電影", "CHC动作", "CHC動作"]),
-    "CHC家庭影院": ("eric", ["CHC家庭影院", "CHC家庭"]),
-    "CHC影迷电影": ("eric", ["CHC影迷电影", "CHC影迷"]),
-    "BesTV4K电影": ("eric", ["BesTV4K电影", "BesTV4K電影", "BestTV4K电影", "BestTV4K電影"]),
-    "南国都市": ("eric", ["南国都市", "南國都市", "南国都市4K", "南國都市4K"]),
     "動物星球": ("yang", ["動物星球", "动物星球", "Animal Planet", "AnimalPlanet"]),
     "Love Nature 4K": ("yang", ["Love Nature 4K", "Love Nature", "LoveNature", "Love Nature HD"]),
-    "BesTV4K记录": ("eric", ["BesTV4K记录", "BesTV4K紀錄", "BestTV4K记录", "BestTV4K紀錄"]),
-    "求索记录": ("eric", ["求索记录", "求索紀錄", "Discovery Science", "Discovery"]),
     "Now Sports 精選": ("yang", ["Now Sports 精選", "Now Sports精选", "Now Sports", "Now体育精选"]),
     "愛爾達體育1": ("yang", ["愛爾達體育1", "愛爾達體育1台", "爱尔达体育1", "爱尔达体育1台", "ELTA體育1"]),
     "愛爾達體育2": ("yang", ["愛爾達體育2", "愛爾達體育2台", "爱尔达体育2", "爱尔达体育2台", "ELTA體育2"]),
     "愛爾達體育3": ("yang", ["愛爾達體育3", "愛爾達體育3台", "爱尔达体育3", "爱尔达体育3台", "ELTA體育3"]),
     "愛爾達體育4": ("yang", ["愛爾達體育4", "愛爾達體育4台", "爱尔达体育4", "爱尔达体育4台", "ELTA體育4"]),
     "緯來體育": ("yang", ["緯來體育", "緯來體育台", "纬来体育", "纬来体育台", "VL Sports"]),
+
+    # --- 从 passwd 提取（仅 WebVTT 字幕链接） ---
+    "翡翠台": ("passwd", ["翡翠台", "翡翠臺", "TVB翡翠台", "TVB 翡翠台", "TVB Jade", "Jade"], True),
+
+    # --- 从 Hrtv 提取 ---
+    "THRILL": ("Hrtv", ["THRILL", "Thrill", "thrill"]),
+    "thrill": ("Hrtv", ["THRILL", "Thrill", "thrill"]),
+
+    # --- 从 kulao 提取 ---
+    "天映頻道": ("kulao", ["天映頻道", "天映频道", "天映", "天映电影", "天映電影", "Celestial Movies"]),
+    "TVN": ("kulao", ["TVN", "tvN", "tvn", "TVn"]),
+    "tvn": ("kulao", ["tvn", "tvN", "TVN"]),
+    "Catchplay电影台": ("kulao", ["catchplay", "CatchPlay", "catchplay电影", "catchplay电影台", "CATCHPLAY", "CATCHPLAY電影台"]),
+    "catchplay电影台": ("kulao", ["catchplay", "CatchPlay", "catchplay电影", "catchplay电影台", "CATCHPLAY", "CATCHPLAY電影台"]),
+    "CATCHPLAY電影台": ("kulao", ["catchplay", "CatchPlay", "catchplay电影", "catchplay电影台", "CATCHPLAY", "CATCHPLAY電影台"]),
+    "catchplay": ("kulao", ["catchplay", "CatchPlay", "CATCHPLAY"]),
+    "Catchplay": ("kulao", ["catchplay", "CatchPlay", "CATCHPLAY"]),
+    "CATCHPLAY": ("kulao", ["catchplay", "CatchPlay", "CATCHPLAY"]),
+
+    # --- 从 aptv 提取（原 huashijie 频道） ---
+    "Now星影": ("aptv", ["Now星影", "Now 星影", "Now星影台", "Now 爆谷星影台", "Now爆谷星影台", "NOW星影粤", "NOW星影"]),
+    "Now爆谷": ("aptv", ["Now爆谷", "Now 爆谷", "Now爆谷台", "Now 爆谷台", "NOW爆谷粤", "NOW爆谷"]),
+    "BBC EARTH": ("aptv", ["BBC EARTH", "BBC EARTH HD", "BBCEarth", "BBC Earth", "BBC地球"]),
+    "探索頻道": ("aptv", ["Discovery Channel", "探索頻道", "探索频道", "Discovery"]),
+    "KIX": ("aptv", ["KIX", "kix", "Kix"]),
+    "美亚电影台": ("aptv", ["美亚电影台", "美亚电影", "美亞電影台", "美亞電影"]),
+
+    # --- 从 eric 提取 ---
+    "CHC动作电影": ("eric", ["CHC动作电影", "CHC動作電影", "CHC动作", "CHC動作"]),
+    "CHC家庭影院": ("eric", ["CHC家庭影院", "CHC家庭"]),
+    "CHC影迷电影": ("eric", ["CHC影迷电影", "CHC影迷"]),
+    "BesTV4K电影": ("eric", ["BesTV4K电影", "BesTV4K電影", "BestTV4K电影", "BestTV4K電影"]),
+    "南国都市": ("eric", ["南国都市", "南國都市", "南国都市4K", "南國都市4K"]),
+    "BesTV4K记录": ("eric", ["BesTV4K记录", "BesTV4K紀錄", "BestTV4K记录", "BestTV4K紀錄"]),
+    "求索记录": ("eric", ["求索记录", "求索紀錄", "Discovery Science", "Discovery"]),
 }
 
 TARGET_GROUPS = {
@@ -89,14 +94,14 @@ TARGET_GROUPS = {
     "KIX": "MV",
     "TVN": "HK", "tvn": "HK",
     "THRILL": "MV", "thrill": "MV",
-    
-    "Catchplay电影台": "MV", "catchplay电影台": "MV", "CATCHPLAY電影台": "MV", 
+
+    "Catchplay电影台": "MV", "catchplay电影台": "MV", "CATCHPLAY電影台": "MV",
     "catchplay": "MV", "Catchplay": "MV", "CATCHPLAY": "MV",
 
-    "龙祥时代": "MV", "龍祥時代": "MV", 
+    "龙祥时代": "MV", "龍祥時代": "MV",
     "CINEMAX": "MV", "cinemax": "MV",
     "东森电影": "MV",
-    
+
     "Now星影": "MV", "Now爆谷": "MV", "美亚电影台": "MV",
     "CHC动作电影": "MV", "CHC家庭影院": "MV", "CHC影迷电影": "MV",
     "BesTV4K电影": "MV", "南国都市": "4K",
@@ -188,7 +193,7 @@ def parse_text_playlist(content: str) -> dict[str, list[str]]:
         line = raw_line.strip()
         if not line or line.startswith("#"):
             continue
-        
+
         found = False
         for separator in (",", "$", "|", "\t"):
             if separator in line:
@@ -207,7 +212,7 @@ def parse_text_playlist(content: str) -> dict[str, list[str]]:
         if len(parts) >= 2 and valid_url(parts[-1]):
             name = " ".join(parts[:-1])
             result.setdefault(normalize(name.strip()), []).append(parts[-1])
-            
+
     return result
 
 
@@ -231,7 +236,7 @@ def find_source_url(source_index: dict[str, list[str]], aliases: list[str], vtt_
             matched = filter_urls(urls)
             if matched:
                 return matched[0]
-            
+
     for alias in aliases:
         key = normalize(alias)
         for src_key, urls in source_index.items():
@@ -251,7 +256,7 @@ def replace_target_urls(original: str, source_indexes: dict[str, dict[str, list[
     newline = "\r\n" if "\r\n" in original else "\n"
     lines = original.splitlines()
     updated: list[str] = []
-    
+
     stats = {
         "changed": [],
         "same": [],
@@ -266,7 +271,7 @@ def replace_target_urls(original: str, source_indexes: dict[str, dict[str, list[
 
         if line.startswith("#EXTINF"):
             display_name = line.split(",", 1)[1].strip() if "," in line else ""
-            
+
             if display_name in TARGETS:
                 target_cfg = TARGETS[display_name]
                 source_key = target_cfg[0]
@@ -275,10 +280,10 @@ def replace_target_urls(original: str, source_indexes: dict[str, dict[str, list[
 
                 actual_group = parse_group(line)
                 expected_group = TARGET_GROUPS.get(display_name, "")
-                
+
                 actual_g = actual_group.strip().casefold() if actual_group else ""
                 expected_g = expected_group.strip().casefold()
-                
+
                 if actual_g != expected_g:
                     stats["skipped_group"].append((display_name, actual_group, expected_group))
                 else:
@@ -300,9 +305,9 @@ def replace_target_urls(original: str, source_indexes: dict[str, dict[str, list[
                             break
                         updated.append(lines[j])
                         j += 1
-                        
+
                     is_valid_url_line = j < len(lines) and valid_url(lines[j].strip()) and not lines[j].lstrip().startswith("#EXTINF")
-                    
+
                     if is_valid_url_line:
                         old_url = lines[j].strip()
                         if new_url:
@@ -335,7 +340,7 @@ def replace_target_urls(original: str, source_indexes: dict[str, dict[str, list[
 def print_table(headers: list[str], rows: list[tuple], max_col_widths: dict[int, int] = None):
     if not rows:
         return
-    
+
     col_widths = [len(h) for h in headers]
     for row in rows:
         for i, cell in enumerate(row):
@@ -348,7 +353,7 @@ def print_table(headers: list[str], rows: list[tuple], max_col_widths: dict[int,
     header_line = " | ".join(h.ljust(w) for h, w in zip(headers, col_widths))
     print(f"  {header_line}")
     print(f"  {'-' * len(header_line)}")
-    
+
     for row in rows:
         row_cells = []
         for i, cell in enumerate(row):
@@ -373,7 +378,7 @@ def main() -> int:
 
     source_indexes: dict[str, dict[str, list[str]]] = {}
     source_errors: dict[str, str] = {}
-    
+
     print("【源站抓取状态】")
     for key, url in SOURCES.items():
         try:
@@ -404,7 +409,7 @@ def main() -> int:
     print("\n" + "=" * 80)
     print("【替换结果详细统计】")
     print("=" * 80)
-    
+
     if stats["changed"]:
         print(f"\n✅ [地址已更新] 共 {len(stats['changed'])} 个：")
         rows = [(n, o, nw, src) for n, o, nw, src in stats["changed"]]
@@ -420,7 +425,7 @@ def main() -> int:
         print(f"\n❌ [未获取到新地址] 共 {len(stats['missing'])} 个：")
         rows = [(n, r) for n, r in stats["missing"]]
         print_table(["频道名称", "原因"], rows)
-        
+
     if stats["skipped_group"]:
         print(f"\n⚠️ [分组不匹配，安全跳过] 共 {len(stats['skipped_group'])} 个：")
         rows = [(n, str(a), str(e)) for n, a, e in stats["skipped_group"]]
@@ -431,7 +436,7 @@ def main() -> int:
         source_summary = {}
         for name, _, _, src in stats["changed"]:
             source_summary.setdefault(src, []).append(name)
-            
+
         for src, names in source_summary.items():
             print(f"  📡 源 [{src}] 提取了 {len(names)} 个频道：")
             print(f"     {', '.join(names)}")
