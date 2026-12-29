@@ -23,7 +23,7 @@ SOURCES = {
     "eric": "https://github.chenc.dev/raw.githubusercontent.com/CKL1211/eric/refs/heads/master/MyIPTV.m3u",
     "passwd": "https://www.mpd.cc.cd/passwd.m3u",
     "aptv": "https://caonima.898757.xyz/sub/BDe6Mmqkwotc/playlist.m3u?profile=aptv",
-    "kulao": "https://kulao.sufern001.workers.dev/",
+    "kulao": "https://iptv543.com/bbb.php",
     "Hrtv": "https://hrtv.118138.xyz/tv_proxy.m3u",
 }
 
