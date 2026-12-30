@@ -1,0 +1,734 @@
+#EXTM3U
+# laqu.m3u 生成于 2026-12-30 13:44 北京时间，共 354 个频道（已去重并测速）
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://logo.catvod.com/CCTV1.png" group-title="央视",CCTV1
+http://173.208.212.130:8181/720p/cctv1.m3u8
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV2.png" group-title="央视",CCTV2
+http://183.30.201.223:10002/rtp/239.77.1.158:5146
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" tvg-logo="https://logo.catvod.com/CCTV3.png" group-title="央视",CCTV3
+http://173.208.212.130:8181/1080p/cctv3.m3u8
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-logo="https://epg.v1.mk/logo/cctv4.png" group-title="央视",CCTV4
+http://caonima.898757.xyz/l/lkNWVdlRxdpOWgdDTRb3KexJtEq1wseOAdgzLuQT2223C2FZfmxl4SxJvk8nA1hl/play
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV5.png" group-title="央视",CCTV5
+http://183.30.201.223:10002/rtp/239.77.0.170:5146
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="https://epg.v1.mk/logo/cctv5+.png" group-title="央视",CCTV5+
+http://caonima.898757.xyz/l/VmlF4XcqOqeat5jFwfPmZiT6yJnD7qAoxdZNf9iuu0MKbY7aoL7-VytrnDJYAMt1/play
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV6.png" group-title="央视",CCTV6
+http://183.30.201.223:10002/rtp/239.77.0.171:5146
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" tvg-logo="https://logo.catvod.com/CCTV7.png" group-title="央视",CCTV7
+http://173.208.212.130:8181/720p/cctv7.m3u8
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" tvg-logo="https://epg.v1.mk/logo/cctv8.png" group-title="央视",CCTV8
+http://caonima.898757.xyz/l/AZh9yeWU2JyAFyPQjaEW397qSOTqRgqCADavT-r3I52SV5oUg7KrGxf9gJ7ZP1ut/play
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" tvg-logo="https://epg.v1.mk/logo/cctv9.png" group-title="央视",CCTV9
+http://caonima.898757.xyz/l/b430U6h-k_XVRcQhDNBWQ3qOoiME7omqVQuiimSUvq2cxzXpTRJPFoD_Oy7GNM5G/play
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" tvg-logo="https://epg.v1.mk/logo/cctv10.png" group-title="央视",CCTV10
+http://caonima.898757.xyz/l/oWM-zW3rIUNYpmVvJPl6uNmU89sSTf42QZk7ORkA77ustwjLgZ7neO3_Bf2YfkVL/play
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" tvg-logo="https://epg.v1.mk/logo/cctv11.png" group-title="央视",CCTV11
+http://caonima.898757.xyz/l/mFEyFGRHKPX8cr1clXccQUERUHf4xCckZIerxUYvF2u_z90WVOm9NHXyg6zcN5YM/play
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV13.webp" group-title="央视",CCTV13
+https://cdn.qd.je/163189/cctv13-2
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV14.png" group-title="央视",CCTV14
+http://183.30.201.223:10002/rtp/239.77.0.133:5146
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" tvg-logo="https://logo.catvod.com/CCTV15.png" group-title="央视",CCTV15
+http://173.208.212.130:8181/720p/cctv15.m3u8
+#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" tvg-logo="https://logo.catvod.com/CCTV16.png" group-title="央视",CCTV16
+http://173.208.212.130:8181/1080p/cctv16.m3u8
+#EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" tvg-logo="https://logo.catvod.com/CCTV17.png" group-title="央视",CCTV17
+http://173.208.212.130:8181/720p/cctv17.m3u8
+#EXTINF:-1 tvg-id="CCTV16 4K" tvg-name="CCTV16 4K" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/CCTV16_4K.png" group-title="4K",CCTV16 4K
+http://180.165.58.191:4022/rtp/233.18.204.114:5140
+#EXTINF:-1 tvg-id="BesTV4K动画" tvg-name="BesTV4K动画" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/BesTV4K.png" group-title="4K",BesTV4K动画
+http://180.165.58.191:4022/rtp/233.18.204.171:5140
+#EXTINF:-1 tvg-id="BesTV4K电影" tvg-name="BesTV4K电影" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/BesTV4K.png" group-title="4K",BesTV4K电影
+http://180.165.58.191:4022/rtp/233.18.204.169:5140
+#EXTINF:-1 tvg-id="BesTV4K记录" tvg-name="BesTV4K记录" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/BesTV4K.png" group-title="4K",BesTV4K记录
+http://180.165.58.191:4022/rtp/233.18.204.170:5140
+#EXTINF:-1 tvg-id="东方卫视4K" tvg-name="东方卫视4K" tvg-logo="https://epg.v1.mk/logo/东方卫视.png" group-title="4K",东方卫视4K
+http://caonima.898757.xyz/l/Gk0UmUaXNJW5uhMpomX3wLu3t2oKtVr6AIQyZHihG8mnjlnWq0WjRmHe4tc_hev9/index.m3u8
+#EXTINF:-1 tvg-id="北京卫视4K" tvg-name="北京卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/北京卫视4K.png" group-title="4K",北京卫视4K
+http://183.30.201.223:10002/rtp/239.77.1.13:5146
+#EXTINF:-1 tvg-id="四川卫视4K" tvg-name="四川卫视4K" tvg-logo="https://epg.v1.mk/logo/四川卫视.png" group-title="4K",四川卫视4K
+http://caonima.898757.xyz/l/5BzykkAx9eNlJ7h4L16PLzRrikUEuqRzBox396BB3PDX7IYk8jNPyBECsilNM1SB/index.m3u8
+#EXTINF:-1 tvg-id="多彩文体" tvg-name="多彩文体" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/欢笑剧场4K.png" group-title="4K",多彩文体
+http://180.165.58.191:4022/rtp/233.18.204.205:5140
+#EXTINF:-1 tvg-id="山东卫视4K" tvg-name="山东卫视4K" tvg-logo="https://epg.v1.mk/logo/山东卫视4.png" group-title="4K",山东卫视4K
+http://caonima.898757.xyz/l/mf-OI6rf0ZjjlOUGEE4oNAZdBs2FJbgBOkkXd58v8K9LPdZ6PYOfHfneuInZarVo/index.m3u8
+#EXTINF:-1 tvg-id="广东卫视4K" tvg-name="广东卫视4K" tvg-logo="https://epg.v1.mk/logo/广东卫视4.png" group-title="4K",广东卫视4K
+http://caonima.898757.xyz/l/uCrMO2Og83RurEbOTKhO_84xiEsl_k0_h8p56ihfU3ovyW80l52ShPBz5CKtEROi/index.m3u8
+#EXTINF:-1 tvg-id="江苏卫视4K" tvg-name="江苏卫视4K" tvg-logo="https://epg.v1.mk/logo/江苏卫视.png" group-title="4K",江苏卫视4K
+http://caonima.898757.xyz/l/2z-m63MX6Esx-y1Y8iz3UYh1acyboI16NYm08uQ5QSOOfkDPbpmp1Xuv5GrhInet/index.m3u8
+#EXTINF:-1 tvg-id="浙江卫视4K" tvg-name="浙江卫视4K" tvg-logo="https://epg.v1.mk/logo/浙江卫视4.png" group-title="4K",浙江卫视4K
+http://caonima.898757.xyz/l/505MI0uL-DZjYxa3UlnsmTkw4sd1BVQMjKVcKfUkhLDxmwWJtZdtOkqVdld-2jHD/index.m3u8
+#EXTINF:-1 tvg-id="深圳卫视4K" tvg-name="深圳卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/深圳卫视4K.png" group-title="4K",深圳卫视4K
+http://183.30.201.223:10002/rtp/239.77.0.67:5146
+#EXTINF:-1 tvg-id="HOY资讯台" tvg-name="HOY资讯台" tvg-logo="https://iptv.yang-1989.xyz/logo/HOY%20資訊台.webp" group-title="HK",HOY资讯台
+https://cdn.qd.je/163189/hoy78
+#EXTINF:-1 tvg-id="J2" tvg-name="J2" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/5b83f0118662a_Y9Fw.jpg" group-title="HK",J2
+http://192.129.226.68:19890/trams/1615/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="myTV SUPER 18台" tvg-name="myTV SUPER 18台" tvg-logo="https://smart.946985.filegear-sg.me/logo/MytvSuper.png" group-title="HK",myTV SUPER 18台
+https://tv123.cc.cd/live.php?ch=879&sid=2bbdfd2e3db4222618a578629ce2b079&exp=1798651245&sig=5bb1c62835c7d4460cc1fa5f3b84bc1e60dfcd73758d9a4d8a4b849e33c28c3d
+#EXTINF:-1 tvg-id="myTV SUPER 直播足球2台" tvg-name="myTV SUPER 直播足球2台" tvg-logo="https://smart.946985.filegear-sg.me/logo/MytvSuper.png" group-title="HK",myTV SUPER 直播足球2台
+http://caonima.898757.xyz/l/ofsLjAbuwGULb8a8LkLqp7XR5lsy6iA4InlQ34yfw3yJ27ayDyoc_SjPc-ZjxPcl/index.m3u8
+#EXTINF:-1 tvg-id="myTV SUPER 直播足球3台" tvg-name="myTV SUPER 直播足球3台" tvg-logo="https://smart.946985.filegear-sg.me/logo/MytvSuper.png" group-title="HK",myTV SUPER 直播足球3台
+http://caonima.898757.xyz/l/Ib2YW44AhZNneX7lqW0hHdYJYCZP6YY5VYUhxOU5yZsuISq3vRbTlSVSdyZOJARj/index.m3u8
+#EXTINF:-1 tvg-id="myTV SUPER 直播足球4台" tvg-name="myTV SUPER 直播足球4台" tvg-logo="https://smart.946985.filegear-sg.me/logo/MytvSuper.png" group-title="HK",myTV SUPER 直播足球4台
+http://caonima.898757.xyz/l/vQilaHw4rMP5on5-r-jgFMLTYxKEQzG_GeLtbCxQTALPL1FGjDxEpejj6915oe44/index.m3u8
+#EXTINF:-1 tvg-id="myTV SUPER 直播足球5台" tvg-name="myTV SUPER 直播足球5台" tvg-logo="https://smart.946985.filegear-sg.me/logo/MytvSuper.png" group-title="HK",myTV SUPER 直播足球5台
+http://caonima.898757.xyz/l/TTSJG9gvYNWAuU3MP4BsjuoATKtP4eJ_7xw_nJL_RDLpQ9jrsi3dx71hN-ME5foH/index.m3u8
+#EXTINF:-1 tvg-id="myTV SUPER 直播足球6台" tvg-name="myTV SUPER 直播足球6台" tvg-logo="https://smart.946985.filegear-sg.me/logo/MytvSuper.png" group-title="HK",myTV SUPER 直播足球6台
+http://caonima.898757.xyz/l/a_rYsrhqrOkGNWXgNPtSMlUKDu_CNJwu6VK9BQr4cmTw3tuOyUkL94DwyUIJa97C/index.m3u8
+#EXTINF:-1 tvg-id="myTV SUPER 直播足球7台" tvg-name="myTV SUPER 直播足球7台" tvg-logo="https://smart.946985.filegear-sg.me/logo/MytvSuper.png" group-title="HK",myTV SUPER 直播足球7台
+http://caonima.898757.xyz/l/q_PeNU01iHmkZiYy58RXisWMwhAWkEQofIr9SGBBsIqofkLow5jFAtC_2T23uYrB/index.m3u8
+#EXTINF:-1 tvg-id="Now新闻" tvg-name="Now新闻" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/NOW新闻.png" group-title="HK",Now新闻
+https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
+#EXTINF:-1 tvg-id="PopC" tvg-name="PopC" tvg-logo="https://smart.946985.filegear-sg.me/logo/PopC.png" group-title="HK",PopC
+https://tv123.cc.cd/live.php?ch=869&sid=2bbdfd2e3db4222618a578629ce2b079&exp=1798651245&sig=1a6d16a4582c47523d27219d068c619a70f43ed3992134763a5631635831ceb1
+#EXTINF:-1 tvg-id="SUPER Sports" tvg-name="SUPER Sports" tvg-logo="https://smart.946985.filegear-sg.me/logo/MytvSuper.png" group-title="HK",SUPER Sports
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0d57dc882191c22a9f8185ab7e9a629b:0d2b2edbea04dde8ff880d20e20261ad
+https://mpd.rust-2099.cv/jump?url=https://www.mpd.cc.cd/mytv265.php?id=SSPT
+#EXTINF:-1 tvg-id="SUPER 单元剧" tvg-name="SUPER 单元剧" tvg-logo="https://smart.946985.filegear-sg.me/logo/MytvSuper.png" group-title="HK",SUPER 单元剧
+http://caonima.898757.xyz/l/hcOEFllVQd0FK7hSAU4PhkGnk9yBnMdqTWg8lpsP_X0D723zhgvIKfkPpmcp5rod/index.m3u8
+#EXTINF:-1 tvg-id="SUPER 奖门人" tvg-name="SUPER 奖门人" tvg-logo="https://smart.946985.filegear-sg.me/logo/MytvSuper.png" group-title="HK",SUPER 奖门人
+http://caonima.898757.xyz/l/6LZEJZNYF7LNKAXjIOS3KxqY_Pw3HkhTnCuka3aGk8L8qvro5dBwV3G-OmrH0UlN/index.m3u8
+#EXTINF:-1 tvg-id="SUPER 煲剧" tvg-name="SUPER 煲剧" tvg-logo="https://smart.946985.filegear-sg.me/logo/MytvSuper.png" group-title="HK",SUPER 煲剧
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=203638a2e2fd4786190a58393640de54:97e1ec12dda5ee64561e072d9825e3b0
+https://mpd.rust-2099.cv/jump?url=https://www.mpd.cc.cd/mytv265.php?id=SSIT
+#EXTINF:-1 tvg-id="SUPER 识叹" tvg-name="SUPER 识叹" tvg-logo="https://smart.946985.filegear-sg.me/logo/MytvSuper.png" group-title="HK",SUPER 识叹
+http://caonima.898757.xyz/l/l_98vfMVqVGJ1oWQ8CBq7wir4PQgVPs3Qdqh0h49LOPny28nKjUV2NfC_zRhA0p9/index.m3u8
+#EXTINF:-1 tvg-id="SUPER 识食" tvg-name="SUPER 识食" tvg-logo="https://smart.946985.filegear-sg.me/logo/MytvSuper.png" group-title="HK",SUPER 识食
+http://caonima.898757.xyz/l/obyuGGDhlEjKnOkwgNKrTPkx2kpvgeOfp7dCj3FPNKLP0XJeUpmtVOsf_1wdyeto/index.m3u8
+#EXTINF:-1 tvg-id="TVB Asia" tvg-name="TVB Asia" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/64f8a253ecc4d_FMIE.png" group-title="HK",TVB Asia
+http://caonima.898757.xyz/l/1f7tbNGzisVXK547LmKpZ5uXajHxZs1xojBMF0RrLxodZI32DVJ6GcNkMJfvu-Q4/index.m3u8
+#EXTINF:-1 tvg-id="TVB Classic" tvg-name="TVB Classic" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/64f8a29a58ef6_Cow5.png" group-title="HK",TVB Classic
+http://192.129.226.68:19890/trams/2731/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="TVB Drama" tvg-name="TVB Drama" tvg-logo="https://iptv.yang-1989.xyz/logo/TVB%20Drama.webp" group-title="HK",TVB Drama
+https://cdn.qd.je/163189/tvbd
+#EXTINF:-1 tvg-id="TVB Jade" tvg-name="TVB Jade" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/64f8a1db489cf_8hfF.png" group-title="HK",TVB Jade
+http://192.129.226.68:19890/trams/2728/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="TVB 功夫台" tvg-name="TVB 功夫台" tvg-logo="https://iptv.yang-1989.xyz/logo/TVB%20功夫台.webp" group-title="HK",TVB 功夫台
+https://cdn.qd.je/163189/yzwx
+#EXTINF:-1 tvg-id="TVBE" tvg-name="TVBE" tvg-logo="https://raw.githubusercontent.com/judy-gotv/TVlogo/refs/heads/main/md/TVBE.png" group-title="HK",TVBE
+https://hrtv.118138.xyz/hr/VFZCRQ.m3u8
+#EXTINF:-1 tvg-id="亚洲剧台" tvg-name="亚洲剧台" tvg-logo="https://smart.946985.filegear-sg.me/logo/MytvSuper.png" group-title="HK",亚洲剧台
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=df5c0e617dffc3e3c44cb733dccb33c0:7d00ec9cd4f54d5baf94c03edc8cfe25
+https://mpd.rust-2099.cv/jump?url=https://www.mpd.cc.cd/mytv265.php?id=CTVS
+#EXTINF:-1 tvg-id="创世电视" tvg-name="创世电视" tvg-logo="https://smart.946985.filegear-sg.me/logo/创世电视.png" group-title="HK",创世电视
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=adef00c5ba927d01642b1e6f3cedc9fb:b45d912fec43b5bbd418ea7ea1fbcb60
+https://mpd.rust-2099.cv/jump?url=https://www.mpd.cc.cd/mytv265.php?id=CRE
+#EXTINF:-1 tvg-id="华语剧台" tvg-name="华语剧台" tvg-logo="https://smart.946985.filegear-sg.me/logo/華語劇台.png" group-title="HK",华语剧台
+http://caonima.898757.xyz/l/VPyCfXNKchnRELaGY7bMAi5A8DilRC-wJVVbHH8bmUkSv-n1R1DJxkbbwcqpHkiW/index.m3u8
+#EXTINF:-1 tvg-id="娱乐新闻台" tvg-name="娱乐新闻台" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/娱乐新闻.png" group-title="HK",娱乐新闻台
+https://cdn.qd.je/163189/ylxw
+#EXTINF:-1 tvg-id="戏曲台" tvg-name="戏曲台" tvg-logo="https://smart.946985.filegear-sg.me/logo/MytvSuper.png" group-title="HK",戏曲台
+http://caonima.898757.xyz/l/YwS4iijvs-ZnGua_o_r3HiLL8zk9gln6KsOt3pc5RSBGCnsSoy92UfNHnwZdfzRu/index.m3u8
+#EXTINF:-1 tvg-id="无线卫星亚洲台" tvg-name="无线卫星亚洲台" tvg-logo="https://smart.946985.filegear-sg.me/logo/TVBS亞洲台.png" group-title="HK",无线卫星亚洲台
+https://tv123.cc.cd/live.php?ch=867&sid=2bbdfd2e3db4222618a578629ce2b079&exp=1798651245&sig=146705ca56bdbd2251b3864c24a516774578d16fd02b77fe8b10e6e6ca8262ff
+#EXTINF:-1 tvg-id="无线卫星新闻台" tvg-name="无线卫星新闻台" tvg-logo="https://smart.946985.filegear-sg.me/logo/TVBS新聞.png" group-title="HK",无线卫星新闻台
+https://tv123.cc.cd/live.php?ch=870&sid=2bbdfd2e3db4222618a578629ce2b079&exp=1798651245&sig=c02ae1e078446fc3cb0cd346384afa21e47ccee05e4e14be6c78da42f8c2b9a6
+#EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻" tvg-logo="https://smart.946985.filegear-sg.me/logo/無綫新聞台.png" group-title="HK",无线新闻
+http://caonima.898757.xyz/l/tyz5is42IlYC-f0uThwwAIEC-_ohm008EguEdHlo0Guk1bM1ABnZtLt0qo4TZaxh/index.m3u8
+#EXTINF:-1 tvg-id="无线新闻台国际版" tvg-name="无线新闻台国际版" tvg-logo="https://mpd.rust-2099.cv/jump?url=https://www.mpd.cc.cd/logo/無綫新聞台.png" group-title="HK",无线新闻台国际版
+https://mpd.rust-2099.cv/jump?url=https://www.mpd.cc.cd/tvbnews.php?id=inews
+#EXTINF:-1 tvg-id="无线财经资讯台" tvg-name="无线财经资讯台" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/5d0362d914c11_xxl4.jpg" group-title="HK",无线财经资讯台
+http://192.129.226.68:19890/trams/1820/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://iptv.yang-1989.xyz/logo/明珠台.webp" group-title="HK",明珠台
+https://cdn.qd.je/163189/mztvtt
+#EXTINF:-1 tvg-id="真情SUPER煲" tvg-name="真情SUPER煲" tvg-logo="https://smart.946985.filegear-sg.me/logo/MytvSuper.png" group-title="HK",真情SUPER煲
+http://caonima.898757.xyz/l/b09CerHCud49fEUIJoifGrHZJcQz-HmFT9g6Ug-pOW7H8m-PRySX1rGhnHv3KIn6/index.m3u8
+#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/687355759f7c6_zuuz.webp" group-title="HK",翡翠台
+http://192.129.226.68:19890/trams/2831/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="翡翠台 4K" tvg-name="翡翠台 4K" tvg-logo="https://iptv.yang-1989.xyz/logo/翡翠台.webp" group-title="HK",翡翠台 4K
+https://cdn.qd.je/163189/fct4k
+#EXTINF:-1 tvg-id="黄金翡翠台" tvg-name="黄金翡翠台" tvg-logo="https://smart.946985.filegear-sg.me/logo/MytvSuper.png" group-title="HK",黄金翡翠台
+http://caonima.898757.xyz/l/CAYRBk7qCrCsE50VqnAof8wVx37vrlnNFoyzJCwAgwQCwjbWU3RlIF3FdxYEQnbz/index.m3u8
+#EXTINF:-1 tvg-id="EYETV 戏剧" tvg-name="EYETV 戏剧" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/5f2ee0166877e_21kv.jpg" group-title="TW",EYETV 戏剧
+http://192.129.226.68:19890/trams/2101/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="EYETV 旅游" tvg-name="EYETV 旅游" tvg-logo="https://live.fanmingming.cn/tv/EYETV 旅游.png" group-title="TW",EYETV 旅游
+http://50.7.38.210:8072/eyetvtravel_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="HITS频道" tvg-name="HITS频道" tvg-logo="" group-title="TW",HITS频道
+https://tv123.cc.cd/live.php?ch=1027&sid=2bbdfd2e3db4222618a578629ce2b079&exp=1798651245&sig=0a4607f9118312634cf8617c59daab41d3299b50693e693ab03cf87b45f708d3
+#EXTINF:-1 tvg-id="LiveABC互动英语频道" tvg-name="LiveABC互动英语频道" tvg-logo="" group-title="TW",LiveABC互动英语频道
+http://caonima.898757.xyz/l/vzy5OQNS1988Xh-vEa6SgFqtuB5kGAME0dEvilRAXlzUrBSVNFCI2bamhWoTbXUy/index.m3u8
+#EXTINF:-1 tvg-id="SBN全球财经台" tvg-name="SBN全球财经台" tvg-logo="" group-title="TW",SBN全球财经台
+http://caonima.898757.xyz/l/X8ewBCo-na99qcXBFATZBqv5eGqf0Zb4D3YVFy9W0DoURfX9PCBaMaQTXxQF3YTb/index.m3u8
+#EXTINF:-1 tvg-id="TVBS新闻" tvg-name="TVBS新闻" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/5a20f35d6bc9f_jpuU.png" group-title="TW",TVBS新闻
+http://192.129.226.68:19890/trams/738/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="TVBS欢乐" tvg-name="TVBS欢乐" tvg-logo="https://live.fanmingming.cn/tv/TVBS欢乐.png" group-title="TW",TVBS欢乐
+http://50.7.38.210:8072/tvbshuanle_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="TVBS精采台" tvg-name="TVBS精采台" tvg-logo="" group-title="TW",TVBS精采台
+http://caonima.898757.xyz/l/Q3alkY8Nk3VbaLFWKAyCGEC93wkqItDZQw5LKRP5zQ7gRRiMnRgxcC3y2ufSWq0b/index.m3u8
+#EXTINF:-1 tvg-id="三立台湾" tvg-name="三立台湾" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/5a07aa484fdb8_ZP60.png" group-title="TW",三立台湾
+http://192.129.226.68:19890/trams/543/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="三立戏剧" tvg-name="三立戏剧" tvg-logo="https://live.fanmingming.cn/tv/三立戏剧.png" group-title="TW",三立戏剧
+http://50.7.38.210:8072/sanlixiju_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="三立新闻" tvg-name="三立新闻" tvg-logo="https://live.fanmingming.cn/tv/三立iNEWS.png" group-title="TW",三立新闻
+http://50.7.38.210:8072/ctiasia_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="三立综合" tvg-name="三立综合" tvg-logo="https://live.fanmingming.cn/tv/三立综合.png" group-title="TW",三立综合
+http://50.7.38.210:8072/sanlizhonghe/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="三立闽南" tvg-name="三立闽南" tvg-logo="https://live.fanmingming.cn/tv/三立闽南.png" group-title="TW",三立闽南
+http://50.7.38.210:8072/sanlitaiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="东森幼幼" tvg-name="东森幼幼" tvg-logo="https://live.fanmingming.cn/tv/东森幼幼.png" group-title="TW",东森幼幼
+http://50.7.38.210:8072/yoyo_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="东森戏剧" tvg-name="东森戏剧" tvg-logo="https://live.fanmingming.cn/tv/东森戏剧.png" group-title="TW",东森戏剧
+http://50.7.38.210:8072/ettvdrama/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="东森综合" tvg-name="东森综合" tvg-logo="https://live.fanmingming.cn/tv/东森综合.png" group-title="TW",东森综合
+http://50.7.38.210:8072/ettvzhonghe/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="东森财经" tvg-name="东森财经" tvg-logo="https://live.fanmingming.cn/tv/东森财经.png" group-title="TW",东森财经
+http://50.7.38.210:8072/ettvcaijing_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="东森购物一台" tvg-name="东森购物一台" tvg-logo="" group-title="TW",东森购物一台
+https://tv123.cc.cd/live.php?ch=984&sid=2bbdfd2e3db4222618a578629ce2b079&exp=1798651245&sig=6aeb546a03b35f0af8b6c6b0638257444b041f0557e8a98c89e874c198c8c2cf
+#EXTINF:-1 tvg-id="东森购物三台" tvg-name="东森购物三台" tvg-logo="" group-title="TW",东森购物三台
+http://caonima.898757.xyz/l/ldvDgdpzdIXnW4yGs67jx_lkLmqlL30pJMjIkrZAOHLb3k36h-OBobd4GuG70jF-/index.m3u8
+#EXTINF:-1 tvg-id="东森购物二台" tvg-name="东森购物二台" tvg-logo="" group-title="TW",东森购物二台
+http://caonima.898757.xyz/l/R9yK6rLb3QupTFCsfztMNC6Wi9WXNXLS4D3WChlDS1ltvF2amO8jw8vZ0DW7595s/index.m3u8
+#EXTINF:-1 tvg-id="东森购物四台" tvg-name="东森购物四台" tvg-logo="" group-title="TW",东森购物四台
+http://caonima.898757.xyz/l/5UnZG9e3lylxn6BcZhX-3TpG1KKFP6cM-I8eV7egCTHUeIch4jrAt4nMXny3row4/index.m3u8
+#EXTINF:-1 tvg-id="中天亚洲台" tvg-name="中天亚洲台" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/5ef34b78abae9_lcUh.png" group-title="TW",中天亚洲台
+https://tv123.cc.cd/live.php?ch=2506&sid=2bbdfd2e3db4222618a578629ce2b079&exp=1798651245&sig=6004dd222f6df7d77b6ed01be96116337e6e377faf5d7f98a0c6a7e0b08457d7
+#EXTINF:-1 tvg-id="中天娱乐" tvg-name="中天娱乐" tvg-logo="https://live.fanmingming.cn/tv/中天娱乐.png" group-title="TW",中天娱乐
+http://50.7.38.210:8072/ctient/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="中天新闻" tvg-name="中天新闻" tvg-logo="https://live.fanmingming.cn/tv/中天新闻.png" group-title="TW",中天新闻
+http://50.7.38.210:8072/ctinews/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="中天综合" tvg-name="中天综合" tvg-logo="https://live.fanmingming.cn/tv/中天综合.png" group-title="TW",中天综合
+http://50.7.38.210:8072/ctizhonghe/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="中视" tvg-name="中视" tvg-logo="https://live.fanmingming.cn/tv/中视.png" group-title="TW",中视
+http://211.72.174.95:8113/0.ts
+#EXTINF:-1 tvg-id="中视新闻" tvg-name="中视新闻" tvg-logo="https://live.fanmingming.cn/tv/中视新闻.png" group-title="TW",中视新闻
+http://50.7.38.210:8072/zhongshinews_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="中视经典" tvg-name="中视经典" tvg-logo="https://live.fanmingming.cn/tv/中视经典.png" group-title="TW",中视经典
+http://50.7.38.210:8072/zhongshi_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="人间卫视" tvg-name="人间卫视" tvg-logo="" group-title="TW",人间卫视
+http://caonima.898757.xyz/l/CLnQWl_2N4WWNMBvXuQ9vtpj863aJvuiY8_dhWZ59XnbNkBVaY9jB2qTkD8QF1uY/index.m3u8
+#EXTINF:-1 tvg-id="信吉" tvg-name="信吉" tvg-logo="https://live.fanmingming.cn/tv/信吉.png" group-title="TW",信吉
+http://50.7.38.210:8072/huanyutaiwan_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="八大戏剧" tvg-name="八大戏剧" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/5a20f714e7982_tpnp.png" group-title="TW",八大戏剧
+http://192.129.226.68:19890/trams/753/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="八大第一" tvg-name="八大第一" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/5a20f6ca5a321_y77x.png" group-title="TW",八大第一
+http://192.129.226.68:19890/trams/752/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="八大综合" tvg-name="八大综合" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/5a20f74f4f446_3vV7.png" group-title="TW",八大综合
+http://192.129.226.68:19890/trams/754/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="公视" tvg-name="公视" tvg-logo="https://live.fanmingming.cn/tv/公视.png" group-title="TW",公视
+http://211.72.174.95:8116/0.ts
+#EXTINF:-1 tvg-id="公视2" tvg-name="公视2" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/66e2bf9c477d9_w9D1.jpg" group-title="TW",公视2
+http://192.129.226.68:19890/trams/2830/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="公视台语" tvg-name="公视台语" tvg-logo="https://live.fanmingming.cn/tv/公视台语.png" group-title="TW",公视台语
+http://50.7.38.210:8072/ctv2_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="华艺中文台" tvg-name="华艺中文台" tvg-logo="https://live.fanmingming.cn/tv/华艺中文台.png" group-title="TW",华艺中文台
+http://50.7.38.210:8072/weishichinese_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="华视" tvg-name="华视" tvg-logo="https://live.fanmingming.cn/tv/华视.png" group-title="TW",华视
+http://211.72.174.95:8114/0.ts
+#EXTINF:-1 tvg-id="原住民族电视台" tvg-name="原住民族电视台" tvg-logo="https://live.fanmingming.cn/tv/原住民電視(125).png" group-title="TW",原住民族电视台
+http://caonima.898757.xyz/l/Ep2dE86aUjhgWak0aL9jerJFtIGXJpb5Wzipvobqg9Xha7PkpdIVAhEoMa4TB0kx/index.m3u8
+#EXTINF:-1 tvg-id="台视新闻" tvg-name="台视新闻" tvg-logo="https://live.fanmingming.cn/tv/台视新闻.png" group-title="TW",台视新闻
+http://50.7.38.210:8072/ttvnews_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="台视综合" tvg-name="台视综合" tvg-logo="https://live.fanmingming.cn/tv/台视.png" group-title="TW",台视综合
+http://211.72.174.95:8112/0.ts
+#EXTINF:-1 tvg-id="大爱1台" tvg-name="大爱1台" tvg-logo="https://live.fanmingming.cn/tv/大爱1台.png" group-title="TW",大爱1台
+http://caonima.898757.xyz/l/mYhuXt--HC2stEbh8e5ISUxi-eB__Tmc23TxlF3kT0bbn-aCJpY1aSu0YhjPHXCM/index.m3u8
+#EXTINF:-1 tvg-id="好消息2台" tvg-name="好消息2台" tvg-logo="https://live.fanmingming.cn/tv/好消息2.png" group-title="TW",好消息2台
+http://caonima.898757.xyz/l/iMsJ5qmuf9Xl31tm1usjbyyiDXsqGrarnih2SPHH2JCWoz0CRZMYBsN_hqUe3DFk/index.m3u8
+#EXTINF:-1 tvg-id="客家电视" tvg-name="客家电视" tvg-logo="https://live.fanmingming.cn/tv/客家電視(125).png" group-title="TW",客家电视
+http://caonima.898757.xyz/l/Dk9HNvznJ3UFdVY5Su-Knww3alj2HfN8IIc9s5rrMCO0sYzcKS7cwoZsWP6ofiPD/index.m3u8
+#EXTINF:-1 tvg-id="寰宇新闻" tvg-name="寰宇新闻" tvg-logo="https://live.fanmingming.cn/tv/寰宇新闻.png" group-title="TW",寰宇新闻
+http://50.7.38.210:8072/huanyuxinwen_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="寰宇财经台" tvg-name="寰宇财经台" tvg-logo="" group-title="TW",寰宇财经台
+https://tv123.cc.cd/live.php?ch=1075&sid=2bbdfd2e3db4222618a578629ce2b079&exp=1798651245&sig=6fcfe4377dc313726c2fc380fbb61dc39b9cc2895f1089be0fef8d9a1e60fbde
+#EXTINF:-1 tvg-id="年代新闻" tvg-name="年代新闻" tvg-logo="https://live.fanmingming.cn/tv/年代新闻.png" group-title="TW",年代新闻
+http://50.7.38.210:8072/niandainews_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="新唐人亚太台" tvg-name="新唐人亚太台" tvg-logo="" group-title="TW",新唐人亚太台
+http://caonima.898757.xyz/l/bb1tGejyTzFoXevS2Jx_Dj3U4wdhTgHjfWATBEIxBieeXj_seeZ4lBO9nvm7Qyve/index.m3u8
+#EXTINF:-1 tvg-id="民视台湾" tvg-name="民视台湾" tvg-logo="https://live.fanmingming.cn/tv/民视台湾.png" group-title="TW",民视台湾
+http://50.7.38.210:8072/ftvtaiwan_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="民视新闻" tvg-name="民视新闻" tvg-logo="https://live.fanmingming.cn/tv/民视新闻.png" group-title="TW",民视新闻
+http://50.7.38.210:8072/ftvnew_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="民视旅游台" tvg-name="民视旅游台" tvg-logo="" group-title="TW",民视旅游台
+http://caonima.898757.xyz/l/m29LU76aY7dIXlKnJspLyqZko4E1F-DXeo7CBmePpx9JzfqsYPwD2LF-GYO4r21y/index.m3u8
+#EXTINF:-1 tvg-id="滚动力rollor" tvg-name="滚动力rollor" tvg-logo="" group-title="TW",滚动力rollor
+http://caonima.898757.xyz/l/b1CSxRfhxBzD8G19RJrTqIqLv8rLMUe-aEHocZa5SjqrFlGQysseoYOnt3ZTCdyu/index.m3u8
+#EXTINF:-1 tvg-id="爱尔达戏剧台" tvg-name="爱尔达戏剧台" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/6899b47f2c36f_f7lG.jpeg" group-title="TW",爱尔达戏剧台
+http://192.129.226.68:19890/trams/2043/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="爱尔达生活旅游台" tvg-name="爱尔达生活旅游台" tvg-logo="" group-title="TW",爱尔达生活旅游台
+https://tv123.cc.cd/live.php?ch=1022&sid=2bbdfd2e3db4222618a578629ce2b079&exp=1798651245&sig=622e49e28890734d2ec0db56d676707948cb276afc4f8c4733ec2ef41e874ebe
+#EXTINF:-1 tvg-id="猪哥亮歌厅秀" tvg-name="猪哥亮歌厅秀" tvg-logo="" group-title="TW",猪哥亮歌厅秀
+https://tv123.cc.cd/live.php?ch=997&sid=2bbdfd2e3db4222618a578629ce2b079&exp=1798651245&sig=1da4fc41b38bad48d14c626ce266553d8b87f2d4d2af1091e342ad70202a4fc8
+#EXTINF:-1 tvg-id="纬来日本" tvg-name="纬来日本" tvg-logo="https://live.fanmingming.cn/tv/纬来日本.png" group-title="TW",纬来日本
+http://50.7.38.210:8072/videolandjapan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="经典卡通台" tvg-name="经典卡通台" tvg-logo="" group-title="TW",经典卡通台
+http://caonima.898757.xyz/l/a5a9Ab4pV1YQpv6pXzwTbmkQJRMX7xFQ6IZa26jZX5ljxKLkvPaI0WukmF-HwkQz/index.m3u8
+#EXTINF:-1 tvg-id="靖天卡通" tvg-name="靖天卡通" tvg-logo="https://live.fanmingming.cn/tv/靖天卡通.png" group-title="TW",靖天卡通
+http://50.7.38.210:8072/jingtiancartoon_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="靖天国际" tvg-name="靖天国际" tvg-logo="https://live.fanmingming.cn/tv/靖天国际.png" group-title="TW",靖天国际
+http://50.7.38.210:8072/jingtianintl_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="靖天日本台" tvg-name="靖天日本台" tvg-logo="" group-title="TW",靖天日本台
+http://caonima.898757.xyz/l/Xg6fT4kDpoSHhTUFk6ikqQhou0O0z03NJOKfMMxVY6ZogFYKQMZehzV44He9P21I/index.m3u8
+#EXTINF:-1 tvg-id="靖天欢乐台" tvg-name="靖天欢乐台" tvg-logo="" group-title="TW",靖天欢乐台
+http://caonima.898757.xyz/l/oEE5WU0Dd3HGTTEHsdcwmRT3lf1CJjl9cI3lvZ5Y9n5k9eFX8fmnSz8gU_NUcZ9H/index.m3u8
+#EXTINF:-1 tvg-id="靖天育乐台" tvg-name="靖天育乐台" tvg-logo="" group-title="TW",靖天育乐台
+http://caonima.898757.xyz/l/LuzdSjCZBaqSksjSsi80BGGcZ0-c1mg9ircDcnUX3SWy_o1820WEsngzuyNcrB--/index.m3u8
+#EXTINF:-1 tvg-id="非凡新闻" tvg-name="非凡新闻" tvg-logo="https://live.fanmingming.cn/tv/非凡新闻.png" group-title="TW",非凡新闻
+http://50.7.38.210:8072/feifannews_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="AMC Thrillers" tvg-name="AMC Thrillers" tvg-logo="https://image.xumo.com/v1/channels/channel/99951377/168x168.png?type=color_onBlack" group-title="电影",AMC Thrillers
+http://caonima.898757.xyz/l/xBlU_M2L5gIiaI5EM3ttu8HHbeaA6AcBjdev4Q-u80Nu7j09UGGiCM6mwjfDt1DL/play
+#EXTINF:-1 tvg-id="AXN" tvg-name="AXN" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/5a2166dcd0c33_p0em.png" group-title="电影",AXN
+http://192.129.226.68:19890/trams/1023/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="AXN Taiwan" tvg-name="AXN Taiwan" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/5a214f430ba32_4W5w.png" group-title="电影",AXN Taiwan
+http://192.129.226.68:19890/trams/906/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="AXN电影" tvg-name="AXN电影" tvg-logo="https://live.fanmingming.cn/tv/AXN电影.png" group-title="电影",AXN电影
+http://50.7.38.210:8072/axn_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="BET x Tyler Perry Comedy" tvg-name="BET x Tyler Perry Comedy" tvg-logo="https://provider-static.plex.tv/epg/cms/production/85978f12-c83c-4ef0-983d-8d215a49c62b/BET_TP_COMEDY_LOGO_VARIATION_2_-_Gabe_Evans.png" group-title="电影",BET x Tyler Perry Comedy
+http://caonima.898757.xyz/l/IJX6LektA0D2Xz-7MjuikD45wEKngL0Uv8B1oCxI0hMauha4hh09yjQ_haGK58qa/play
+#EXTINF:-1 tvg-id="BET x Tyler Perry Drama" tvg-name="BET x Tyler Perry Drama" tvg-logo="https://provider-static.plex.tv/epg/cms/production/ab267644-9571-40ac-91a4-1c53586179a2/BET_TP_DRAMA_LOGO_VARIATION_-_Gabe_Evans__1_.png" group-title="电影",BET x Tyler Perry Drama
+http://caonima.898757.xyz/l/0k0_csY4fTmJzKP_4mOihq1xLMD7G5rDbSthqixkFKHtb7Mm_NAT06bV4uJfeZMo/play
+#EXTINF:-1 tvg-id="BOUNCE XL" tvg-name="BOUNCE XL" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/16/Bounce_XL.svg/revision/latest?cb=20230923010237" group-title="电影",BOUNCE XL
+http://caonima.898757.xyz/l/tkniGqOSyIHMb9SUcFr6Cuj5BXX_bdK7PzB-9LNfboiaW8DL90KnJSYdQOMHTG92/play
+#EXTINF:-1 tvg-id="Catchplay电影台" tvg-name="Catchplay电影台" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/6a60e44642cd5_9aQ9.png" group-title="电影",Catchplay电影台
+http://192.129.226.68:19890/trams/2936/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="Celestial Classic" tvg-name="Celestial Classic" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/5b3df32c37b0b_2c1C.jpg" group-title="电影",Celestial Classic
+http://192.129.226.68:19890/trams/1587/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CHC动作电影.png" group-title="电影",CHC动作电影
+http://180.165.58.191:4022/rtp/233.18.204.174:5140
+#EXTINF:-1 tvg-id="CHC影迷电影" tvg-name="CHC影迷电影" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CHC影迷电影.png" group-title="电影",CHC影迷电影
+http://pplee.vicp.net:4022/udp/233.18.204.175:5140
+#EXTINF:-1 tvg-id="CINELIFE" tvg-name="CINELIFE" tvg-logo="https://cinelife.com/wp/wp-content/uploads/2025/08/cinelife_logo.png" group-title="电影",CINELIFE
+http://caonima.898757.xyz/l/TJ-PEpyftLZFMuhEbr02RBWH4M-nK29XHQihygMT1y5MuWlew7mdQFXBFZGyxHvX/play
+#EXTINF:-1 tvg-id="Cinemax" tvg-name="Cinemax" tvg-logo="https://live.fanmingming.cn/tv/Cinemax.png" group-title="电影",Cinemax
+http://50.7.38.210:8072/cinemax_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="CW Gold" tvg-name="CW Gold" tvg-logo="https://provider-static.plex.tv/epg/cms/production/e03763f1-e83b-46f1-aaaa-8052d316bbc9/PLEX_CWGOLD_UPDATEDLOGO_RDX.png" group-title="电影",CW Gold
+http://caonima.898757.xyz/l/mk5cLi84GCDAzo26ZC5-9o4KvtrGyeLECS41pP1Anj4Y757f3wgvv24KrdCnZXB_/play
+#EXTINF:-1 tvg-id="GRIT Xtra" tvg-name="GRIT Xtra" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/923cd8e7aa1e5a5898aad41fdf6a0f0f/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1666130988945_GRITX_HUD_EFEFEF.png" group-title="电影",GRIT Xtra
+http://caonima.898757.xyz/l/-dSwqoFoHYipdBY2IHRb4qJlBbsRINtWA_RsqhiJa-OZsz0tc3GqYYBcsb25tDjA/play
+#EXTINF:-1 tvg-id="Hallmark Movies & More" tvg-name="Hallmark Movies & More" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/crownmedia/HMMore_LG_Launch_Assets_Logo_White.png" group-title="电影",Hallmark Movies & More
+http://caonima.898757.xyz/l/pL6NgqP13VCSCRSrgthzdlukmvhw1t70_h10QF84c1utIynhYSpqqMVBNJh04AVH/play
+#EXTINF:-1 tvg-id="HBO" tvg-name="HBO" tvg-logo="https://live.fanmingming.cn/tv/HBo高清.png" group-title="电影",HBO
+http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/64e03ea042dbb_AX33.png" group-title="电影",HBO Signature
+http://192.129.226.68:19890/trams/2722/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="HBo家庭" tvg-name="HBo家庭" tvg-logo="https://live.fanmingming.cn/tv/HBo家庭.png" group-title="电影",HBo家庭
+http://50.7.38.210:8072/fyi_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="HerSphere by Lionsgate" tvg-name="HerSphere by Lionsgate" tvg-logo="https://canvas-lb.tubitv.com/opts/xP0esskgVLQXMA==/2733aed8-2c07-4221-9669-061ef85c0df0/CHgQeDoFMS4xLjlAAQ==" group-title="电影",HerSphere by Lionsgate
+http://caonima.898757.xyz/l/JFV7ZJbV1adUNsThCNWfi5Qbf9m28hqTzhIHcnzDzEx38TKE8MT2wqi8V8SpfR_7/play
+#EXTINF:-1 tvg-id="Hits Movie" tvg-name="Hits Movie" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/607d5b0bec9f9_EFfE.png" group-title="电影",Hits Movie
+http://192.129.226.68:19890/trams/2299/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="Hollywood Movies" tvg-name="Hollywood Movies" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/5a0fe14e0a469_2mEo.png" group-title="电影",Hollywood Movies
+http://192.129.226.68:19890/trams/278/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="IFC" tvg-name="IFC" tvg-logo="https://tlgrm.re/images/ifc-us.png" group-title="电影",IFC
+http://caonima.898757.xyz/l/26NpyI77V6jzanjd7l0iFcv-TSNj3RPD29W9EJo1HUPbhXgdhKQzerkgMRA5ciiX/play
+#EXTINF:-1 tvg-id="IPTV经典电影" tvg-name="IPTV经典电影" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IPTV经典电影.png" group-title="电影",IPTV经典电影
+http://183.30.201.223:10002/rtp/239.77.1.89:5146
+#EXTINF:-1 tvg-id="KIX" tvg-name="KIX" tvg-logo="https://smart.946985.filegear-sg.me/logo/Kix.png" group-title="电影",KIX
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3b4a44c5ef3217c55a357ad976d328b2:f3355e5a30722e631031b851642c27f1
+https://mpd.rust-2099.cv/jump?url=https://www.mpd.cc.cd/mytv265.php?id=CKIX
+#EXTINF:-1 tvg-id="Movies Now" tvg-name="Movies Now" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/5ff2f91b795d2_KROR.png" group-title="电影",Movies Now
+http://192.129.226.68:19890/trams/2256/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="NOW爆谷粤" tvg-name="NOW爆谷粤" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch133_170_122" group-title="电影",NOW爆谷粤
+https://tv123.cc.cd/live.php?ch=826&sid=2bbdfd2e3db4222618a578629ce2b079&exp=1798651245&sig=15b7d892d834b99da079a0487ae1a60c1256f780e2b8ed865d65f94b694ff508
+#EXTINF:-1 tvg-id="OuterSphere by Lionsgate" tvg-name="OuterSphere by Lionsgate" tvg-logo="https://canvas-lb.tubitv.com/opts/z5KrO42O-7nU4A==/9d4070e4-10ea-42f7-8598-d56da77c07e0/CHgQeDoFMS4xLjlAAQ==" group-title="电影",OuterSphere by Lionsgate
+http://caonima.898757.xyz/l/QNZIbgm4S5Q-WijKrYYLWOPGJqHK5GZV10WFgMgjBO_CCxK7OsEVpPCJfJO_w4zG/play
+#EXTINF:-1 tvg-id="ROCK Action" tvg-name="ROCK Action" tvg-logo="https://smart.946985.filegear-sg.me/logo/RockAction.png" group-title="电影",ROCK Action
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=358eacad1f06e8e375493dabee96d865:461a02b2eb1232c6c100b95bd0bf40f8
+https://mpd.rust-2099.cv/jump?url=https://www.mpd.cc.cd/mytv265.php?id=CRTX
+#EXTINF:-1 tvg-id="SCM" tvg-name="SCM" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/607d5a1f01819_pHwR.png" group-title="电影",SCM
+http://192.129.226.68:19890/trams/2295/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="Shout! Movies" tvg-name="Shout! Movies" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/Shout_Movies/LG_SM_Logo_400x200.png" group-title="电影",Shout! Movies
+http://caonima.898757.xyz/l/aNS8moXgDcwVMo63CWQQvDu3558xc-YpK0I4B6xmlFcugStIpWweNlV2iY0DNy8Z/play
+#EXTINF:-1 tvg-id="Star Movies" tvg-name="Star Movies" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/5ff2fd101059d_XUc4.png" group-title="电影",Star Movies
+http://192.129.226.68:19890/trams/2258/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="Thrill" tvg-name="Thrill" tvg-logo="https://smart.946985.filegear-sg.me/logo/Thrill.png" group-title="电影",Thrill
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b22355363ab2b09a6def54be0c89b9f2:4b196c2bf24b37e82a81031246de6efe
+https://mpd.rust-2099.cv/jump?url=https://www.mpd.cc.cd/mytv265.php?id=CTHR
+#EXTINF:-1 tvg-id="TVB粤语片" tvg-name="TVB粤语片" tvg-logo="https://smart.946985.filegear-sg.me/logo/粤语片台.png" group-title="电影",TVB粤语片
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5b90da7fd2f018bf85a757241075626f:75c0897b4cf5ce154ddae86eddb79cd3
+https://mpd.rust-2099.cv/jump?url=https://www.mpd.cc.cd/mytv265.php?id=CCLM
+#EXTINF:-1 tvg-id="tvN Movie" tvg-name="tvN Movie" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/6046399aabce3_PKQH.jpg" group-title="电影",tvN Movie
+http://192.129.226.68:19890/trams/2300/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="东森洋片" tvg-name="东森洋片" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/687359d5b4f76_uR3E.jpg" group-title="电影",东森洋片
+http://192.129.226.68:19890/trams/763/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="中国电影" tvg-name="中国电影" tvg-logo="https://smart.946985.filegear-sg.me/logo/ChinaMovie.png" group-title="电影",中国电影
+http://caonima.898757.xyz/l/1jkaxgLPUnTdmNv1bjOOx1ff1UmtYEO6yBkehoabl95FbrdUNBwyHqgO6MAfCrB1/index.m3u8
+#EXTINF:-1 tvg-id="好莱电影" tvg-name="好莱电影" tvg-logo="https://live.fanmingming.cn/tv/好莱电影.png" group-title="电影",好莱电影
+http://50.7.38.210:8072/hollywoodmovies_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="欧美影院" tvg-name="欧美影院" tvg-logo="https://epg.v1.mk/logo/欧美影院.png" group-title="电影",欧美影院
+http://caonima.898757.xyz/l/EnDZUh7zNccMI0xGrXLuawtgdZ1A4_qDCaav0-nicc5X2Y_h53dDhR9qYmJost8a/index.m3u8
+#EXTINF:-1 tvg-id="纬来电影" tvg-name="纬来电影" tvg-logo="https://iptv.yang-1989.xyz/logo/緯來電影台.webp" group-title="电影",纬来电影
+https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8
+#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" tvg-logo="https://smart.946985.filegear-sg.me/logo/美亞電影台.png" group-title="电影",美亚电影
+http://caonima.898757.xyz/l/8i9D2EscgZbYJj-WZeKKpeNrwbnTnJZnC1RZCsNH8hov4ZbiTFk_C0osUR0Y0LNc/index.m3u8
+#EXTINF:-1 tvg-id="龙祥电影" tvg-name="龙祥电影" tvg-logo="https://live.fanmingming.cn/tv/龙祥电影.png" group-title="电影",龙祥电影
+http://50.7.38.210:8072/lungxiangtime_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="A&E Crime 360 CA" tvg-name="A&E Crime 360 CA" tvg-logo="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::channels/0-2048/393-LG-Logo-PNG-100x100_v6.png" group-title="探索",A&E Crime 360 CA
+http://caonima.898757.xyz/l/762Wu30TizqnSFU4KHNOKcxy2FH7Bs4iJm8kthyJRIDS-Df4Sf4fYjncnUb6fNWz/play
+#EXTINF:-1 tvg-id="Animal Planet动物星球" tvg-name="Animal Planet动物星球" tvg-logo="https://www.lyngsat.com/logo/tv/aa/animal-planet-us.svg" group-title="探索",Animal Planet动物星球
+http://caonima.898757.xyz/l/nD3xmhz7W8Rr2Ukn6iabQo5FdA7GnkiAaRF5RSA9_Kh2uok31hqryCDNk4YwMXf2/index.m3u8
+#EXTINF:-1 tvg-id="BBC Earth Lifestyle" tvg-name="BBC Earth Lifestyle" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/5ef4cce6aa24d_WykD.jpg" group-title="探索",BBC Earth Lifestyle
+http://192.129.226.68:19890/trams/2038/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="BBC History DE" tvg-name="BBC History DE" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE2900003ED_20250107T024809SQUARE.png" group-title="探索",BBC History DE
+http://caonima.898757.xyz/l/RKibRsZ3AOID9YVvmzPT2ZMcuZRXw7LqlP1GFRsA6bbp9L9sUebnMWqGH0ppuMzz/play
+#EXTINF:-1 tvg-id="CI" tvg-name="CI" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/5a98f24ab1e1e_lcJU.png" group-title="探索",CI
+http://192.129.226.68:19890/trams/1243/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="Crime & Investigation" tvg-name="Crime & Investigation" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s61469_dark_360w_270h.png" group-title="探索",Crime & Investigation
+http://caonima.898757.xyz/l/MhJXT5Gl9N_XAKNX4q7YSGOQziPRgp2ApSgD7oEy8qo2FPfoL2nTc-T7VcPTnxpx/play
+#EXTINF:-1 tvg-id="CTV Crime CA" tvg-name="CTV Crime CA" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/BellMedia/CTVCrime_LG_FAST_Logo_400x200-NEW.png" group-title="探索",CTV Crime CA
+http://caonima.898757.xyz/l/as-RTiwjI_qxieS7l0z1sw_YBcyXhR8osy6Z14WeYCMyUMol_G3zsn9z6zDiz7q_/play
+#EXTINF:-1 tvg-id="CTV Gridlock CA" tvg-name="CTV Gridlock CA" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c147d5a8-6a75-4446-a21f-24ecaead8252/CTVGridlock_Logo_ForDarkBackgrounds_1500x1000.png" group-title="探索",CTV Gridlock CA
+http://caonima.898757.xyz/l/O2-Fc7E_LohN2-ISQRjktn3zIfuETRoKJk_JUEI45Chnvin0oPF2g4GpcTbS1rm6/play
+#EXTINF:-1 tvg-id="Curiosity Now" tvg-name="Curiosity Now" tvg-logo="https://provider-static.plex.tv/9/epg/channels/logos/gracenote/9cd5ae861f257ae45332af9b63addf18.png" group-title="探索",Curiosity Now
+http://caonima.898757.xyz/l/upKavy4pgg7wiqZ75cQf9G14PcMdpHSlEC_wJF61uHln1Dpa3IFmWoKHd01PS1lH/play
+#EXTINF:-1 tvg-id="Discovery Kids Tamil" tvg-name="Discovery Kids Tamil" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/5d2af7807ed93_9kNf.png" group-title="探索",Discovery Kids Tamil
+http://192.129.226.68:19890/trams/1841/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="Discovery SCI" tvg-name="Discovery SCI" tvg-logo="https://live.fanmingming.cn/tv/Discovery SCI.png" group-title="探索",Discovery SCI
+http://50.7.38.210:8072/discoverysc_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="Discovery Turbo" tvg-name="Discovery Turbo" tvg-logo="https://images.pluto.tv/channels/6400f731d200410008f9b339/colorLogoPNG_1767979567752.png" group-title="探索",Discovery Turbo
+http://caonima.898757.xyz/l/OePQcQYBjrd054iJSrc1w1d36eA3HFqmEGe3ID9ERMMGPr8jtDSc7U32QF4lyo5g/play
+#EXTINF:-1 tvg-id="Discovery探索" tvg-name="Discovery探索" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/6899b0b5131a2_T2qC.png" group-title="探索",Discovery探索
+http://192.129.226.68:19890/trams/2878/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="Discovery探索亚洲" tvg-name="Discovery探索亚洲" tvg-logo="https://live.fanmingming.cn/tv/探索亚洲.png" group-title="探索",Discovery探索亚洲
+http://50.7.38.210:8072/discoverytwn_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="Dmax" tvg-name="Dmax" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/68cbcd907aad2_kPeK.jpeg" group-title="探索",Dmax
+http://192.129.226.68:19890/trams/2889/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="Docsville" tvg-name="Docsville" tvg-logo="https://smart.946985.filegear-sg.me/logo/Docsville.png" group-title="探索",Docsville
+https://tv123.cc.cd/live.php?ch=926&sid=2bbdfd2e3db4222618a578629ce2b079&exp=1798651245&sig=d457f9599e5bf424449e832630c90d7498e5a7d4b2fb3dfa306cf018d72623f7
+#EXTINF:-1 tvg-id="Documentary+" tvg-name="Documentary+" tvg-logo="https://provider-static.plex.tv/epg/cms/production/3bb2a1fe-7a16-4fa1-9db7-63b7fef3a376/documentaryplus_logo_dark_1_WHT.png" group-title="探索",Documentary+
+http://caonima.898757.xyz/l/TWF5RZtTjJHEQWyA_MiUcVPRutLPTwNaBYaiufIGTCiqnFK4Jnr-GZOSGqKpC7ex/play
+#EXTINF:-1 tvg-id="Global Trekker" tvg-name="Global Trekker" tvg-logo="https://smart.946985.filegear-sg.me/logo/Global-Trekker.png" group-title="探索",Global Trekker
+http://caonima.898757.xyz/l/iVJ2Nn7b3Q2YZfWNZvo3iA0prqamn14PAOkdDRNHhJbeZlWvxLCJTLcaX7IywDjF/index.m3u8
+#EXTINF:-1 tvg-id="Haunt TV" tvg-name="Haunt TV" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/285f3ba210e8561fa5261af0871ace90/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1659563088420_HauntTVLogo_260x147_copy.png" group-title="探索",Haunt TV
+http://caonima.898757.xyz/l/Vd9aKsaDEOy6WWdB9lnsIqMKlVJUD1rzCCEH008SvTRfFGVqfjLG_3zbISiYq3Or/play
+#EXTINF:-1 tvg-id="History Tamil" tvg-name="History Tamil" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/5d2ae78b2bc27_e9E9.png" group-title="探索",History Tamil
+http://192.129.226.68:19890/trams/1836/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="History历史" tvg-name="History历史" tvg-logo="https://p.sankuria.sbs/icons/icon_85.png" group-title="探索",History历史
+https://0i4neux01.charandom.blog/stream/jp/history/stream-output.m3u8?ac_tk=eyJhbGciOiJBMjU2S1ciLCJlbmMiOiJBMjU2R0NNIn0.7V-meEsEvfaZcZs0upSwRzqASjKnicSANhN2Hg5VljNix4-4u7ahIg.ymlzXB9SWnPxRR7g.kt3kOAAHYcu_ZwknywRNfxkkBMksnajpFegSLuhwQa5rPjS2gepPvxwD9bfS5HoD1ppMhcuZQG83hd--NF-IGNsKfPiyu6DL6ShmW86e28qqJuQz.lphNFEOJoqPlQnaGvpIm7Q&mode=hls
+#EXTINF:-1 tvg-id="Love Nature" tvg-name="Love Nature" tvg-logo="https://smart.946985.filegear-sg.me/logo/Love-Nature.png" group-title="探索",Love Nature
+https://tv123.cc.cd/live.php?ch=863&sid=2bbdfd2e3db4222618a578629ce2b079&exp=1798651245&sig=f5565fdc307cb25c36671c4c5ec17794b7490bcd09299f912eef17512d5c11ee
+#EXTINF:-1 tvg-id="Love Nature 4K" tvg-name="Love Nature 4K" tvg-logo="https://garysclub.sharewithyou.dpdns.org/logos/Love_Nature.png" group-title="探索",Love Nature 4K
+http://caonima.898757.xyz/l/t9r3-u_49zju0M1Wt7DE2X2j1F5JX3giliOQ34GKJjcfcypMay-9IX0720QSnUyY/play
+#EXTINF:-1 tvg-id="MagellanTV Wildest" tvg-name="MagellanTV Wildest" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/Freevee_MagellanTV_Wildest_002._SL170_FMpng_.png" group-title="探索",MagellanTV Wildest
+http://caonima.898757.xyz/l/M0xk2VIlGncRebECfANwlnqiB9euDCQ3r-KtiEm03grlUAbJ8GnQkgKJlNgwdbjL/play
+#EXTINF:-1 tvg-id="MagellanTV频道 (麦哲伦频道)" tvg-name="MagellanTV频道 (麦哲伦频道)" tvg-logo="" group-title="探索",MagellanTV频道 (麦哲伦频道)
+https://tv123.cc.cd/live.php?ch=1076&sid=2bbdfd2e3db4222618a578629ce2b079&exp=1798651245&sig=7b85ae54c9456940e09948581a6762e1ddadc98cc239c0d2999dd63c111a2e6a
+#EXTINF:-1 tvg-id="NatGeo Tamil" tvg-name="NatGeo Tamil" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/5d2af69bb9249_fbAn.png" group-title="探索",NatGeo Tamil
+http://192.129.226.68:19890/trams/1838/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="NatGeo Wild" tvg-name="NatGeo Wild" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/5f5238eb84441_i5BZ.png" group-title="探索",NatGeo Wild
+http://caonima.898757.xyz/l/uJrwiIjIgSJIXu6OGd0sxHas1lt5brF2v4GKQ2mqv-JYY53ezxyrCgF_ClSN4NJX/index.m3u8
+#EXTINF:-1 tvg-id="Natgeo Wild Tamil" tvg-name="Natgeo Wild Tamil" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/5d2af6e3dec12_1y8U.jpg" group-title="探索",Natgeo Wild Tamil
+http://192.129.226.68:19890/trams/1839/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="PBS Genealogy" tvg-name="PBS Genealogy" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/3ec371d7730f16b07a55ede8a4472261/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1772722371711_260x147_CenterAligned.png" group-title="探索",PBS Genealogy
+http://caonima.898757.xyz/l/VcknBQqdu1x1HvZbr1b_GZgRg3EYBNB5SnHVpwX8GaSiAshwmxrfXADBbvZiNnqd/play
+#EXTINF:-1 tvg-id="PBS History" tvg-name="PBS History" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/Images/PBS_History_LG_Channel_Logo_800x200.png" group-title="探索",PBS History
+http://caonima.898757.xyz/l/VADRZPHuZGo55i7r5U-9K7GkL-MX4ZNXBzPyxzrW91lmst5DBmHE4kVlt9mWdDmp/play
+#EXTINF:-1 tvg-id="PBS Nature" tvg-name="PBS Nature" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/32fa723f285fc238ae786634f051f972/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1772722398726_260x147_CenterAligned.png" group-title="探索",PBS Nature
+http://caonima.898757.xyz/l/6BEsdDDZVaX_KjJCy0Wa8QklpZd_e7p5sdXWL4nTRPoh14J4B-m35IlkLAB3bkdB/play
+#EXTINF:-1 tvg-id="PBS Science" tvg-name="PBS Science" tvg-logo="https://d2oxbdk5z4sczk.cloudfront.net/PBSSC/artwork/PBS-Science_LG_Channel_Logo_800x200.png" group-title="探索",PBS Science
+http://caonima.898757.xyz/l/fKfGRP_8sAI7J_jJ8G7eHuC8JEEpXGCmZKhTE_HQTZsHRv5OYAsvlOc-ZrtZWUjm/play
+#EXTINF:-1 tvg-id="Pulse Documentaries" tvg-name="Pulse Documentaries" tvg-logo="https://smart.946985.filegear-sg.me/logo/PulseDocumentaries.png" group-title="探索",Pulse Documentaries
+https://mpd.rust-2099.cv/jump?url=https://www.mpd.cc.cd/mytv265.php?id=PULS
+#EXTINF:-1 tvg-id="REELZ Famous & Infamous" tvg-name="REELZ Famous & Infamous" tvg-logo="https://provider-static.plex.tv/epg/cms/production/8bcf761d-cf7d-4ee5-84f8-985dcef2cf78/REELZ_Famous_Infamous_1500x1000_Logo_Light_-_Kenneth_Kirtley.png" group-title="探索",REELZ Famous & Infamous
+http://caonima.898757.xyz/l/-27EQBc48Ki8PlWHtalSz-w6Jh3Z-ktw_Hw2r-3a2iYnKElrWtfRBnSBVkJLN1xD/play
+#EXTINF:-1 tvg-id="Space & Beyond" tvg-name="Space & Beyond" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f3a8ee4c-6123-4f42-97fe-a07e0b38acad/Space_Beyond_Logo_Dark_1500x1000.png" group-title="探索",Space & Beyond
+http://caonima.898757.xyz/l/8BcKMItoC3DBnCoKCMw1RIrmUOqKZfRI5gSMbiZwk-CnXSLjaFSdIVf0pSncg9Pu/play
+#EXTINF:-1 tvg-id="世界地理" tvg-name="世界地理" tvg-logo="https://logo.catvod.com/CCTV-世界地理.png" group-title="探索",世界地理
+http://173.208.212.130:8181/720p/sjdl.m3u8
+#EXTINF:-1 tvg-id="亚洲旅游" tvg-name="亚洲旅游" tvg-logo="https://live.fanmingming.cn/tv/亚洲旅游.png" group-title="探索",亚洲旅游
+http://50.7.38.210:8072/asiatravel_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="探索纪录" tvg-name="探索纪录" tvg-logo="https://epg.v1.mk/logo/探索纪录.png" group-title="探索",探索纪录
+http://caonima.898757.xyz/l/MPF5qt72eQylxyVYfRzFpI7SyAGEdTdfO9KvXOPECnJoC3vSP_mbN7rO_qMoXWiN/index.m3u8
+#EXTINF:-1 tvg-id="30A Golf Kingdom" tvg-name="30A Golf Kingdom" tvg-logo="https://i.imgur.com/Lv53nh4.png" group-title="体育",30A Golf Kingdom
+http://caonima.898757.xyz/l/KpfaEELWrS2oNhnF9OlHYjtHUwjdwbILjC0AU4XrAx-27ReeDpG59fNCinzDsxe_/play
+#EXTINF:-1 tvg-id="623 Sports 英超3台" tvg-name="623 Sports 英超3台" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/zh_tw/color/ch623_160_115" group-title="体育",623 Sports 英超3台
+http://caonima.898757.xyz/l/wKDiRoz7rysS5mvVNl7A-oMhsoVmqv1ojs2jKZ730UO1dKumgqhlobuxVrpQ-mSs/index.m3u8
+#EXTINF:-1 tvg-id="630 Sports 精选" tvg-name="630 Sports 精选" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/zh_tw/color/ch630_160_115" group-title="体育",630 Sports 精选
+http://caonima.898757.xyz/l/77Vb2V-zHjB9xcjN-IG9uJPlCfxNH1y2kqsjE5GYhv6I50EbHePW6m2s4VJyFXwX/index.m3u8
+#EXTINF:-1 tvg-id="641 Sports NBA" tvg-name="641 Sports NBA" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/zh_tw/color/ch641_160_115" group-title="体育",641 Sports NBA
+http://caonima.898757.xyz/l/y9HM9kgq12MaM6B8aJVfm_uE8m5Dr6mebPmjy0fEjS9y3saBOUIB_DO3BngJh_fM/index.m3u8
+#EXTINF:-1 tvg-id="A Spor" tvg-name="A Spor" tvg-logo="https://i.imgur.com/ZhkZzLf.png" group-title="体育",A Spor
+http://caonima.898757.xyz/l/9LFmvQKp3TAJQtB0equjywu-jWkM01Y1DdmtxsD4yB77BApC-reJHY2QEYgxLJsX/play
+#EXTINF:-1 tvg-id="ACC Digital Network" tvg-name="ACC Digital Network" tvg-logo="https://i.imgur.com/V6Kaqha.png" group-title="体育",ACC Digital Network
+http://caonima.898757.xyz/l/sSGMrNE3VZsXWNQRBmJ1Mg4TwGmS-Sl18iY6r7Sqss6Egs5AF-EQQ34YeWsPvMor/play
+#EXTINF:-1 tvg-id="ACC Network" tvg-name="ACC Network" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/acc-network-us.png?raw=true" group-title="体育",ACC Network
+http://caonima.898757.xyz/l/wakiGOsHq5rb9LA1vashJn8V0lXwJgQuQAejBwlA-CF7qmMS62SMJ5_lvAWl78Rb/play
+#EXTINF:-1 tvg-id="Africa 24 Sport" tvg-name="Africa 24 Sport" tvg-logo="https://i0.wp.com/africa24tv.com/wp-content/uploads/2023/12/LOGO-AFRICASPORT-4-HD-sans-fond.png?fit=512%2C107&ssl=1" group-title="体育",Africa 24 Sport
+http://caonima.898757.xyz/l/pijPAAwCCCOPk_fJjZec65L_gBbzhblVw98ag6mf4Hv4m6Ie7oExwRRqhBl4eWXv/play
+#EXTINF:-1 tvg-id="Arena" tvg-name="Arena" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/68b3dbdc7d39e_Vd9U.png" group-title="体育",Arena
+http://192.129.226.68:19890/trams/2651/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="Arena 2" tvg-name="Arena 2" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/68b3dbe7b03f2_4JBX.png" group-title="体育",Arena 2
+http://192.129.226.68:19890/trams/2710/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="Arena Bola 1" tvg-name="Arena Bola 1" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/68b3dc0869b0a_z66A.png" group-title="体育",Arena Bola 1
+http://192.129.226.68:19890/trams/2691/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="Arena Bola 2" tvg-name="Arena Bola 2" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/68b3dc1dca270_C70Y.png" group-title="体育",Arena Bola 2
+http://192.129.226.68:19890/trams/2781/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="Astrahan.Ru Sport" tvg-name="Astrahan.Ru Sport" tvg-logo="https://i.imgur.com/BKaEtqL.png" group-title="体育",Astrahan.Ru Sport
+http://caonima.898757.xyz/l/_Y7Pw2pOEnxSCqMPzuPT45nAw2SX4stC4Kdj-7kilrFKgcBH-7cKubqwtZooG0Ec/play
+#EXTINF:-1 tvg-id="Astro Badminton 2" tvg-name="Astro Badminton 2" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/6873537eda97e_44L1.webp" group-title="体育",Astro Badminton 2
+http://192.129.226.68:19890/trams/2833/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="Astro Beinsports 3" tvg-name="Astro Beinsports 3" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/66d49ca8b4d0f_h999.jpeg" group-title="体育",Astro Beinsports 3
+http://caonima.898757.xyz/l/NRj2Ra7wqRAdmg7VdaVQjAg79-0pebFCmyPNYOGcAB1_0zUzu2nf7Fhdfj0YVyKz/index.m3u8
+#EXTINF:-1 tvg-id="Astro Football" tvg-name="Astro Football" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/687352f02420a_U9RC.png" group-title="体育",Astro Football
+http://caonima.898757.xyz/l/_IW3JAl2xeT1rlkV4HTjVvNlgS3g5AxwAzfD2GdBW7EIlHJf-gQs0-8qE4bNqyQC/index.m3u8
+#EXTINF:-1 tvg-id="Astro Grandstand" tvg-name="Astro Grandstand" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/6873520deb744_WA4y.png" group-title="体育",Astro Grandstand
+http://caonima.898757.xyz/l/XNEdPI6MCF3o3OGIM6UEkFmKUlssx5_2NNVYf42MNcVNRnAIgtELoLwP1txVrYoz/index.m3u8
+#EXTINF:-1 tvg-id="Astro PL 1" tvg-name="Astro PL 1" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/68b3db81b45be_Hh0H.png" group-title="体育",Astro PL 1
+http://caonima.898757.xyz/l/Bm9h34UKBRtMlowcBUtAIoBb-O9HQHlf0jIqi35oMm0tbNbTx2d_5H8lnfmXxhks/index.m3u8
+#EXTINF:-1 tvg-id="Astro W-Sports" tvg-name="Astro W-Sports" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/6717d4ed62014_CLKW.jpeg" group-title="体育",Astro W-Sports
+http://caonima.898757.xyz/l/M1EvDSKcucfZNwGz3mVS1fkEodpncPbxT-0YYRhdofbU30xaj76Otp6FTC8DvIpI/index.m3u8
+#EXTINF:-1 tvg-id="ATG Live" tvg-name="ATG Live" tvg-logo="https://i.imgur.com/bPWFXkL.png" group-title="体育",ATG Live
+http://caonima.898757.xyz/l/oRZCBDIjyZ19Ffxs_gImcd5sRTnth450B7OMf9a7CTOr3qOwffEDgV9wJUHX1n0R/play
+#EXTINF:-1 tvg-id="Bahrain Sports 1" tvg-name="Bahrain Sports 1" tvg-logo="https://i.imgur.com/fBpLsbC.png" group-title="体育",Bahrain Sports 1
+http://caonima.898757.xyz/l/GnQH0wkLiETg-E8whD42KAzCIP3BLgXu1oAV0V-IEu0TB23DjHzRFpuwaM4ijPOc/play
+#EXTINF:-1 tvg-id="Bahrain Sports 2" tvg-name="Bahrain Sports 2" tvg-logo="https://i.imgur.com/ZkuZmIo.png" group-title="体育",Bahrain Sports 2
+http://caonima.898757.xyz/l/eql7-bA1wmDdMPTmpLERDrvVqj30sEezg1Dm6NJU1iowE1nmspp6HaFR69pin03U/play
+#EXTINF:-1 tvg-id="Billiard TV" tvg-name="Billiard TV" tvg-logo="https://i.imgur.com/BZijfKh.png" group-title="体育",Billiard TV
+http://caonima.898757.xyz/l/Bxfj-sWKRf9oiyf2DnbyPCuUdkM5vWqwDb5uwpzobjx6f6zNfroRhogOMfxa9q-0/play
+#EXTINF:-1 tvg-id="Bowling TV" tvg-name="Bowling TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/573ed04e-775e-41c9-a367-81b9597eff00/Channel_Logo_Color_Evann_D___AdamoRDX_WHT_LETTERS.png" group-title="体育",Bowling TV
+http://caonima.898757.xyz/l/6OyXMAj8HDWuAWyDksCLLc81gQmzzGFTr7TAiNlSP7BHOzgYgGQqi1sNGEWSy9BP/play
+#EXTINF:-1 tvg-id="CCTV-Billiards" tvg-name="CCTV-Billiards" tvg-logo="https://i.imgur.com/WK3keM9.png" group-title="体育",CCTV-Billiards
+http://caonima.898757.xyz/l/juznKeDnReTTL2t3yKPnotkuPT3ZgOdrz6gxz4aG1KGUz75UNLVoVscqACnPb_NT/play
+#EXTINF:-1 tvg-id="CCTV-Golf & Tennis" tvg-name="CCTV-Golf & Tennis" tvg-logo="https://i.imgur.com/iqJJTmH.png" group-title="体育",CCTV-Golf & Tennis
+http://caonima.898757.xyz/l/cq7A9pvfsbTl-ebagedoIcngoekuFTU0qB0yHPqJKioFN979EzxIm1bV90T4Q7qB/play
+#EXTINF:-1 tvg-id="CCTV-Storm Football" tvg-name="CCTV-Storm Football" tvg-logo="https://i.imgur.com/Fy6HkX0.png" group-title="体育",CCTV-Storm Football
+http://caonima.898757.xyz/l/QGspqR10ejQPgnt7bdntqkB2kiTNJVj6guTQKJR1eMoYO-Drb_IhBbWbo-Jm6Bkm/play
+#EXTINF:-1 tvg-id="Colimdo TV" tvg-name="Colimdo TV" tvg-logo="https://i.imgur.com/ZeUgLCa.png" group-title="体育",Colimdo TV
+http://caonima.898757.xyz/l/D2GK80-ysSLrTm6c3VMqZZfW7J6k1-KWrSZm1feGs2mfbCswRdQN6HveYbR3mA1S/play
+#EXTINF:-1 tvg-id="Cricket Gold" tvg-name="Cricket Gold" tvg-logo="https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2025/07/25/836eddae-4329-4542-ad17-dcd37e9d951a/Cricket-Gold-1920x1080_noBG.png" group-title="体育",Cricket Gold
+http://caonima.898757.xyz/l/S_vVyD39ENuMf1MwgBbfs4FcpXop4hZTNidcuXg12qW_AMx2vxGdyon3zcme-NlF/play
+#EXTINF:-1 tvg-id="CRTV (Chile)" tvg-name="CRTV (Chile)" tvg-logo="https://i2.paste.pics/bf68b159547597c39574aec9dd7c626a.png" group-title="体育",CRTV (Chile)
+http://caonima.898757.xyz/l/Q677lGjvcdupDKdcOcAaP8T_fJtwSILERAWQrFgM4FJo59oNM0dg6t--q3kH3L8G/play
+#EXTINF:-1 tvg-id="CT Sport" tvg-name="CT Sport" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/%C4%8CT_sport_logo.png/960px-%C4%8CT_sport_logo.png" group-title="体育",CT Sport
+http://caonima.898757.xyz/l/y5q_eqOqlELPGcTOBHxNC0duN8m8HSMZz46DBHLLolmG0gGlXky5rzZqNYVt8EUn/play
+#EXTINF:-1 tvg-id="DAZN 1" tvg-name="DAZN 1" tvg-logo="https://live.fanmingming.cn/tv/DAZN 1.png" group-title="体育",DAZN 1
+http://50.7.38.210:8072/golfchannel_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="DAZN 2" tvg-name="DAZN 2" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/68937a5570df2_vtEZ.png" group-title="体育",DAZN 2
+http://caonima.898757.xyz/l/WDx_oQJ7uj8vxK7BhSol_RmKGchWnX1BhFmfN6F00N5MblY6-GHbHvCmv3WWAekK/index.m3u8
+#EXTINF:-1 tvg-id="DAZN Heldinnen x Pluto TV" tvg-name="DAZN Heldinnen x Pluto TV" tvg-logo="https://images.pluto.tv/channels/64afe50c5dc16600087f3227/colorLogoPNG.png" group-title="体育",DAZN Heldinnen x Pluto TV
+https://tv123.cc.cd/live.php?ch=1174&sid=2bbdfd2e3db4222618a578629ce2b079&exp=1798651245&sig=10f0ddc9edf926919d6045f19c93991e49c9c1cd2c364f20fda8bc038bc4e9ce
+#EXTINF:-1 tvg-id="DD Sports" tvg-name="DD Sports" tvg-logo="https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540" group-title="体育",DD Sports
+http://caonima.898757.xyz/l/81NYZLe6guJZ5xGj71ww8E8U0ZMOmY6sGH67jUaU2TGx4vGGk1F1blpRp8eEmUNX/play
+#EXTINF:-1 tvg-id="DraftKings Network" tvg-name="DraftKings Network" tvg-logo="https://i.imgur.com/SFYhgrt.png" group-title="体育",DraftKings Network
+http://caonima.898757.xyz/l/ojrHssfJiiCZyMJQALrg2So6EoMV3pLp5nE2anKExtSSNJ1xZkLi6cOUctTILBX-/play
+#EXTINF:-1 tvg-id="ELTA体育1" tvg-name="ELTA体育1" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/6a60e91132c0a_CJ18.png" group-title="体育",ELTA体育1
+https://tv123.cc.cd/live.php?ch=2562&sid=2bbdfd2e3db4222618a578629ce2b079&exp=1798651245&sig=631a1e7fbdb950545c5e13f4a94099c8bdf80af1546d38c5dc63d63e431dc889
+#EXTINF:-1 tvg-id="ELTA体育2" tvg-name="ELTA体育2" tvg-logo="https://live.fanmingming.cn/tv/ELTA体育2.png" group-title="体育",ELTA体育2
+http://50.7.38.210:8072/eltasport2_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="ELTA体育3" tvg-name="ELTA体育3" tvg-logo="https://live.fanmingming.cn/tv/ELTA体育3.png" group-title="体育",ELTA体育3
+http://50.7.38.210:8072/eltasport3_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="ELTA体育4" tvg-name="ELTA体育4" tvg-logo="https://live.fanmingming.cn/tv/ELTA体育4.png" group-title="体育",ELTA体育4
+http://50.7.38.210:8072/natgeowild_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="ESPN (United States)" tvg-name="ESPN (United States)" tvg-logo="https://imgx.fubo.tv/station_logos/espn-hd_c.png" group-title="体育",ESPN (United States)
+http://caonima.898757.xyz/l/rzy_rfUax1B65VpsY_dIHAi9_v81Rx3KdMgzWiYDszabpohEnqJSroAUGQx9ABkq/play
+#EXTINF:-1 tvg-id="ESPN 2 (United States)" tvg-name="ESPN 2 (United States)" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="体育",ESPN 2 (United States)
+http://caonima.898757.xyz/l/NABBKVEPq6ZbD9tfRYmF562intdGFXgQrdzP5XbRGaa9F8a0ougcw5fnWdN6FsfA/play
+#EXTINF:-1 tvg-id="ESPN 6 Latin America" tvg-name="ESPN 6 Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="体育",ESPN 6 Latin America
+https://tv123.cc.cd/live.php?ch=1208&sid=2bbdfd2e3db4222618a578629ce2b079&exp=1798651245&sig=b8e7feedeaa50f41aac51977bf2af2b6bae2adbc16b516b01f709e6609aee856
+#EXTINF:-1 tvg-id="ESPN Latin America Colombia" tvg-name="ESPN Latin America Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="体育",ESPN Latin America Colombia
+https://tv123.cc.cd/live.php?ch=1219&sid=2bbdfd2e3db4222618a578629ce2b079&exp=1798651245&sig=b3795c48785b680ac994e7cdbcfcd81af4d96514106bbdca7ef39934473cf1d5
+#EXTINF:-1 tvg-id="ESPN8: The Ocho" tvg-name="ESPN8: The Ocho" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/espn_8_the_ocho_bw.png" group-title="体育",ESPN8: The Ocho
+http://caonima.898757.xyz/l/0SMK5o0egtB8ivv1Bqf9VqGHOp9Idp-W4bb7nGc8cyDdEahOHYVV-UnPnfxpebjM/play
+#EXTINF:-1 tvg-id="ESPNU" tvg-name="ESPNU" tvg-logo="https://i.imgur.com/HiBrysh.png" group-title="体育",ESPNU
+http://caonima.898757.xyz/l/COkRYvAlu-26PrWkExI_8gLWI0kqZiXgtTudOvM1oy55E9_qqm7v8HhBfFDMauzn/play
+#EXTINF:-1 tvg-id="Esport3 Originals" tvg-name="Esport3 Originals" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Esport3.svg/960px-Esport3.svg.png" group-title="体育",Esport3 Originals
+https://tv123.cc.cd/live.php?ch=1225&sid=2bbdfd2e3db4222618a578629ce2b079&exp=1798651245&sig=ff9db559ce78441b32629d48f23ce3a8ef44fda3692ec70d5f5e21d579a059c4
+#EXTINF:-1 tvg-id="Eurosport 1 Hungary" tvg-name="Eurosport 1 Hungary" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="体育",Eurosport 1 Hungary
+http://caonima.898757.xyz/l/hYkbMcRBgGIeH3DTQecOWQA4wiZo7DZA7kPOTMPh7QdoQGiXaPW7MbN6KInKKKEY/play
+#EXTINF:-1 tvg-id="EUROSPORT 2" tvg-name="EUROSPORT 2" tvg-logo="" group-title="体育",EUROSPORT 2
+http://caonima.898757.xyz/l/xvyHjGoPirhrT5cHGniu9mabIE-0V4Pu1Z-w1vTvdiJf-PJK2S3DGLRoW4SdcN3Y/index.m3u8
+#EXTINF:-1 tvg-id="Eurosport 2 Hungary" tvg-name="Eurosport 2 Hungary" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="体育",Eurosport 2 Hungary
+http://caonima.898757.xyz/l/VQa_7dYZ6nAtwvNoLozXBGMtq120RggStv1yWeFkRHkcG6EtwXPeR_OO7QAxPIY1/play
+#EXTINF:-1 tvg-id="Eurosport 4K Czechia" tvg-name="Eurosport 4K Czechia" tvg-logo="https://i.imgur.com/0o3zjC7.png" group-title="体育",Eurosport 4K Czechia
+http://caonima.898757.xyz/l/dUSZ9UskAdDJb0inweh-4T2ovLg8yDQEPITNbLLElBC0i9ztxeZuYV18PjsQdU_Z/play
+#EXTINF:-1 tvg-id="F1 TV" tvg-name="F1 TV" tvg-logo="https://i.imgur.com/cjXzWsI.png" group-title="体育",F1 TV
+http://caonima.898757.xyz/l/cZ2PCrcS4KU3eSYsRSdR8oR5Gi4hCqlGvT4KwlZ1bcZZBv9DwLK35NTLFrAKgT43/play
+#EXTINF:-1 tvg-id="Fast&FunBox" tvg-name="Fast&FunBox" tvg-logo="https://i.imgur.com/a9ZtP17.png" group-title="体育",Fast&FunBox
+http://caonima.898757.xyz/l/Xwl8U3o7tQK_DT7byiPV0Xtci0rQdXFSf53BpPlXbtaaBIpfE6Ski7GLtK0_JfrD/play
+#EXTINF:-1 tvg-id="FIFA+ French" tvg-name="FIFA+ French" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="体育",FIFA+ French
+http://caonima.898757.xyz/l/nCB7Ajj2Zxvn9vansR0Mw72mlQou3Wz7F2Pyn5dwKwFZ13sGonIeu6w7UkqCBFx_/play
+#EXTINF:-1 tvg-id="FIFA+ German" tvg-name="FIFA+ German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="体育",FIFA+ German
+http://caonima.898757.xyz/l/FG3aP1eOigcyLlkYuz2j8u9rVYDoO0o1ONF0vLZyU5JvCIYzqWoM48QlObmQYTcL/play
+#EXTINF:-1 tvg-id="FIFA+ Hispanic America" tvg-name="FIFA+ Hispanic America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="体育",FIFA+ Hispanic America
+http://caonima.898757.xyz/l/l89QguOqA7xnRirVKTwIjvp0lZiKT5umTHyAdp7FoX05owanIPeeKvjdYNGOnM6j/play
+#EXTINF:-1 tvg-id="FIFA+ Italy" tvg-name="FIFA+ Italy" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="体育",FIFA+ Italy
+http://caonima.898757.xyz/l/bMkVDYZx2KYj9YJzKV5JVdD8vtUTGbpnZWP6fjxUZqlcVXUC3AIjhVt8HIU1oF4O/play
+#EXTINF:-1 tvg-id="FIFA+ Portuguese" tvg-name="FIFA+ Portuguese" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="体育",FIFA+ Portuguese
+http://caonima.898757.xyz/l/1S18iWXdR4hc99vgdF1PCYNk1KCflFImRF08tCmKt3Jf_AnBIpizsUHCAvbWGuGV/play
+#EXTINF:-1 tvg-id="FIFA+ Women" tvg-name="FIFA+ Women" tvg-logo="https://i.imgur.com/xy9ZxVO.png" group-title="体育",FIFA+ Women
+http://caonima.898757.xyz/l/gxQdPDx91RWmAfKKLbBeSJ4urgawqXjCyZEbO9H_Q42wbcj9NlSYkWNAHQc70I2x/play
+#EXTINF:-1 tvg-id="FightBox" tvg-name="FightBox" tvg-logo="https://i.imgur.com/mRsnztA.png" group-title="体育",FightBox
+http://caonima.898757.xyz/l/34veXZZpU8txKeF30lFDilZCKT2L_7aAlPWIYgV9Ap6b_qewgxy4pjuMdquiFKhr/play
+#EXTINF:-1 tvg-id="FITE 24/7" tvg-name="FITE 24/7" tvg-logo="https://i.imgur.com/ESV6qgH.png" group-title="体育",FITE 24/7
+http://caonima.898757.xyz/l/BKdUtODIOIieafxzPoJshEW5wX4k_bzwGabU97WQ9TrK8E9bnMqL0zUg6ymWmiOX/play
+#EXTINF:-1 tvg-id="FloHockey" tvg-name="FloHockey" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/flohockey-white.png" group-title="体育",FloHockey
+http://caonima.898757.xyz/l/YUE_swBi_ri10voodSc72rfuatf64jtq0YGf91DBzthmsTySo6pQrrZist0zUEeE/play
+#EXTINF:-1 tvg-id="Fubo Sports Network" tvg-name="Fubo Sports Network" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/fubo-sports-network-us.png?raw=true" group-title="体育",Fubo Sports Network
+http://caonima.898757.xyz/l/7HzMzs7NXKea1WMVRE7sJAEntg8X3WdzE4RrQ-wJU5yOwr1BKSBacQm5ftu84i7y/play
+#EXTINF:-1 tvg-id="FUEL TV US" tvg-name="FUEL TV US" tvg-logo="https://i.imgur.com/I8mviBy.png" group-title="体育",FUEL TV US
+http://caonima.898757.xyz/l/JT6csIGM4vq2MrkE6miE1ZYDFGZdFtiOxpe45DreTCdodx0pQuJ5oV385H3NGm5R/play
+#EXTINF:-1 tvg-id="getwin sport运动台" tvg-name="getwin sport运动台" tvg-logo="" group-title="体育",getwin sport运动台
+http://caonima.898757.xyz/l/jFqyxGMknDWRDoCObnS81k8wDh2lTv_kJ5Cf-TfUfLuTp5kzbHX6_fWU6CoW__Fi/index.m3u8
+#EXTINF:-1 tvg-id="Horse TV" tvg-name="Horse TV" tvg-logo="https://i.imgur.com/nK4UUX4.png" group-title="体育",Horse TV
+http://caonima.898757.xyz/l/c_4vX5qpo-i99R-ofDzHz3yNB9tZYSlzMnHGOjTe0AP4X_sOlAVuxlepNX6rE8Pn/play
+#EXTINF:-1 tvg-id="HTSpor TV" tvg-name="HTSpor TV" tvg-logo="https://www.htspor.com/images/manifest/social-share-logo.png" group-title="体育",HTSpor TV
+http://caonima.898757.xyz/l/o-rRxP6F2rnb6YUaId5yWZ7RVfpmb5ieBPgWKByStKP9W-zuVEfZUNxHM3TW6jKp/play
+#EXTINF:-1 tvg-id="Inter TV (Italy)" tvg-name="Inter TV (Italy)" tvg-logo="https://i.imgur.com/FUTqh2L.png" group-title="体育",Inter TV (Italy)
+http://caonima.898757.xyz/l/4ElmHKY_c3oQKjg1yB2Xc9q5Li0gTZluVSRIL7k-W5GfKjMfWduxGk5VWflZcKpi/play
+#EXTINF:-1 tvg-id="InTrouble" tvg-name="InTrouble" tvg-logo="https://i.imgur.com/a40chFI.png" group-title="体育",InTrouble
+http://caonima.898757.xyz/l/Shlpim573QIT3kiMfl-8fUiYmRAX76LvsZVY4TOi9St4l0HS4uRNMn9d1Iy6mtu_/play
+#EXTINF:-1 tvg-id="ITV Deportes" tvg-name="ITV Deportes" tvg-logo="https://iili.io/J1kV1Bn.png" group-title="体育",ITV Deportes
+http://caonima.898757.xyz/l/cVdJGgdI9Rd5nVFPK9RNBXJPpQCeWE2gKaPDuhJ5pRY4BPbsabs1i_kV8G_BjYw-/play
+#EXTINF:-1 tvg-id="Jordan Sport" tvg-name="Jordan Sport" tvg-logo="https://i.imgur.com/2EmrZPQ.png" group-title="体育",Jordan Sport
+http://caonima.898757.xyz/l/rjugcVRVaQzoqnXjzuGo92B5r91DRhPKUI1HHNvw88VcDyXMBC-ZeJkKWu8dCwAK/play
+#EXTINF:-1 tvg-id="Kabaddi 24x7" tvg-name="Kabaddi 24x7" tvg-logo="https://papaji.freetvindia.com/media/kabaddi_24x7.png" group-title="体育",Kabaddi 24x7
+http://caonima.898757.xyz/l/T5cTJ2wOoi0CqJWTU6-zeUpSMAlJPYpl3XDf6p93iVblR6JJxH-DK2C5eByPXJHf/play
+#EXTINF:-1 tvg-id="L'Equipe" tvg-name="L'Equipe" tvg-logo="https://i.imgur.com/t35zhM9.png" group-title="体育",L'Equipe
+http://caonima.898757.xyz/l/rvXEJaHh-yZYZOW9Ru0TYZWTnjbAfq5qhiww94UVMqvuSE2r-FxdcOqTX0nIDzAY/play
+#EXTINF:-1 tvg-id="L1 Max" tvg-name="L1 Max" tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="体育",L1 Max
+http://caonima.898757.xyz/l/vdycIupdDH3HXH95jE8Px9vDvogfqngF-WpgTqDWFPO8hdxOwlitgxqHLriGJMcl/play
+#EXTINF:-1 tvg-id="Lacrosse TV" tvg-name="Lacrosse TV" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m_xSJFydxZ9QBU-85OuchjmzS0Bo0_Tukmk7to8hBfyl8=s512-c-k-c0x00ffffff-no-rj" group-title="体育",Lacrosse TV
+http://caonima.898757.xyz/l/qHUIoRr6C5ilsCq-Cun26F8C-zOGcq5vsK2J1a1c9LM_PBT4OF5lZF8bJTx5bTeI/play
+#EXTINF:-1 tvg-id="Lazio Style Channel" tvg-name="Lazio Style Channel" tvg-logo="https://i.imgur.com/vDB8HFq.png" group-title="体育",Lazio Style Channel
+http://caonima.898757.xyz/l/jp_KSY9x4u3v-CojC_gs3iXiHIKCWXVcp085d7PumvsXxRYGggOCq1II371G56zb/play
+#EXTINF:-1 tvg-id="M Sports" tvg-name="M Sports" tvg-logo="https://msports.pk/wp-content/uploads/2026/02/m-sports-300.png" group-title="体育",M Sports
+http://caonima.898757.xyz/l/x3LqUuDkP8d_wBT4I6RFYsfMqVjsLnC4OlKCv-zMVVUcXtV6k_tHrUzl_9zQGpjo/play
+#EXTINF:-1 tvg-id="M4 Sport" tvg-name="M4 Sport" tvg-logo="https://i.imgur.com/TQ4uJZk.png" group-title="体育",M4 Sport
+http://caonima.898757.xyz/l/7aUtuCfwbmlGNpBgvYgnvj8LE4ltfMSaUZJ_bc66TPTHeFW5As4L4j_9UKfdUiYV/play
+#EXTINF:-1 tvg-id="MadeinBO TV" tvg-name="MadeinBO TV" tvg-logo="https://i.imgur.com/47X44DD.png" group-title="体育",MadeinBO TV
+http://caonima.898757.xyz/l/eioyaJZQ6qnyqmI72qPj7yPhusuMVq5yiY8f688asnYqEkkjsKi4mWo0j3vhaOmb/play
+#EXTINF:-1 tvg-id="Milan TV" tvg-name="Milan TV" tvg-logo="https://i.imgur.com/gAMQfUw.png" group-title="体育",Milan TV
+http://caonima.898757.xyz/l/a3rM2dIjdG0D4GRC2HjQHtyvEq1aRuCtkVm3l5u0HER5Pfy1QVPfL_Z82eg6E99K/play
+#EXTINF:-1 tvg-id="MMA-TV.com" tvg-name="MMA-TV.com" tvg-logo="https://i.imgur.com/QhdxNsB.png" group-title="体育",MMA-TV.com
+http://caonima.898757.xyz/l/G3ftfPELbDMjZQR-8gAMFKyyTqG5X8OM5b9i468XgqJFoNMjNW9vTAWAP4H183M7/play
+#EXTINF:-1 tvg-id="MNB Sport" tvg-name="MNB Sport" tvg-logo="https://i.imgur.com/z854PC3.png" group-title="体育",MNB Sport
+http://caonima.898757.xyz/l/yKYzWPGCZ5rkZgA8U-SeRz5ox6a-hS6a1A08sZqYjjNSQtExF7g7jbL2Vpms8bIm/play
+#EXTINF:-1 tvg-id="Monterrico TV" tvg-name="Monterrico TV" tvg-logo="https://i.imgur.com/SuVO9T7.png" group-title="体育",Monterrico TV
+http://caonima.898757.xyz/l/WAYX-eX-uxGJvnOU8gCurPtr90lRdhIWLg4D9lEV9xSrnasAJZfrEY_FKI-6ywHr/play
+#EXTINF:-1 tvg-id="MotoGP Channel" tvg-name="MotoGP Channel" tvg-logo="https://logos-world.net/wp-content/uploads/2025/07/MotoGP-Symbol.png" group-title="体育",MotoGP Channel
+http://caonima.898757.xyz/l/FV_NpelRls483XjlBqZez_eFn3E0WE7H1573IurzA8MnQ8mAiOdD7URy0rz0L11n/play
+#EXTINF:-1 tvg-id="MRTV Sports" tvg-name="MRTV Sports" tvg-logo="https://i.imgur.com/cFTR4kC.png" group-title="体育",MRTV Sports
+http://caonima.898757.xyz/l/mC3nqb-hnXdWpJaFoJpPisugpWJpJ6WL5GdjmggfhPP2Xo3DMdJPF8mMtMuJFKY-/play
+#EXTINF:-1 tvg-id="NASCAR Channel" tvg-name="NASCAR Channel" tvg-logo="https://logodownload.org/wp-content/uploads/2021/06/nascar-logo-1.png" group-title="体育",NASCAR Channel
+http://caonima.898757.xyz/l/0LZFK_ia7rV9fPdem_DhK6WJhbyy8GbI9_Dv9L6v57RnIpLmnLx-kFRhQzfx9Rd8/play
+#EXTINF:-1 tvg-id="Nautical Channel" tvg-name="Nautical Channel" tvg-logo="https://i.imgur.com/2ByDyzL.png" group-title="体育",Nautical Channel
+http://caonima.898757.xyz/l/PAPIO8CzBOPZ7iLN0LBxjc8cOAf7QNAiFcwKjZlabEpkVA8AqOfYJzKBC80FAHSp/play
+#EXTINF:-1 tvg-id="NBA TV" tvg-name="NBA TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png" group-title="体育",NBA TV
+http://caonima.898757.xyz/l/ZSUl1bh-UBhGlvf-fa41UtKvpxYdcrrI5Q0NKus9eWofYEgsSVBoYkjqLRnS7Yr7/play
+#EXTINF:-1 tvg-id="NBC Sports NOW" tvg-name="NBC Sports NOW" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s114140_dark_360w_270h.png" group-title="体育",NBC Sports NOW
+http://caonima.898757.xyz/l/gPPZ8dDN4c4qSSXfuDThyRUw1ND2XjYm_bHq_Jnvl4ctK-iqnKYm9xDCbC0I90Vx/play
+#EXTINF:-1 tvg-id="NHL Network" tvg-name="NHL Network" tvg-logo="https://i.imgur.com/UNZ8bef.png" group-title="体育",NHL Network
+http://caonima.898757.xyz/l/sb3EDbIulQZD-yyG4VT7MChxFa05PBipsKXaWzJraCEwWr6RoDVkrX8snwAC4VSe/play
+#EXTINF:-1 tvg-id="NHRA TV" tvg-name="NHRA TV" tvg-logo="https://i.imgur.com/jZgcm4k.png" group-title="体育",NHRA TV
+http://caonima.898757.xyz/l/jxSRB1SJaD-IyV3a1v8uf8IHOSndMGPygpDQpCZHanRS5B3Oge9MeGIGQ5BkgJNW/play
+#EXTINF:-1 tvg-id="Oman Sports TV" tvg-name="Oman Sports TV" tvg-logo="https://i.imgur.com/1omi7p8.png" group-title="体育",Oman Sports TV
+http://caonima.898757.xyz/l/-HJcvdCB1Zjw9cMVoRTRzdmln0XqnuIr8G4Qaf6aeITL38eEJjHLhyVxSwg4-4_N/play
+#EXTINF:-1 tvg-id="Ovacion TV" tvg-name="Ovacion TV" tvg-logo="https://i.imgur.com/7Xndgxk.png" group-title="体育",Ovacion TV
+http://caonima.898757.xyz/l/PM2vc1ieFGGooE2cCvpCW_89LdLgRKNiZj5leuo3MzLbn9cfd_SG7rMU6P3m6Piy/play
+#EXTINF:-1 tvg-id="Pac-12 Insider" tvg-name="Pac-12 Insider" tvg-logo="https://i.imgur.com/736QREy.png" group-title="体育",Pac-12 Insider
+http://caonima.898757.xyz/l/ZCj9TC-P97rW651JdFHKP__KoaFF_u1OsmD3Dd3EXR7vcElQJ1eJWIfNkl6urmz6/play
+#EXTINF:-1 tvg-id="Persiana Fight" tvg-name="Persiana Fight" tvg-logo="" group-title="体育",Persiana Fight
+http://caonima.898757.xyz/l/fSmOQrqQyR_bIswBbq1kq3SVm-MYUlKv6YDwXSz40ajRkI7L0nU1QE5LoBkpNmoA/play
+#EXTINF:-1 tvg-id="PGA Tour" tvg-name="PGA Tour" tvg-logo="https://i.imgur.com/J0TY9dG.png" group-title="体育",PGA Tour
+http://caonima.898757.xyz/l/nDmXt8keQMja6mMIgtzlzTlyW5adkzWPK1lXL5l6yxzreZ4AcGIKGnzrujUX0Bdo/play
+#EXTINF:-1 tvg-id="Racer Select" tvg-name="Racer Select" tvg-logo="https://i.imgur.com/CurtYvn.png" group-title="体育",Racer Select
+http://caonima.898757.xyz/l/aJFQGbE8Ht2l2Djs9NIaQZn9_t8ZyO5Y_VoMYoYpxdo-e-3W3zGL4zSM8vA3RSdf/play
+#EXTINF:-1 tvg-id="Rally TV" tvg-name="Rally TV" tvg-logo="https://i.postimg.cc/WtLq2C7c/logo-Rally-Tv1.png" group-title="体育",Rally TV
+http://caonima.898757.xyz/l/0dNAeVhB8JKv5icncYDctFWCKlCDJyQ7IkTcgW5L7-Fo3aA1W1WV3qejraRIz740/play
+#EXTINF:-1 tvg-id="Red Bull TV" tvg-name="Red Bull TV" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/red-bull-tv-int.png?raw=true" group-title="体育",Red Bull TV
+http://caonima.898757.xyz/l/WOWrrX9d8mwxYY8qMisclxF41u4C65Qv_aO8OdpisXrL8W5Va-EtT7RLiIxCjDSW/play
+#EXTINF:-1 tvg-id="Red Bull TV AU" tvg-name="Red Bull TV AU" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="体育",Red Bull TV AU
+http://caonima.898757.xyz/l/_oGhIe8dtCrzENfceR0VTYLYAo6yQ8A9NEkxB-LXAWBQiulcZlRguUWGd6rPzwpw/play
+#EXTINF:-1 tvg-id="Red Bull TV BR" tvg-name="Red Bull TV BR" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="体育",Red Bull TV BR
+http://caonima.898757.xyz/l/C8uKC35SNRvTBu68gPwRZPDMRYHmmy1_DN4_hvZscQVwcOaCpXt5fr6Z6CV1NImm/play
+#EXTINF:-1 tvg-id="Red Bull TV ES" tvg-name="Red Bull TV ES" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="体育",Red Bull TV ES
+http://caonima.898757.xyz/l/lbVRHv83PZ_6MivibNHARr6TfSJFaT-8F6VTPGzaQpEu83Zo7tKWZL_PfGUaRoI9/play
+#EXTINF:-1 tvg-id="Red Bull TV UK" tvg-name="Red Bull TV UK" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="体育",Red Bull TV UK
+http://caonima.898757.xyz/l/JcAUXciddWR3ugMtLm1kcnJOUK8woWIJe2ScHLXwakOjwZRR3HfakjNFcBlmb5Qv/play
+#EXTINF:-1 tvg-id="Red Bull TV US" tvg-name="Red Bull TV US" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="体育",Red Bull TV US
+http://caonima.898757.xyz/l/B4Jsjk2mGsRcpmIZpO3yMO6_oaLoSAPGoNOYjYRlWOhb_fXc8Dk7jDB2QfX93dQX/play
+#EXTINF:-1 tvg-id="REV'N Action" tvg-name="REV'N Action" tvg-logo="https://i.imgur.com/xsm8mMd.png" group-title="体育",REV'N Action
+http://caonima.898757.xyz/l/WnZwBLh-VID2Ni07AyBNcZn9DpWcB7yCnql8gUnpmdsqWNijrs80kK8OQNYl0DFS/play
+#EXTINF:-1 tvg-id="RTM Sports" tvg-name="RTM Sports" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/5ca85501a4694_01x0.jpg" group-title="体育",RTM Sports
+http://192.129.226.68:19890/trams/1745/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="Slopes TV" tvg-name="Slopes TV" tvg-logo="https://i.imgur.com/8bzAfgK.png" group-title="体育",Slopes TV
+http://caonima.898757.xyz/l/58fafBAs_-JbWTTN_y1Z7Gbo1r6vD-pP9x8sHniZWd6aaS8lTnjJLd5mQqy7AZJB/play
+#EXTINF:-1 tvg-id="Spiler 1" tvg-name="Spiler 1" tvg-logo="https://i.imgur.com/pbk8c4x.png" group-title="体育",Spiler 1
+http://caonima.898757.xyz/l/9U4xHIIN_kWDgasfZJ0EwR7pdXDFBi49WYDYNHukrO7ib-RtbWhe4UtE8w4siTlD/play
+#EXTINF:-1 tvg-id="Spiler 2" tvg-name="Spiler 2" tvg-logo="https://i.imgur.com/1e0VsVH.png" group-title="体育",Spiler 2
+http://caonima.898757.xyz/l/BGl4T7NT9wM7uOaj9IMz9MPhCmB7WSU2o9y4uvrglq84N8N09wCzkLjYKukGD95w/play
+#EXTINF:-1 tvg-id="Sport (Slovakia)" tvg-name="Sport (Slovakia)" tvg-logo="https://i.imgur.com/oAtcxNZ.png" group-title="体育",Sport (Slovakia)
+http://caonima.898757.xyz/l/5gnY0AjyMbeUVYKAfZ-1bcr8t_j-PoqxC7JEs733m1aH3yklE8gIysxbkWYin7I2/index.m3u8
+#EXTINF:-1 tvg-id="Sport 1 (Hungary)" tvg-name="Sport 1 (Hungary)" tvg-logo="https://i.imgur.com/X5X3tKC.png" group-title="体育",Sport 1 (Hungary)
+http://caonima.898757.xyz/l/_5TJZZZzvCU4aLxktIoTZEROFWq0hwl47SPbzT_p8i_b2HgZ8D57W1iDljVKx_At/play
+#EXTINF:-1 tvg-id="Sport 2 (Hungary)" tvg-name="Sport 2 (Hungary)" tvg-logo="https://i.imgur.com/UxflVoU.png" group-title="体育",Sport 2 (Hungary)
+http://caonima.898757.xyz/l/u2UJAionCSl_Xw1tGypn-l4KKEXzmvbi9l84t6v9OLVl0k85X40HchcSwWPj6uhA/play
+#EXTINF:-1 tvg-id="Sport Live Plus" tvg-name="Sport Live Plus" tvg-logo="https://p.sankuria.sbs/icons/icon_63.png" group-title="体育",Sport Live Plus
+https://0i4neux01.charandom.blog/stream/jp/sport_live_plus/stream-output.m3u8?ac_tk=eyJhbGciOiJBMjU2S1ciLCJlbmMiOiJBMjU2R0NNIn0.7V-meEsEvfaZcZs0upSwRzqASjKnicSANhN2Hg5VljNix4-4u7ahIg.ymlzXB9SWnPxRR7g.kt3kOAAHYcu_ZwknywRNfxkkBMksnajpFegSLuhwQa5rPjS2gepPvxwD9bfS5HoD1ppMhcuZQG83hd--NF-IGNsKfPiyu6DL6ShmW86e28qqJuQz.lphNFEOJoqPlQnaGvpIm7Q&mode=hls
+#EXTINF:-1 tvg-id="Sport1" tvg-name="Sport1" tvg-logo="https://i.imgur.com/X5X3tKC.png" group-title="体育",Sport1
+http://caonima.898757.xyz/l/-ShoUi-hp28TeftYuJVDD3AlMXsHR71W3kWIU6SEgUgO8hM5oGmDyI8o0je2dM7q/play
+#EXTINF:-1 tvg-id="Sport2" tvg-name="Sport2" tvg-logo="https://i.imgur.com/UxflVoU.png" group-title="体育",Sport2
+http://caonima.898757.xyz/l/DraXni0OF_6sQKbNCKYNN2W2mLd7-ghFv1IohKuUEdu-hXvCvoA_TTkXisRPoWBD/play
+#EXTINF:-1 tvg-id="SportsGrid" tvg-name="SportsGrid" tvg-logo="https://i.imgur.com/ulGKX30.png" group-title="体育",SportsGrid
+http://caonima.898757.xyz/l/tkC9sBkaXwfBZsRU32CGFlHDtymWse_uR0sW6RfurZTa0pzfOjQSrYhobokDk5rU/play
+#EXTINF:-1 tvg-id="SPOTV 1" tvg-name="SPOTV 1" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/644eaba65a543_A0u6.png" group-title="体育",SPOTV 1
+https://tv123.cc.cd/live.php?ch=789&sid=2bbdfd2e3db4222618a578629ce2b079&exp=1798651245&sig=ca11baee5befae35843550b901cd27b0c9b9109e4ddd05094ecb120454d291be
+#EXTINF:-1 tvg-id="Strongman Champions League" tvg-name="Strongman Champions League" tvg-logo="https://provider-static.plex.tv/epg/cms/production/80fb7204-c306-4759-a0d7-c4e829650c22/StrongmanChampionsLeague_Channel-Logo-Light-1500px.png" group-title="体育",Strongman Champions League
+http://caonima.898757.xyz/l/t720_dCICCQWXZUydudDXRx49m4Ij8GfcUI0Bzqdw82me_UvBRZOjxC_4BMroybR/play
+#EXTINF:-1 tvg-id="Strongman UK" tvg-name="Strongman UK" tvg-logo="https://i.imgur.com/bVQBF6R.png" group-title="体育",Strongman UK
+http://caonima.898757.xyz/l/kiOjgN6il65IjpIVq6RbWAOw_7WPoxPnD_lgIHBfy42THbWG6BZjplYpC8iO19IO/play
+#EXTINF:-1 tvg-id="Super Tennis IT" tvg-name="Super Tennis IT" tvg-logo="https://upload.wikimedia.org/wikipedia/it/6/6a/SuperTennis_-_Logo_2016.svg" group-title="体育",Super Tennis IT
+http://caonima.898757.xyz/l/tDb26lPlG3Grr97DpLFVy2dqJyCP5U56nt2zhORmGMhXQSZaFkaSZKBqLTtVRI-s/play
+#EXTINF:-1 tvg-id="Supersports 2" tvg-name="Supersports 2" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/5cdd7d464cc88_2Ong.jpg" group-title="体育",Supersports 2
+http://caonima.898757.xyz/l/Fp1V8n1-Tyhm1NtiIT0no2cEyLPEk629wYCRxvVY-H5uf048mdiMfccUbM8_IRBG/index.m3u8
+#EXTINF:-1 tvg-id="Swerve Combat" tvg-name="Swerve Combat" tvg-logo="https://i.imgur.com/eFZh7aG.png" group-title="体育",Swerve Combat
+http://caonima.898757.xyz/l/ariIc008lQs65tei-txyHQE6OI1Kuo4gJtemety3UIM0MW2yirGvMvVpQrem-52I/play
+#EXTINF:-1 tvg-id="Swerve Sports" tvg-name="Swerve Sports" tvg-logo="https://i.imgur.com/GT0Yi2T.png" group-title="体育",Swerve Sports
+http://caonima.898757.xyz/l/g8vbAjK1O-DZXfqvLRHsN1KBCMNifhD6gWuBFieGsehpTZj0R_g8ZGIZvuzhQqC2/play
+#EXTINF:-1 tvg-id="T Sports 7" tvg-name="T Sports 7" tvg-logo="https://i.imgur.com/KyI0s5n.png" group-title="体育",T Sports 7
+http://caonima.898757.xyz/l/F94o0kK1K0JMlBFpPX47oRw-esDGZpsrmM6GPg6K4evlkUSRT6wqhN9gX_84APrr/play
+#EXTINF:-1 tvg-id="talkSPORT" tvg-name="talkSPORT" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/9d/Talksport_logo.png" group-title="体育",talkSPORT
+http://caonima.898757.xyz/l/PdSFW23kfWd4DN6jRYWse2FW6w91l84CSIgNCZpJ4vg8qmbmQPGcQ9aUF5aLmNqd/play
+#EXTINF:-1 tvg-id="TNT Sports 2" tvg-name="TNT Sports 2" tvg-logo="http://tpshen.com:16310/uploadfiles/livelogo/6951fed5dbbd6_2ez5.png" group-title="体育",TNT Sports 2
+http://192.129.226.68:19890/trams/2765/playlist.m3u8?token=885252
+#EXTINF:-1 tvg-id="TRACE Sport Stars" tvg-name="TRACE Sport Stars" tvg-logo="https://i.imgur.com/FabFP5A.png" group-title="体育",TRACE Sport Stars
+http://caonima.898757.xyz/l/54bDcl67v2dTjpKdDxSA4ojSCAiFbLRpExUK8TfXR4z65PG30CEDbcPvzYYhRQFu/play
+#EXTINF:-1 tvg-id="五星体育" tvg-name="五星体育" tvg-logo="https://iptv.yang-1989.xyz/logo/五星体育.webp" group-title="体育",五星体育
+https://cdn.qd.je/163189/wxty
+#EXTINF:-1 tvg-id="博斯无限" tvg-name="博斯无限" tvg-logo="https://live.fanmingming.cn/tv/博斯无限.png" group-title="体育",博斯无限
+http://50.7.38.210:8072/bosiunlimited_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="博斯无限二台" tvg-name="博斯无限二台" tvg-logo="" group-title="体育",博斯无限二台
+http://caonima.898757.xyz/l/K_3Du11Rt7yxB8mmJYKaYkadrnUgq-9LNtYv5cQX15FMOWqnaXvF-IeKYGF-PXNw/index.m3u8
+#EXTINF:-1 tvg-id="博斯網球" tvg-name="博斯網球" tvg-logo="https://live.fanmingming.cn/tv/博斯網球(125).png" group-title="体育",博斯網球
+http://caonima.898757.xyz/l/ImSgtgElc0nMnJlRQibCwNz1nFVB0QK_GBUlXsVn8FXoJ-I0_pSFJnnq1phFIHQw/index.m3u8
+#EXTINF:-1 tvg-id="博斯网球" tvg-name="博斯网球" tvg-logo="https://live.fanmingming.cn/tv/博斯网球.png" group-title="体育",博斯网球
+http://50.7.38.210:8072/bositennis_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="博斯运动1" tvg-name="博斯运动1" tvg-logo="https://live.fanmingming.cn/tv/博斯运动1.png" group-title="体育",博斯运动1
+http://50.7.38.210:8072/bosisport1_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="博斯运动2" tvg-name="博斯运动2" tvg-logo="https://live.fanmingming.cn/tv/博斯运动2.png" group-title="体育",博斯运动2
+http://50.7.38.210:8072/bosisport2_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="博斯高球1" tvg-name="博斯高球1" tvg-logo="https://live.fanmingming.cn/tv/博斯高球1.png" group-title="体育",博斯高球1
+http://50.7.38.210:8072/bosigolf1_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-id="博斯高球2" tvg-name="博斯高球2" tvg-logo="https://live.fanmingming.cn/tv/博斯高球2.png" group-title="体育",博斯高球2
+https://tv123.cc.cd/live.php?ch=1064&sid=2bbdfd2e3db4222618a578629ce2b079&exp=1798651245&sig=0e83a25452dfde2920f900bfe77ed1549e60d387b513ee1ac1d86d7d8fc3e877
+#EXTINF:-1 tvg-id="博斯高球台" tvg-name="博斯高球台" tvg-logo="" group-title="体育",博斯高球台
+http://caonima.898757.xyz/l/y1cqZ6p37-P8eoPG6bI4C5lr_PUwxiz7E8B59zvQp2P4ESM6Am8-iYIbPj3ziHKr/index.m3u8
+#EXTINF:-1 tvg-id="博斯魅力台" tvg-name="博斯魅力台" tvg-logo="" group-title="体育",博斯魅力台
+https://tv123.cc.cd/live.php?ch=1069&sid=2bbdfd2e3db4222618a578629ce2b079&exp=1798651245&sig=fe7e09c55168c6d7a49af713f9db99cf45390b262ab01e60957470a41d23c96c
+#EXTINF:-1 tvg-id="央视台球" tvg-name="央视台球" tvg-logo="https://logo.catvod.com/CCTV-央视台球.png" group-title="体育",央视台球
+http://173.208.212.130:8181/720p/ystq.m3u8
+#EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="https://epg.v1.mk/logo/广东体育.png" group-title="体育",广东体育
+http://caonima.898757.xyz/l/-WBICxy4-eHE-I9Jg6Nxx6wcWyc44dyyLMF7LlWv3TTuxDjasD6lrS1-eBetnOdg/index.m3u8
+#EXTINF:-1 tvg-id="睛彩竞技" tvg-name="睛彩竞技" tvg-logo="https://epg.v1.mk/logo/睛彩竞技.png" group-title="体育",睛彩竞技
+http://caonima.898757.xyz/l/F9eaHHCuiO3iStYzQ1IDeE-8ybRH4ljkRUsRox5tR2yCBLgVVHwPwJAwXmSFas7q/index.m3u8
+#EXTINF:-1 tvg-id="风云足球" tvg-name="风云足球" tvg-logo="https://logo.catvod.com/CCTV-风云足球.png" group-title="体育",风云足球
+http://173.208.212.130:8181/720p/fyzq.m3u8
+#EXTINF:-1 tvg-id="高尔夫网球" tvg-name="高尔夫网球" tvg-logo="https://logo.catvod.com/CCTV-高尔夫网球.png" group-title="体育",高尔夫网球
+http://173.208.212.130:8181/720p/gefwq.m3u8
