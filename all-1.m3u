@@ -52,7 +52,7 @@ http://124.90.44.40:6060/010/2/01000010000000060000000000002878?virtualDomain=01
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/ZJ4K.png" group-title="4K",浙江卫视
 http://124.90.44.40:6060/010/2/00000009000000060000000000002065?virtualDomain=010.live_hls.zte.com
 #EXTINF:-1 tvg-id="南国都市4K" tvg-name="南国都市"  tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/南国都市.png" group-title="4K",南国都市
-http://183.6.101.38:4022/rtp/239.253.43.99:5146
+http://183.30.201.223:10002/rtp/239.253.43.99:5146
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/GD4K.png" group-title="4K",广东卫视
 http://124.90.44.40:6060/010/2/01000010000000060000000000002877?virtualDomain=010.live_hls.zte.com
 #EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/SC4K.png" group-title="4K",四川卫视
@@ -97,7 +97,7 @@ https://iptv.yang-1989.xyz/tw/xcfu3q.m3u8
 http://caonima.898757.xyz/l/PTVgYmngL-UIjsA90ejfuoNEdFfJCudXUxkTJ2AB3L5okVGE7DikA1mDdtnoR4-G/index.m3u8
 #EXTINF:-1 tvg-id="492" tvg-name="天映新加坡" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/天映.png" group-title="MV",天映頻道
 
-https://tv123.cc.cd/live.php?ch=2623&sid=605780d15f82778f20134b4173a78e63&exp=1798639298&sig=698aab8cc9caf45706e039fb67175bb35f5dd59c995f9d50176c49ffc474b8f7
+https://tv123.cc.cd/live.php?ch=2627&sid=3ce31f0717bd124a12f83c8ce180e4a7&exp=1798663504&sig=695c2282a3b2a6d8ad69cf5543507b629dea118596c64e7c7466454aa3b3b0f0
 #EXTINF:-1 tvg-id="TVB XING HE" tvg-name="TVB星河" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/无线星河.png" group-title="MV",TVB星河
 https://cdn6.cc.cd/163189/tvbxh
 #EXTINF:-1 tvg-id="g-67a67f" tvg-name="iQIYI" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/Astro_iQIYI.png" group-title="MV",爱奇艺
@@ -354,7 +354,7 @@ http://caonima.898757.xyz/l/MxphPW0YMlgnyUwjMqxqHIJNA9DNRH1suwVcq1jdpwLkt2-TKVk4
 
 http://caonima.898757.xyz/l/vtx9Dtzga4dAzGYo1g53ADX0NgFSXuNcT5z0W4TpGEPhGtegGqk9bFPH3fkWGx1C/play
 #EXTINF:-1 tvg-id="371" tvg-name="求索记录" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/求索记录.png" group-title="Discovery",求索记录
-http://183.6.101.38:4022/rtp/239.77.0.21:5146
+http://183.30.201.223:10002/rtp/239.77.0.21:5146
 #EXTINF:-1 tvg-id="美食星球" tvg-name="美食星球" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/美食星球.png" group-title="Discovery",美食星球
 
 #EXTINF:-1 tvg-id="亞洲旅遊台" tvg-name="亞洲旅遊台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_litv-longturn17_mobile.png" group-title="Discovery",亞洲旅遊台
@@ -384,4 +384,4 @@ https://iptv.yang-1989.xyz/tw/tmwfg5.m3u8
 https://iptv.yang-1989.xyz/tw/7t2zzc.m3u8
 #EXTINF:-1 tvg-id="緯來體育台" tvg-name="緯來體育台" tvg-logo="https://iptv.yang-1989.xyz/logo/緯來體育台.webp" group-title="Sports",緯來體育
 https://iptv.yang-1989.xyz/tw/vn66hs.m3u8
-# Generated at (Beijing): 2026-12-30 10:01:43.826138
+# Generated at (Beijing): 2026-12-30 16:45:30.770117
