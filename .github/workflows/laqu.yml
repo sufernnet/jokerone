@@ -1,0 +1,50 @@
+name: 自动生成 laqu.m3u
+
+on:
+  schedule:
+    # GitHub Actions 的 cron 是 UTC 时间：
+    # 北京时间 06:00 = UTC 22:00（前一天），北京时间 17:00 = UTC 09:00
+    - cron: "0 22 * * *"
+    - cron: "0 9 * * *"
+  workflow_dispatch: {}   # 也可以在 Actions 页面手动触发
+
+permissions:
+  contents: write          # 允许把更新后的 laqu.m3u 提交回仓库
+
+concurrency:
+  group: update-laqu
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install requests
+
+      # laqu.py 在仓库的 scripts 目录里，所以切到该目录运行，
+      # 生成的 laqu.m3u 也写在 scripts 目录里
+      - name: Fetch, classify and speed-test
+        working-directory: scripts
+        run: python -u laqu.py
+
+      - name: Commit laqu.m3u if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scripts/laqu.m3u
+          if git diff --cached --quiet; then
+            echo "laqu.m3u 无变化，不提交"
+          else
+            git commit -m "Update laqu.m3u ($(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M') 北京时间)"
+            git push
+          fi
