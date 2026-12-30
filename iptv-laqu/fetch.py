@@ -4,8 +4,9 @@
 从多个直播源抓取频道，按 7 个分组整理、去重、测速，输出 laqu.m3u。
 
 分组（每个频道只进一个分组，优先级从高到低）：
-  1. 央视  CCTV1~CCTV17（含 CCTV5+）
-  2. 4K    CCTV4K、CCTV8K、CCTV16 4K 及各省市频道的 4K 频道（浙江卫视4K 等）
+  1. 央视  CCTV1~CCTV17（含 CCTV5+），只从 eric 源直接提取
+  2. 4K    CCTV4K、CCTV16 4K 及各省市频道的 4K 频道（浙江卫视4K 等），
+           只从 eric 源直接提取（eric 源里没有 CCTV8K，所以 4K 组不再有 CCTV8K）
   3. 电影  中国大陆 / 香港 / 台湾 / 新加坡 / 美国的电影频道
            （香港电影频道归这里，不重复进 HK；CCTV6 已在央视，不重复）
   4. 探索  所有探索/纪录类频道（Discovery、NatGeo、BBC Earth、求索纪录等；
@@ -18,6 +19,8 @@
   同名频道（繁简、HD/1080p、备用/字幕等后缀视为同一频道）只保留一条；
   对每个候选链接实测：拉播放列表 -> 拉第一段媒体数据测速，
   保留能播且速度最快的一条；全部不能播的频道直接丢弃。
+  例外：央视/4K 是从 eric 源直接提取的，即使测速全不通也保留 eric 的第一条，
+  保证频道齐全（这类链接多为组播代理，在机房测不通不代表在家里播不了）。
   注意：测速以运行环境（GitHub 机房）为准，个别源对机房 IP 有拦截/地域限制，
   在国内能播的链接在 GitHub 上测不通时会被丢弃，这是自动测速的固有取舍。
 
@@ -49,8 +52,8 @@ SOURCES = {
     "eric":   "https://github.chenc.dev/raw.githubusercontent.com/CKL1211/eric/refs/heads/master/MyIPTV.m3u",
     "passwd": "https://www.mpd.cc.cd/passwd.m3u",
     "aptv":   "https://caonima.898757.xyz/sub/BDe6Mmqkwotc/playlist.m3u?profile=aptv",
-    "kulao":  "https://iptv543.com/bbb.php",
     "Hrtv":   "https://hrtv.118138.xyz/tv_proxy.m3u",
+    # kulao 源已按要求取消，不再抓取
 }
 
 GROUP_ORDER = ["央视", "4K", "HK", "TW", "电影", "探索", "体育"]
@@ -706,6 +709,8 @@ def main():
         grp = classify(e["name"], e["group"])
         if not grp:
             continue
+        if grp in ("央视", "4K") and e["source"] != "eric":
+            continue   # 央视/4K 只从 eric 源直接提取，不用其他源
         if e["url"] in seen_url:
             continue
         seen_url.add(e["url"])
@@ -759,6 +764,15 @@ def main():
                     for e in ch["candidates"]
                     if results.get(id(e), (False, 0))[0]]
         if not playable:
+            if grp in ("央视", "4K") and ch["candidates"]:
+                # 直接提取：测速全不通也保留 eric 的第一条，保证频道齐全
+                best = ch["candidates"][0]
+                final.append({"group": grp, "display": ch["display"],
+                              "url": best["url"],
+                              "logo": best["logo"] or ch["logo"],
+                              "opts": best["opts"], "speed": 0,
+                              "source": best["source"]})
+                continue
             dropped[grp] += 1
             continue
         playable.sort(key=lambda x: x[0], reverse=True)
