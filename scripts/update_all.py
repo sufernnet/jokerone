@@ -49,6 +49,8 @@ TARGETS = {
     "愛爾達體育4": ("yang", ["愛爾達體育4", "愛爾達體育4台", "爱尔达体育4", "爱尔达体育4台", "ELTA體育4"]),
     "緯來體育": ("yang", ["緯來體育", "緯來體育台", "纬来体育", "纬来体育台", "VL Sports"]),
     "翡翠台": ("yang", ["翡翠台", "翡翠臺", "TVB翡翠台", "TVB 翡翠台", "TVB Jade", "Jade"]),
+    "无线新闻台": ("yang", ["无线新闻台", "無綫新聞台", "無線新聞台", "无线新闻", "無線新聞", "無綫新聞", "TVB新闻台", "TVB新聞台", "TVB News"]),
+    "TVB plus": ("yang", ["TVB plus", "TVB Plus", "TVB+", "TVB PLUS", "tvb plus", "tvb+", "無綫Plus", "无线Plus"]),
 
     # --- 从 kulao 提取 ---
     "天映頻道": ("kulao", ["天映頻道", "天映频道", "天映", "天映电影", "天映電影", "Celestial Movies"]),
@@ -86,6 +88,8 @@ TARGET_GROUPS = {
     "天映頻道": "MV",
     "探索頻道": "Discovery",
     "翡翠台": "HK",
+    "无线新闻台": "HK",
+    "TVB plus": "HK",
 
     "KIX": "MV",
     "TVN": "HK", "tvn": "HK",
