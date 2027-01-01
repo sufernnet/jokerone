@@ -223,28 +223,110 @@ def parse_source(content: str) -> dict[str, list[str]]:
     return result
 
 
-def find_source_url(source_index: dict[str, list[str]], aliases: list[str], vtt_only: bool = False) -> str | None:
-    def filter_urls(urls: list[str]) -> list[str]:
+def find_candidates(source_index, aliases, vtt_only=False):
+    def filter_urls(urls):
         if vtt_only:
             return [u for u in urls if is_vtt_url(u)]
         return [u for u in urls if valid_url(u)]
-
+    out = []
     for alias in aliases:
         key = normalize(alias)
-        urls = source_index.get(key)
-        if urls:
-            matched = filter_urls(urls)
-            if matched:
-                return matched[0]
-
+        for u in filter_urls(source_index.get(key, [])):
+            if u not in out:
+                out.append(u)
+    if out:
+        return out
     for alias in aliases:
         key = normalize(alias)
         for src_key, urls in source_index.items():
             if key in src_key:
-                matched = filter_urls(urls)
-                if matched:
-                    return matched[0]
+                for u in filter_urls(urls):
+                    if u not in out:
+                        out.append(u)
+    return out
+
+
+def _fetch_bytes(url, limit=262144, timeout=10):
+    req = Request(url, headers={
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Accept": "*/*",
+        "Range": f"bytes=0-{limit - 1}",
+    })
+    with urlopen(req, timeout=timeout) as resp:
+        return resp.read(limit)
+
+
+def _is_media(data):
+    if len(data) < 188:
+        return False
+    head = data[:512].lower()
+    if b"<html" in head or b"<!doctype" in head or head.lstrip().startswith(b"{"):
+        return False
+    if data[0] == 0x47 and len(data) > 376 and data[188] == 0x47:
+        return True
+    if b"ftyp" in data[:32] or b"moof" in data[:64]:
+        return True
+    if data[:3] == b"FLV":
+        return True
+    if data[0] == 0xFF and (data[1] & 0xF0) in (0xF0, 0xE0):
+        return True
+    return len(data) >= 32768
+
+
+def probe_stream(url):
+    """Verify a stream really plays: playlist parses and a segment
+    returns real media bytes."""
+    try:
+        data = _fetch_bytes(url)
+    except Exception:
+        return False
+    if not data:
+        return False
+    if b"#EXTM3U" in data[:4096]:
+        from urllib.parse import urljoin
+        lines = [l.strip() for l in data.decode("utf-8", errors="ignore").splitlines()
+                 if l.strip() and not l.startswith("#")]
+        if not lines:
+            return False
+        target = urljoin(url, lines[-1])
+        if target == url:
+            return False
+        if ".m3u8" in target.lower():
+            return probe_stream(target)
+        try:
+            return _is_media(_fetch_bytes(target, limit=131072))
+        except Exception:
+            return False
+    return _is_media(data)
+
+
+def find_source_url(source_index, aliases, vtt_only=False):
+    candidates = find_candidates(source_index, aliases, vtt_only=vtt_only)
+    if not candidates:
+        return None
+    if vtt_only:
+        return candidates[0]
+    for u in candidates[:6]:
+        if probe_stream(u):
+            return u
+    # None verified from this runner: return None so caller keeps the
+    # old URL instead of replacing it with an unverified one.
     return None
+
+
+def find_url_cross_source(primary_key, aliases, source_indexes, vtt_only=False):
+    """Probe candidates from the primary source first; if none plays,
+    fall back to the same channel in every other source.
+    Returns (url, source_key) or (None, primary_key)."""
+    order = [primary_key] + [k for k in source_indexes if k != primary_key]
+    for key in order:
+        idx = source_indexes.get(key, {})
+        if not idx:
+            continue
+        url = find_source_url(idx, aliases, vtt_only=vtt_only)
+        if url:
+            return url, key
+    return None, primary_key
 
 
 def parse_group(extinf: str) -> str | None:
@@ -287,17 +369,19 @@ def replace_target_urls(original: str, source_indexes: dict[str, dict[str, list[
                 if actual_g != expected_g:
                     stats["skipped_group"].append((display_name, actual_group, expected_group))
                 else:
-                    if source_key in source_errors:
-                        missing_reason = f"源 {source_key} 下载失败 ({source_errors[source_key]})"
-                        new_url = None
+                    if False:
+                        pass
                     else:
-                        idx = source_indexes.get(source_key, {})
-                        new_url = find_source_url(idx, aliases, vtt_only=vtt_only)
+                        new_url, used_source = find_url_cross_source(
+                            source_key, aliases, source_indexes, vtt_only=vtt_only)
+                        if new_url and used_source != source_key:
+                            print(f"  [跨源兜底] {display_name}: {source_key} 不能播，改用 {used_source}")
+                        source_key = used_source
                         if not new_url:
                             if vtt_only:
                                 missing_reason = f"在源 {source_key} 中未找到匹配别名的 WebVTT 字幕链接"
                             else:
-                                missing_reason = f"在源 {source_key} 中未找到匹配别名"
+                                missing_reason = "所有源中均未找到能播放的地址"
 
                     j = i + 1
                     while j < len(lines) and (not lines[j].strip() or lines[j].lstrip().startswith("#")):
