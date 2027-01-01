@@ -97,7 +97,7 @@ https://iptv.yang-1989.xyz/tw/v97q6m.m3u8
 http://caonima.898757.xyz/l/PTVgYmngL-UIjsA90ejfuoNEdFfJCudXUxkTJ2AB3L5okVGE7DikA1mDdtnoR4-G/index.m3u8
 #EXTINF:-1 tvg-id="492" tvg-name="天映新加坡" tvg-logo="https://raw.githubusercontent.com/xiasufern/AA/main/icon/天映.png" group-title="MV",天映頻道
 
-http://192.129.226.68:19890/trams/1941/playlist.m3u8?token=885252
+https://tv123.cc.cd/live.php?ch=2545&sid=5cdeed8fdbdaddcb9c9b9c94c230a3db&exp=1798807576&sig=5e7184bfc7273e07cbbc4c9288b74cf85d022fb2b6ba1f0f2849836ba93a0096
 #EXTINF:-1 tvg-id="TVB XING HE" tvg-name="TVB星河" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/无线星河.png" group-title="MV",TVB星河
 https://cdn6.cc.cd/163189/tvbxh
 #EXTINF:-1 tvg-id="g-67a67f" tvg-name="iQIYI" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/Astro_iQIYI.png" group-title="MV",爱奇艺
@@ -384,4 +384,4 @@ https://iptv.yang-1989.xyz/tw/nq3zxx.m3u8
 https://iptv.yang-1989.xyz/tw/rnzg7s.m3u8
 #EXTINF:-1 tvg-id="緯來體育台" tvg-name="緯來體育台" tvg-logo="https://iptv.yang-1989.xyz/logo/緯來體育台.webp" group-title="Sports",緯來體育
 https://iptv.yang-1989.xyz/tw/y24fu7.m3u8
-# Generated at (Beijing): 2027-01-01 00:37:01.792527
+# Generated at (Beijing): 2027-01-01 08:46:18.246664
